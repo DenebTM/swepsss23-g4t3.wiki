@@ -1,0 +1,221 @@
+<sub><b>Hinweis:</b> Diese Page versteht sich als Guidelione und dient der Strukturierung des Testdrehbuchs und zugehörigen Testprotokolls. Diese Page definiert die TEstdurchführung für die Integrationstests (und ist ein Vorschlag für die Abnahmetests). Zielgruppe sind die Verantwortlichen für die Durchführung der Integrationstests. Dieses Dokument kann durch Ergänzung der Abschnitte 3 und 4 auch als Testprotokoll verwendet werden.</sub>
+
+[[_TOC_]]
+
+# 1. Testvorbereitung
+> Beschreiben Sie die erforderlichen Vorbereitungsschritte zur Ausführung der hier angeführten Tests.
+> Eine beispilhafte Aufstellung ist nachfolgende angeführt.
+
+## 1.1 Testdaten
+Zu Testbeginn sind folgende Nutzer eingerichtet:
+
+Nutzer/Passwort | Rolle | Anmerkung
+--- | --- | ---
+<b>Nutzer1/password1</b> | User | Firma A
+<b>Nutzer2/password2</b> | User | Firma A
+<b>Gärtner1/gpassword1</b | Gärtner | Verantwortlich Firma A
+<b>Admin/apassword</b> | Administrator | 
+
+Initialer Testdatenbestand: (Beispiele)
+- Nutzerdaten (siehe oben), ggf. einschließlich weiterer Daten (E-Mail-Addressen, etc.)
+- Ereignisse/Messdaten für den letzten Monat
+- Zugeordnete Accesspoints/Sensorstationen
+- Konfigurationen (Accesspoint, Sensorstation, Backend Log Files und Image Storage)
+
+> <sub><ins>Hinweis:</ins> Sie sollten diese Daten zusätzlich in Form eines einfach zu importierenden Datenbank-Dumps bereitstellen.</sub>
+
+## 1.2 Testeingangskriterien
+Die Integrationstests können gestartet werden, wenn (z.B.)
+1. Alle Entwicklertests erfolgreich abgeschlossen 
+2. Alle Unit-Tests vollständig und erfolgreich ausgeführt wurden.
+
+# 2. Testprotokoll
+> Dieser Abschnitt soll bei Testdurchführung ausgefüllt werden
+- Testdatum: <sub>(wann wurde getestet? ggf. Zeitraum)</sub>
+- Tester: <sub>(wer hat getestet)</sub>
+- Getestete Version: <sub>(z.B. GIT Tag)</sub>
+- Testeingangskriterien erfüllt: ja/nein laut <sub>(Verweis auf E-Mail der Entwickler, Maventestprotokoll, ...)</sub>
+- Testumgebung: <sub>(z.B. Anwendung lokal auf eigenem Rechner, Datenbank auf Server)</sub>
+
+# 3. Testfälle
+> <sub><ins>Hinweis:</ins> Die nachfoglenden Testfälle sind nur Beispiele. Erweitern Sie die Testfälle entsprechend Ihrer Konzeptbeschreibung und insbesondere der darin angeführten Use Cases. Vergessen Sie nicht darauf auch allgemeine (Filterung, Sortierung, etc.) funktionale und nicht-funktionale (Antwortzeiten, Stabilität, etc.) Anforderungen mit Ihren Testfällen abzudecken.</sub>
+
+Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angeführten Use Cases vollumfänglich ab. Weitere Testfälle wurden zur Überprüfung allgemeiner funktionaler Anforderungen ergänzt. Abweichungen von den erwarteten Ergebniszuständen wurden im Rahmen des durchgeführten Tests (vgl. ABschnitt 2, Testprotokoll) dokumentiert und entsprechend der nachfolgenden Einstufungen klassifiziert.
+- <b>OK</b>: Keine Abweichungen gefunden.
+- <b>Kosmetische Abweichungen</b>: Kleinere Layout Probleme: z.B. Zeilenumbrüche im TExt ungeschickt, Texte für Buttons zu lange, etc.
+- <b>Mittlere Abweichungen</b>: Die Funktionalität ist grundsätzlich vorhanden, kann aber nur eingeschränkt benutzt werden, z.B. einige erwartete Einträge in einer Dropdownliste fehlen, Datenänderungen sind erst nach Schließen und wieder Öffnen eines Dialoges sichtbar, usw.
+- <b>Große Abweichungen</b>: Die Funktionalität ist nicht benutzbar, z.B. Aktionsbuttons zeigen keine Reaktion, Daten werden nicht korrekt in die Datenbank geschrieben, etc.
+- <b>System unbenutzbar</b>: Die Durchführung dieses Tests hinterlässt das System in einem unbenutzbaren Zustand, z.B. System stürtzt ab. Datenbank wird inkonsistent, Daten werden (ungeplant) gelöscht, etc.
+## 3.1 Testfälle Login
+<table>
+  <tr>
+    <th colspan="2">TC Auth1.1: Login Nutzer</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Auth1</td>
+  </tr>
+  <tr>
+    <td><b>Ausgangszustand:</b></td>
+    <td>Der Nutzer (Nutzer1) ist ausgeloggt.</td>
+  </tr>
+  <tr>
+    <td><b>Aktion:</b></td>
+    <td>
+      <ol>
+        <li>Der Nutzer gibt die URL XYZ ein.</li>
+        <li>Die Login-Maske erscheint.</li>
+        <li>Der Nutzer gibt Nutzer1 und sein Nutzerpasswort password1 ein und klickt Login.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td>
+      <ul>
+        <li>Der Nutzer ist angemeldet.</li>
+        <li>Der Nutzer sieht die Dashboardseite.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Beobachtete Abweichungen:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen  [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">TC Auth1.2: Login Nutzer (Falsches Passwort)</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Auth1</td>
+  </tr>
+  <tr>
+    <td><b>Ausgangszustand:</b></td>
+    <td>Der Nutzer (Nutzer1) ist ausgeloggt.</td>
+  </tr>
+  <tr>
+    <td><b>Aktion:</b></td>
+    <td>
+      <ol>
+        <li>Der Nutzer gibt die URL XYZ ein.</li>
+        <li>Die Login-Maske erscheint.</li>
+        <li>Der Nutzer gibt Nutzer1 und ein falsches Nutzerpasswort ein und klickt Login.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td>
+      <ul>
+        <li>Der Nutzer ist nicht angemeldet.</li>
+        <li>Es erscheint eine Fehlermeldung "Benutzername und Passwort stimmen nicht überein".</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Beobachtete Abweichungen:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">TC Auth1.3: Login deaktivierter Nutzer</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Auth1</td>
+  </tr>
+  <tr>
+    <td><b>Ausgangszustand:</b></td>
+    <td>Der Nutzer (Nutzer1) ist ausgeloggt. Das Profil des Nutzers wurde von einem Administrator deaktiviert.</td>
+  </tr>
+  <tr>
+    <td><b>Aktion:</b></td>
+    <td>
+      <ol>
+        <li>Der Nutzer gibt die URL XYZ ein.</li>
+        <li>Die Login-Maske erscheint.</li>
+        <li>Der Nutzer gibt die Logindaten eines deaktivierten Nutzers ein und klickt Login.</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td>
+      <ul>
+        <li>Der Nutzer ist nicht angemeldet.</li>
+        <li>Der Nutzer sieht eine Meldung "Die Nutzerkennung ist abgelaufen oder deaktiviert".</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Beobachtete Abweichungen:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">TC Auth1.4: Erstmaliger Login</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Auth2</td>
+  </tr>
+  <tr>
+    <td><b>Ausgangszustand:</b></td>
+    <td>Der Nutzer besitzt gültige Logindaten und hat sich zuvor noch nie in der Anwendung eingeloggt.</td>
+  </tr>
+  <tr>
+    <td><b>Aktion:</b></td>
+    <td>
+      <ol>
+        <li>Der Nutzer loggt sich mit korrekten  Daten ein.</li>
+        <li>Es erscheint eine Rückfrage, die E-Mailadresse sowie die Telefonnummer einzugeben.</li>
+        <li>Der Nutzer gibt die E-Mailadresse "tester@example.com" ein und klickt auf "Speichern".</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td>
+      <ul>
+        <li>Der Nutzer ist angemeldet.</li>
+        <li>Das Dashboard wird angezeigt.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Beobachtete Abweichungen:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+  </tr>
+</table>
+
+## 3.2 Testfälle weitere Use Cases
+## 3.3 Weiter nichtfunktionale Testfälle
+> Führen Sie in diesem Abschnitt weitere Testfälle zur nachvollziehbaren und reproduzierbaren Überprüfung relevanter nichtfunktionaler ANforderungen an. Diese sind z.B.:
+> - Tests zu Antwortzeiten
+> - Konsistenz der Nutzeroberfläche
+> - Stabilitätstests
+# 4. Anhang
+## 4.1 GLossar
+## 4.2 Referenzierte Dokumente
+<ul>
+  <li>Software Konzept (Version, Datum)</li>
+</ul>
