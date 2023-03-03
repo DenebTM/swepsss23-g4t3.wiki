@@ -8,11 +8,11 @@ Software Konzept: Deadline V1 <b>16.03.2023</b>
 
 # 2. Use Cases
 
-> Dieser Abschnitt gibt einen Überblick über die Akteuer und deren Anforderungen an das System. Hierzu soll ein Use Case Diagramm erstellt werden und mit entsprechenden textuellen Beschreibungen der Use Cases (Vorbedingung, Basisablauf, Alternativen, involvierte Klassen, vgl. Unterlagen Workshop 2) ergänzt werden. Orientieren Sie sich für diesen Abschnitt an den Folien aus Workshop 2 und dem im Workshop 2 besprochenen Beispiel (Terminverwaltung).
+> Dieser Abschnitt gibt einen Überblick über die Akteuer und deren Anforderungen an das System. Hierzu soll ein Use Case Diagramm erstellt werden und mit entsprechenden textuellen Beschreibungen der Use Cases (Vorbedingung, Basisablauf, Alternativen, involvierte Klassen, vgl. Unterlagen Workshop 2) ergänzt werden. Orientieren Sie sich für diesen Abschnitt an den Folien aus Workshop 2 und dem in Workshop 2 besprochenen Beispiel (Terminverwaltung).
 
 # 3. Klassendiagramm
 
-> Dieser Abschnitt soll ein fachliches Klassendiagramm mit entsprechender textueller Erklärung der Klassen und deren Aufgaben beinhalten. Orientieren Sie sich an dem im Workshop 2 besprochenen Beispiel-Klassediagramm (Terminverwaltung)
+> Dieser Abschnitt soll ein fachliches Klassendiagramm mit entsprechender textueller Erklärung der Klassen und deren Aufgaben beinhalten. Orientieren Sie sich an dem in Workshop 2 besprochenen Beispiel-Klassediagramm (Terminverwaltung)
 
 Ein Image im Inline-Style eingebunden:
 
