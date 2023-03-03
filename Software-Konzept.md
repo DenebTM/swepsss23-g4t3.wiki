@@ -22,7 +22,7 @@ Ein Image im Reference-Style eingebunden:
 
 ![UML Klassendiagramm][UML] 
 
-[UML]: uploads/img/classDiagramTest.png "UML Klassendiagramm"
+[UML]: https://git.uibk.ac.at/c7031179/swe_test_2023/raw/main/documentation/img/classDiagramTest.png "UML Klassendiagramm"
 
 # 4. SW-Architektur
 
