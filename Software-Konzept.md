@@ -60,3 +60,9 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 > Dieser Abschnitt soll die Aufteilung der Verantwortlichkeiten im Projektteam beschreiben und einen groben Zeitplan mit Meilensteinen beinhalten. Dieser Zeitplan soll folgende Fragestellungen beantworten:
 > - In welchen Inkrementen wird das System implementiert (wann sind diese Inkremente fertig und welche Funktionalität ist in ihnen umgesetzt?) Bitte beachten Sie, dass ein Inkrement ein qualitätsgesichertes, lauffähiges Stück Software darstellt.
 > - Welche anderen Aufgaben werden bis wann erledigt?
+
+## Responsibilities
+Jamie _frontend_
+REDACTED-4 and REDACTED-3 _backend_: database, services, rest connections to frontend and Raspberry PI
+REDACTED-2 _RaspberryPI_
+deneb _Arduino_
