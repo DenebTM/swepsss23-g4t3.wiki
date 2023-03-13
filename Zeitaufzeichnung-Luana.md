@@ -1,0 +1,32 @@
+<table>
+  <tr>
+    <th>Datum</th>
+    <th>Dauer</th>
+    <th>Primäre Tätigkeit</th>
+    <th>Anmerkung</th>
+  </tr>
+  <tr>
+    <td>06.03.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme an erster PS Einheit</td>
+  </tr>
+<tr>
+    <td>07.03.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme am ersten Workshop</td>
+  </tr>
+<tr>
+    <td>08.03.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme am ersten Workshop</td>
+  </tr>
+<tr>
+    <td>09.03.2023</td>
+    <td>2:00</td>
+    <td>Team-Meeting</td>
+    <td>Aufgabenverteilung </td>
+  </tr>
+<table>
