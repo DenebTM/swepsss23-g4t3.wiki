@@ -36,3 +36,5 @@
 [Zeitaufzeichnung deneb](Zeitaufzeichnung deneb) `Status: WIP`
 
 [Zeitaufzeichnung Name](Zeitaufzeichnung Vorname Nachname) `Status: WIP`
+
+[Zeitaufzeichnung REDACTED-4](Zeitaufzeichnung REDACTED-4) `Status: WIP`
