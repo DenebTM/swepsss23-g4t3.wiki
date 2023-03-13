@@ -1,14 +1,19 @@
-# Projektwiki des Teams GxTy
+# Projektwiki des Teams G4T3
 
-## Projektname
+## Plant Health Plant Hub
 
 > Ein kurzer Überblick über das Projekt
 
-## Teammitglieder und Verantwortlichkeiten
+## Team Members and Responsibilities
 
-> Eine Auflistung aller Teammitglieder gefolgt von ihren Verantwortlichkeiten im Projekt.
 
-## Inhalt
+| Team Member        | Responsibilities  |
+| -------------------| ----------------- |
+|                    |                   |
+|   REDACTED-1        |    Frontend       |
+
+
+## Contents
 
 > Überblick über alle Wiki Einträge (mit kurzen Erklärungen, falls Ihr Team zusätzliche Einträge zu den für die Abgabe verlangten erstellt).
 
