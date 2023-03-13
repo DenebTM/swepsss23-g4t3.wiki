@@ -10,13 +10,11 @@
 
 [Abschlussbericht](Abschlussbericht)
 
-[Zeitaufzeichnung Vorname Nachname](Zeitaufzeichnung Vorname Nachname)
-
 [Timesheet REDACTED-1](Timesheet REDACTED-1)
 
-[Zeitaufzeichnung deneb](Zeitaufzeichnung deneb)
+[Timesheet deneb](Timesheet deneb)
 
-[Zeitaufzeichnung REDACTED-4](Zeitaufzeichnung REDACTED-4)
+[Timesheet REDACTED-4](Timesheet REDACTED-4)
 
 ---
 
