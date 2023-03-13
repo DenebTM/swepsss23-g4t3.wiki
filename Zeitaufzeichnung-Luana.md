@@ -27,6 +27,12 @@
     <td>09.03.2023</td>
     <td>2:00</td>
     <td>Team-Meeting</td>
-    <td>Aufgabenverteilung </td>
+    <td>Aufgabenverteilung, Beginn Projektplanung</td>
+  </tr>
+<tr>
+    <td>13.03.2023</td>
+    <td>2:00</td>
+    <td>Team-Meeting</td>
+    <td>...</td>
   </tr>
 <table>
