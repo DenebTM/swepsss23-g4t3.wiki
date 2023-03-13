@@ -48,3 +48,5 @@
     <td>Ausarbeitung Softwarekonzept</td>
   </tr>
 <table>
+
+_current sum = 12h_
