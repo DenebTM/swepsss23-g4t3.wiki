@@ -24,4 +24,6 @@
 
 [Zeitaufzeichnung REDACTED-3](Zeitaufzeichnung REDACTED-3) `Status: WIP`
 
+[Zeitaufzeichnung REDACTED-2](Zeitaufzeichnung REDACTED-2 Lukas Schett) `Status: WIP`
+
 [Zeitaufzeichnung Name](Zeitaufzeichnung Vorname Nachname) `Status: WIP`
