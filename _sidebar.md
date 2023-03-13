@@ -11,7 +11,7 @@
 [Abschlussbericht](Abschlussbericht)
 
 ---
-[Timesheet REDACTED-2](Zeitaufzeichnung REDACTED-2 Lukas Schett)
+[Timesheet REDACTED-2](Timesheet REDACTED-2)
 
 [Timesheet REDACTED-3](Zeitaufzeichnung REDACTED-3)
 
