@@ -35,15 +35,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 
 > Dieser Abschnitt soll ein fachliches Klassendiagramm mit entsprechender textueller Erklärung der Klassen und deren Aufgaben beinhalten. Orientieren Sie sich an dem in Workshop 2 besprochenen Beispiel-Klassediagramm (Terminverwaltung)
 
-Ein Image im Inline-Style eingebunden:
-
-![UML Klassendiagramm](https://git.uibk.ac.at/c7031179/swe_test_2023/raw/main/documentation/img/classDiagramTest.png "UML Klassendiagramm")
-
-Ein Image im Reference-Style eingebunden:
-
-![UML Klassendiagramm][UML] 
-
-[UML]: https://git.uibk.ac.at/c7031179/swe_test_2023/raw/main/documentation/img/classDiagramTest.png "UML Klassendiagramm"
+![SE23_G4T3_UML-Class_Diagram](uploads/03e0ff4909512cd77a2931d42b88289b/SE23_G4T3_UML-Class_Diagram.png)
 
 # 4. SW-Architektur
 
@@ -52,7 +44,7 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 [¹]: https://arc42.org (Zugriff: 17.02.2023)
 
-# 5. Ausfallssicherheit
+# 5. Ausfallsicherheit
 
 > In diesem Abschnitt beschreiben Sie Ihre Lösungsansätze für die in der Aufgabenstellung beschriebenen Ausfallsszenarien. Stellen Sie sicher, dass diese Lösungsansätze mit den anderen Abschnitten des Software Konzepts im Einklang sind.
 
