@@ -8,7 +8,7 @@
   <tr>
     <td>06.03.2023</td>
     <td>2:00</td>
-    <td>LV-Einheit</td>
+    <td>1. LV-Einheit</td>
     <td>Teilnahme an erster PS Einheit</td>
   </tr>
   <tr>
@@ -35,11 +35,17 @@
     <td>Teammeeting</td>
     <td>Aufgabenverteilung, Beginn Projektplanung</td>
   </tr>
-<tr>
+  <tr>
     <td>13.03.2023</td>
     <td>1:00</td>
     <td>Backend Meeting</td>
     <td>Projektplanung Milestones</td>
+  </tr>
+  <tr>
+    <td>13.03.2023</td>
+    <td>2:00</td>
+    <td>Workshop</td>
+    <td>RestApi</td>
   </tr>
   <tr>
     <td>13.03.2023</td>
@@ -50,3 +56,61 @@
 <table>
 
 _current sum = 12h_
+
+## Zukünftige PS Einheiten
+<table>
+  <tr>
+    <th>Datum</th>
+    <th>Dauer</th>
+    <th>Primäre Tätigkeit</th>
+    <th>Anmerkung</th>
+  </tr>
+  <tr>
+    <td>20.03.2023</td>
+    <td>2:00</td>
+    <td>2. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>17.04.2023</td>
+    <td>2:00</td>
+    <td>3. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>08.05.2023</td>
+    <td>2:00</td>
+    <td>4. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>22.05.2023</td>
+    <td>2:00</td>
+    <td>5. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>05.06.2023</td>
+    <td>2:00</td>
+    <td>6. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>12.06.2023</td>
+    <td>2:00</td>
+    <td>7. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>19.06.2023</td>
+    <td>2:00</td>
+    <td>8. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>26.06.2023</td>
+    <td>2:00</td>
+    <td>9. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+<table>
