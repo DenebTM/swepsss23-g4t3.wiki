@@ -37,12 +37,6 @@
   </tr>
   <tr>
     <td>13.03.2023</td>
-    <td>1:00</td>
-    <td>Backend Meeting</td>
-    <td>Projektplanung Milestones</td>
-  </tr>
-  <tr>
-    <td>13.03.2023</td>
     <td>2:00</td>
     <td>Workshop</td>
     <td>RestApi</td>
