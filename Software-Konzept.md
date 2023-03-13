@@ -35,7 +35,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 
 > Dieser Abschnitt soll ein fachliches Klassendiagramm mit entsprechender textueller Erklärung der Klassen und deren Aufgaben beinhalten. Orientieren Sie sich an dem in Workshop 2 besprochenen Beispiel-Klassediagramm (Terminverwaltung)
 
-![SE23_G4T3_UML-Class_Diagram](uploads/03e0ff4909512cd77a2931d42b88289b/SE23_G4T3_UML-Class_Diagram.png)
+![SE23_G4T3_UML-Class_Diagram.drawio](uploads/d6fe8753b8c854e57f224e8f246083af/SE23_G4T3_UML-Class_Diagram.drawio.png)
 
 # 4. SW-Architektur
 
