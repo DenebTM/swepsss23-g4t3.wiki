@@ -4,7 +4,7 @@
 
 > Ein kurzer Überblick über das Projekt
 
-## Team Members and Responsibilities
+## Team Members 
 
 
 | Team Member        | Responsibilities  |
