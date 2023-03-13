@@ -23,4 +23,10 @@
     <td>Work at home</td>
     <td>Use-Case Diagram und Milestone planning</td>
   </tr>
+  <tr>
+    <td>13.03.2023</td>
+    <td>2:00</td>
+    <td>Team Meeting</td>
+    <td>Use-Case Diagram finalisieren Ausarbeitung Konzept</td>
+  </tr>
 <table>
