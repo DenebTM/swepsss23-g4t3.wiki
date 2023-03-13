@@ -1,19 +1,14 @@
 # Projektwiki des Teams G4T3
 
-## Plant Health Plant Hub
+## Projektname
 
 > Ein kurzer Überblick über das Projekt
 
-## Team Members 
+## Teammitglieder und Verantwortlichkeiten
 
+> Eine Auflistung aller Teammitglieder gefolgt von ihren Verantwortlichkeiten im Projekt.
 
-| Team Member        | Responsibilities  |
-| -------------------| ----------------- |
-|                    |                   |
-|   REDACTED-1        |    Frontend       |
-
-
-## Contents
+## Inhalt
 
 > Überblick über alle Wiki Einträge (mit kurzen Erklärungen, falls Ihr Team zusätzliche Einträge zu den für die Abgabe verlangten erstellt).
 
@@ -27,12 +22,12 @@
 
 [Abschlussbericht](Abschlussbericht) `Status: WIP`
 
-[Zeitaufzeichnung REDACTED-2](Timesheet REDACTED-2) `Status: WIP`
+[Timesheet REDACTED-2](Timesheet REDACTED-2)
 
-[Zeitaufzeichnung REDACTED-3](Timesheet REDACTED-3) `Status: WIP`
+[Timesheet REDACTED-3](Timesheet REDACTED-3)
 
-[Zeitaufzeichnung deneb](Timesheet deneb) `Status: WIP`
+[Timesheet deneb](Timesheet deneb)
 
-[Timesheet REDACTED-1](Timesheet REDACTED-1) `Status: WIP`
+[Timesheet REDACTED-1](Timesheet REDACTED-1)
 
-[Timesheet REDACTED-4](Timesheet REDACTED-4) `Status: WIP`
+[Timesheet REDACTED-4](Timesheet REDACTED-4)
