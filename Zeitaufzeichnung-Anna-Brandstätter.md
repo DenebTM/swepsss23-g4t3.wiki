@@ -25,13 +25,13 @@
   </tr>
 <tr>
     <td>09.03.2023</td>
-    <td>3:00</td>
+    <td>1:00</td>
     <td>Aufgabenstellung</td>
     <td>eigenständiges auseinandersetzen mit Aufgabenstellung</td>
   </tr>
   <tr>
     <td>09.03.2023</td>
-    <td>1:00</td>
+    <td>2:00</td>
     <td>Teammeeting</td>
     <td>Aufgabenverteilung, Beginn Projektplanung</td>
   </tr>
