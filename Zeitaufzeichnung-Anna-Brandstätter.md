@@ -11,4 +11,34 @@
     <td>LV-Einheit</td>
     <td>Teilnahme an erster PS Einheit</td>
   </tr>
+  <tr>
+    <td>07.03.2023</td>
+    <td>2:00</td>
+    <td>Workshop</td>
+    <td>Projektmanagement</td>
+  </tr>
+  <tr>
+    <td>08.03.2023</td>
+    <td>2:00</td>
+    <td>Workshop</td>
+    <td>Anforderungsanalyse</td>
+  </tr>
+  <tr>
+    <td>09.03.2023</td>
+    <td>3:00</td>
+    <td>Teammeeting</td>
+    <td>Aufgabenverteilung, Beginn Projektplanung, eigenständiges auseinandersetzen mit Aufgabenstellung</td>
+  </tr>
+<tr>
+    <td>13.03.2023</td>
+    <td>1:00</td>
+    <td>Backend Meeting</td>
+    <td>Projektplanung Milestones</td>
+  </tr>
+  <tr>
+    <td>13.03.2023</td>
+    <td>2:00</td>
+    <td>Teammeeting</td>
+    <td>Ausarbeitung Softwarekonzept</td>
+  </tr>
 <table>
