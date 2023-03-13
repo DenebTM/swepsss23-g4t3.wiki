@@ -15,7 +15,7 @@
 
 [Timesheet REDACTED-3](Zeitaufzeichnung REDACTED-3)
 
-[Timesheet deneb](Zeitaufzeichnung  deneb)
+[Timesheet deneb](Zeitaufzeichnung deneb)
 
 [Timesheet REDACTED-1](Timesheet REDACTED-1)
 
