@@ -11,12 +11,12 @@
 [Abschlussbericht](Abschlussbericht)
 
 ---
-[Timesheet REDACTED-2](Zeitauzeichnung REDACTED-2)
+[Timesheet REDACTED-2](Zeitaufzeichnung  REDACTED-2)
 
-[Timesheet REDACTED-3](Zeitauzeichnung REDACTED-3)
+[Timesheet REDACTED-3](Zeitaufzeichnung REDACTED-3)
 
-[Timesheet deneb](Zeitauzeichnung deneb)
+[Timesheet deneb](Zeitaufzeichnung  deneb)
 
-[Timesheet REDACTED-1](Zeitauzeichnung REDACTED-1)
+[Timesheet REDACTED-1](Timesheet REDACTED-1)
 
-[Timesheet  REDACTED-4](Zeitauzeichnung  REDACTED-4)
+[Timesheet  REDACTED-4](Zeitaufzeichnung REDACTED-4)
