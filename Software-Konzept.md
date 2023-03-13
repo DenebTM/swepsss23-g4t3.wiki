@@ -25,6 +25,10 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - Sensor station (Arduino)
 - Access points (Raspberry Pi)
 
+## Use-case-diagramm
+
+## Use cases per actor
+
 
 # 3. Klassendiagramm
 
@@ -62,7 +66,7 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 > - Welche anderen Aufgaben werden bis wann erledigt?
 
 ## Responsibilities
-Jamie _frontend_
-REDACTED-4 and REDACTED-3 _backend_: database, services, rest connections to frontend and Raspberry PI
-REDACTED-2 _RaspberryPI_
-deneb _Arduino_
+- Jamie _frontend_
+- REDACTED-4 and REDACTED-3 _backend_: database, services, rest connections to frontend and Raspberry PI
+- REDACTED-2 _RaspberryPI_
+- deneb _Arduino_
