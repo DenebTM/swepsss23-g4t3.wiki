@@ -27,12 +27,12 @@
 
 [Abschlussbericht](Abschlussbericht) `Status: WIP`
 
-[Zeitaufzeichnung REDACTED-3](Zeitaufzeichnung REDACTED-3) `Status: WIP`
+[Zeitaufzeichnung REDACTED-2](Timesheet REDACTED-2) `Status: WIP`
 
-[Zeitaufzeichnung REDACTED-2](Zeitaufzeichnung REDACTED-2 Lukas Schett) `Status: WIP`
+[Zeitaufzeichnung REDACTED-3](Timesheet REDACTED-3) `Status: WIP`
 
-[Zeitaufzeichnung REDACTED-1](Zeitaufzeichnung REDACTED-1) `Status: WIP`
+[Zeitaufzeichnung deneb](Timesheet deneb) `Status: WIP`
 
-[Zeitaufzeichnung deneb](Zeitaufzeichnung deneb) `Status: WIP`
+[Timesheet REDACTED-1](Timesheet REDACTED-1) `Status: WIP`
 
-[Zeitaufzeichnung REDACTED-4](Zeitaufzeichnung REDACTED-4) `Status: WIP`
+[Timesheet REDACTED-4](Timesheet REDACTED-4) `Status: WIP`
