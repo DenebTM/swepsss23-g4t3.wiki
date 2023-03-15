@@ -28,7 +28,10 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 ## Use-case-diagramm
 [Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
 
-## Use cases per actor
+## Use Cases Per Actor
+
+In the following, actors are written in `code font` to distinguish them from other nouns.
+
 ### Actor: Gardener
 
 **Change transmission intervals:**
@@ -125,8 +128,8 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - **Success**: `access point` sends data, receives confirmation, and deletes database entries
 - **Unsuccessfully**: confirmation is not received, `access point` saves data for now
 
-**Create log file about communication between `sensor station`s and web server**
-- **Precondition**: system is running, AP is connected to web server, and `sensor station` is active
+**Create log file about communication between sensor stations and web server**
+- **Precondition**: system is running, `access point` is connected to web server, and `sensor station` is active
 - **Process**: `access point` logs all connection data and saves it into a log file
 - **Success**: `access point` saves log file
 - **Unsuccessfully**: log file is not saved. Data is missing or log file destroyed
