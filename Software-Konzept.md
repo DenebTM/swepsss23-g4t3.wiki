@@ -29,7 +29,32 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 [Use_Case_Diagram.vpd.pdf](uploads/d61197ce1582809a71cd47143e326363/Use_Case_Diagram.vpd.pdf)
 
 ## Use cases per actor
-### ACTOR: USER
+### Actor: Gardener
+
+**Change transmission intervals:**
+- **Precondition**:  Userrole=Gardener, SS is assigned to you 
+- **Process**: gardener selects sensorstation, clicks edit, types in the new transmission interval in the right field and confirms
+- **Success**: message “Updated successfully” is being displayed, from the moment when the AP sends data the next time, the new interval is being transmitted to the AP
+- **Unsuccessfully**: error message “Something went wrong while editing the sensorstation, try again.”
+- **Involved classes**: User, Accesspoint, Sensorstation
+
+**Adjust thresholds:**
+- **Precondition**:  Userrole=Gardener, SS is assigned to you 
+- **Process**: gardener selects sensorstation, clicks edit, types in the new thresholds for the categories he would like to change and confirms
+- **Success**: message “Updated successfully” is being displayed, thresholds are adjusted
+- **Unsuccessfully**: error message “Something went wrong while editing the sensorstation, try again.”
+- **Involved classes**: User, Sensorstation
+
+**Delete images:**
+- **Precondition**:  Userrole=Gardener, Sensorstation is assigned to you and there are pictures in the image gallery
+- **Process**: gardener selects photo to delete, clicks on delete-button and confirms
+- **Success**: message “Deleted successfully” is being displayed, delete photos are not visible anymore in image gallery
+- **Unsuccessfully**: error message “Something went wrong while deleting the pictures, try again.”
+- **Involved classes**: Sensorstation, User
+
+
+
+### Actor: User
 
 **Login:**
 - **Precondition**: System is running, user who wants to log in exists already
@@ -52,9 +77,9 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - **Unsuccessfully**: plants aren’t added to dashboard, shouldn’t happen; if so retry button to add plant
 - **Involved classes**: User, Sensorstation
 
-### ACTOR: VISITOR
+### Actor: Visitor
 
-**View plant image gallary by scanning QR-code:**
+**View plant image gallery by scanning QR-code:**
 - **Precondition**: System is running, QR code was generated from admin, printed out and is visible on plant
 - **Process**: Visitor scans QR-code with phone
 - **Success**: Visitor sees image gallery corresponding to plant
@@ -62,9 +87,9 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - **Involved classes**: Sensorstation
 
 **Upload photographs:**
-- **Precondition**:  Visitor scanned QR - code succesfully
+- **Precondition**:  Visitor scanned QR - code successfully
 - **Process**: Visitor clicks on button to upload photo, selects photo and confirms
-- **Success**: message “Upload successful” is being displayed, added photo is in image gallary
+- **Success**: message “Upload successful” is being displayed, added photo is in image gallery
 - **Unsuccessfully**: upload is being interrupted after a certain amount of time and visitor sees image gallery again, without his photos added
 - **Involved classes**: Sensorstation
 
