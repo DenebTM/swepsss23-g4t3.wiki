@@ -18,12 +18,12 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 > Dieser Abschnitt gibt einen Überblick über die Akteuer und deren Anforderungen an das System. Hierzu soll ein Use Case Diagramm erstellt werden und mit entsprechenden textuellen Beschreibungen der Use Cases (Vorbedingung, Basisablauf, Alternativen, involvierte Klassen, vgl. Unterlagen Workshop 2) ergänzt werden. Orientieren Sie sich für diesen Abschnitt an den Folien aus Workshop 2 und dem in Workshop 2 besprochenen Beispiel (Terminverwaltung).
 
 ## Actors
-- `admin`s
-- `gardener`s
-- Users
-- `guest`s
-- `sensor station` (Arduino)
-- Access points (Raspberry Pi)
+- `admins`
+- `gardeners`
+- `users`
+- `visitors`
+- `sensor stations` (Arduino)
+- `access points` (Raspberry Pi)
 
 ## Use-case-diagramm
 [Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
@@ -32,103 +32,103 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 ### Actor: Gardener
 
 **Change transmission intervals:**
-- **Precondition**: user role=gardener, SS is assigned to user
+- **Precondition**: User role=gardener, SS is assigned to `gardener`
 - **Process**: `gardener` selects `sensor station`, clicks edit, types in the new transmission interval in the right field, and confirms
 - **Success**: message “Updated successfully” is displayed. From the moment of update, the AP start sending data at the new interval
 - **Unsuccessfully**: Error message “Something went wrong while editing the sensor station, try again.”
-- **Involved classes**: User, Accesspoint, `sensor station`
+- **Involved classes**: User, Accesspoint, SensorStation
 
 **Adjust thresholds:**
-- **Precondition**: user role=gardener, SS is assigned to you 
+- **Precondition**: User role=gardener, SS is assigned to `gardener`
 - **Process**: `gardener` selects `sensor station`, clicks edit, types in the new thresholds for the categories they would like to change, and confirms
 - **Success**: message “Updated successfully” is displayed and thresholds are adjusted
 - **Unsuccessfully**: error message “Something went wrong while updating the sensor thresholds, try again.”
-- **Involved classes**: User, `sensor station`
+- **Involved classes**: User, SensorStation
 
 **Delete images:**
-- **Precondition**: user role=Gardener, `sensor station` is assigned to user, and there are pictures in the image gallery
+- **Precondition**: User role=gardener, `sensor station` is assigned to `gardener`, and there are pictures in a given image gallery
 - **Process**: `gardener` selects photo to delete, clicks on delete button, and confirms
 - **Success**: message “Deleted successfully” is displayed and delete photos are not visible any more in the image gallery
 - **Unsuccessfully**: error message “The picture could not be deleted. Please try again.”
-- **Involved classes**: `sensor station`, User
+- **Involved classes**: SensorStation, User
 
 
 
 ### Actor: User
 
 **Login:**
-- **Precondition**: system is running, user who wants to log in already exists
-- **Process**: user is on login page, types in username and password, clicks login button
-- **Success**: user is logged in and sees the dashboard
-- **Unsuccessfully**: Error message is displayed and the user stays on the login page
-- **Involved classes**: user
+- **Precondition**: system is running, `user` who wants to log in already exists
+- **Process**: `user` is on login page, types in username and password, clicks login button
+- **Success**: `user` is logged in and sees the dashboard
+- **Unsuccessfully**: Error message is displayed and the `user` stays on the login page
+- **Involved classes**: User
 
 **Logout:**
-- **Precondition**: user is logged in, system is running
-- **Process**: user clicks logout button
-- **Success**: user is logged out and sees login page
+- **Precondition**: `user` is logged in, system is running
+- **Process**: `user` clicks logout button
+- **Success**: `user` is logged out and sees login page
 - **Unsuccessfully**: a message “Unable to log out” is displayed 
-- **Involved classes**: user
+- **Involved classes**: User
 
 **Select plants to display:**
-- **Precondition**: User is logged in, system is running
-- **Process**: User clicks library on sideboard, there he can choose plants to add to his dashboard
-- **Success**: message “Plant added successfully to your dashboard” and when returning to dashboard, user sees added plants
+- **Precondition**: `user` is logged in, system is running
+- **Process**: `user` clicks library on sideboard, there they can choose plants to add to their dashboard
+- **Success**: message “Plant added successfully to your dashboard” and when returning to dashboard, `user` sees added plants
 - **Unsuccessfully**: plants aren’t added to dashboard, shouldn’t happen; if so retry button to add plant
-- **Involved classes**: User, `sensor station`
+- **Involved classes**: User, SensorStation
 
 ### Actor: Visitor
 
 **View plant image gallery by scanning QR-code:**
 - **Precondition**: system is running, QR code was generated by an `admin`, printed out, and is visible on plant
-- **Process**: visitor scans QR-code with phone
-- **Success**: visitor sees image gallery corresponding to plant
-- **Unsuccessfully**: The user will either see an error message from their QR code scanner or browser, ir be redirected to an error page stating that the scanned link isn’t available 
-- **Involved classes**: `sensor station`
+- **Process**: `visitor` scans QR-code with phone
+- **Success**: `visitor` sees image gallery corresponding to plant
+- **Unsuccessfully**: The `visitor` will either see an error message from their QR code scanner or browser, or be redirected to an error page stating that the scanned link isn’t available 
+- **Involved classes**: SensorStation
 
 **Upload photographs:**
-- **Precondition**: visitor scanned QR - code successfully parsed
-- **Process**: visitor clicks on button to upload photo, selects photo, and confirms
+- **Precondition**: `visitor` scanned QR - code successfully parsed
+- **Process**: `visitor` clicks on button to upload photo, selects photo, and confirms
 - **Success**: message “Upload successful” is displayed and the added photo is in the image gallery
-- **Unsuccessfully**: upload is stopped after a certain amount of time and the visitor sees the upload screen again
-- **Involved classes**: `sensor station`
+- **Unsuccessfully**: upload is stopped after a certain amount of time and the `visitor` sees the upload screen again
+- **Involved classes**: SensorStation
 
 
 ### Actor: Access point
 **Pair with web server**
 - **Precondition**: system is running, web server is running
-- **Process**: access point starts config.yaml file and connects to the web server via WiFi and IP address
-- **Success**: access point establishes connection to web server
+- **Process**: `access point` starts _config_ script and connects to the web server via WiFi and IP address
+- **Success**: `access point` establishes connection to web server
 - **Unsuccessfully**: connection is not established, `admin` is notified about it
 
 **Pair with multiple `sensor station`s (Arduinos)**
 - **Precondition**: system is running, BLE is active, `sensor station`s are running
-- **Process**: access point searches for `sensor station` to connect to and saves the connection in the database
+- **Process**: `access point` searches for `sensor station` to connect to and saves the connection in the database
 - **Success**: connection is established and `sensor station` (information) is stored in the database
 - **Unsuccessfully**: connection is not established, `admin` is notified about it
 
 **Detect if sensor goes down**
 - **Precondition**: system is running, BLE is active, `sensor station` is down
-- **Process**: access point doesn’t get new information from the `sensor station`
-- **Success**: access point notifies web server that `sensor station` is down and triggers audiovisual output from the `sensor station`
-- **Unsuccessfully**: access point is also down and `admin` is notified about it
+- **Process**: `access point` doesn’t get new information from the `sensor station`
+- **Success**: `access point` notifies web server that `sensor station` is down and triggers audiovisual output from the `sensor station`
+- **Unsuccessfully**: `access point` is also down and `admin` is notified about it
 
 **Submit data to web server**
 - **Precondition**: system is running, Bluetooth is active, data was received from `sensor station`
-- **Process**: access point sends data to web server via WiFi
+- **Process**: `access point` sends data to web server via WiFi
 - **Success**: web server receives data
 - **Unsuccessfully**: web server doesn’t receive data and `admin` is notified
 
 **Delete sensor data after successful transmission**
 - **Precondition**: system is running, AP connection to web server is active, data was received from `sensor station`
-- **Process**: access point deletes data after receiving confirmation of successful transmission
-- **Success**: access point sends data, receives confirmation, and deletes database entries
-- **Unsuccessfully**: confirmation is not received, access point saves data for now
+- **Process**: `access point` deletes data after receiving confirmation of successful transmission
+- **Success**: `access point` sends data, receives confirmation, and deletes database entries
+- **Unsuccessfully**: confirmation is not received, `access point` saves data for now
 
 **Create log file about communication between `sensor station`s and web server**
 - **Precondition**: system is running, AP is connected to web server, and `sensor station` is active
-- **Process**: access point logs all connection data and saves it into a log file
-- **Success**: access point saves log file
+- **Process**: `access point` logs all connection data and saves it into a log file
+- **Success**: `access point` saves log file
 - **Unsuccessfully**: log file is not saved. Data is missing or log file destroyed
 
 ### Actor: Sensor station
@@ -136,13 +136,13 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 **Search for an access point to pair with (via BLE) when a button is pressed**
 - **Precondition**: system is running
 - **Process**: button is pressed to enter pairing mode
-- **Success**: `sensor station` is paired with access point
+- **Success**: `sensor station` is paired with `access point`
 - **Unsuccessfully**: `sensor station` is not paired, `admin` is notified
 
 **Transmit data to paired access point**
 - **Precondition**: system is running, connection to `sensor station` active
-- **Process**: `sensor station` sends data to access point via BLE
-- **Success**: data gets transferred and saved in access point
+- **Process**: `sensor station` sends data to `access point` via BLE
+- **Success**: data gets transferred and saved in `access point`
 - **Unsuccessfully**: data is not sent, `admin` is notified
 
 **Read data from sensors**
