@@ -1,4 +1,4 @@
-The following document summarises the project overview, use cases, documentation diagrams, and implementation plan.
+The following document summarises the project architecture, use cases, documentation diagrams, and implementation plan.
 
 [[_TOC_]]
 
