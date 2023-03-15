@@ -26,7 +26,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - Access points (Raspberry Pi)
 
 ## Use-case-diagramm
-[Use_Case_Diagram.vpd.pdf](uploads/d61197ce1582809a71cd47143e326363/Use_Case_Diagram.vpd.pdf)
+[Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
 
 ## Use cases per actor
 ### Actor: Gardener
