@@ -29,11 +29,30 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 [Use_Case_Diagram.vpd.pdf](uploads/d61197ce1582809a71cd47143e326363/Use_Case_Diagram.vpd.pdf)
 
 ## Use cases per actor
+ACTOR: USER
+**Login:**
+- **Precondition**: System is running, user who wants to log in exists already
+- **Process**: User is on login page, types in username and password, clicks login-button
+- **Success**: User is being logged in, sees user dashboard
+- **Unsuccessfully**: Error message (either wrong password or username) is displayed, stay on login page
+- **Involved classes**: User
+
+**Logout:**
+- **Precondition**: User is logged in, system is running
+- **Process**: User clicks logout-button
+- **Success**: user is being logged out, sees login page
+- **Unsuccessfully**: -
+- **Involved classes**: User
+
+**Select plants to display:**
+- **Precondition**: User is logged in, system is running
+- **Process**: User clicks library on sideboard, there he can choose plants to add to his dashboard
+- **Success**: message “Plant added successfully to your dashboard” and when returning to dashboard, user sees added plants
+- **Unsuccessfully**: plants aren’t added to dashboard, shouldn’t happen; if so retry button to add plant
+- **Involved classes**: User, Sensorstation
 
 
 # 3. Klassendiagramm
-
-> Dieser Abschnitt soll ein fachliches Klassendiagramm mit entsprechender textueller Erklärung der Klassen und deren Aufgaben beinhalten. Orientieren Sie sich an dem in Workshop 2 besprochenen Beispiel-Klassediagramm (Terminverwaltung)
 
 ![SE23_G4T3_UML-Class_Diagram.drawio](uploads/d6fe8753b8c854e57f224e8f246083af/SE23_G4T3_UML-Class_Diagram.drawio.png)
 
@@ -67,6 +86,6 @@ The main body of the mood board is shown below.
 
 ## Responsibilities
 - Jamie _frontend_
-- REDACTED-4 and REDACTED-3 _backend_: database, services, rest connections to frontend and Raspberry Pi
+- REDACTED-4 and REDACTED-3 _backend_: database, services, REST connections to frontend and Raspberry Pi
 - REDACTED-2 _Raspberry Pi_
 - deneb _Arduino_
