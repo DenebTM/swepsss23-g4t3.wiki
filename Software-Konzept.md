@@ -29,7 +29,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 [Use_Case_Diagram.vpd.pdf](uploads/d61197ce1582809a71cd47143e326363/Use_Case_Diagram.vpd.pdf)
 
 ## Use cases per actor
-###ACTOR: USER
+### ACTOR: USER
 
 **Login:**
 - **Precondition**: System is running, user who wants to log in exists already
@@ -52,7 +52,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - **Unsuccessfully**: plants aren’t added to dashboard, shouldn’t happen; if so retry button to add plant
 - **Involved classes**: User, Sensorstation
 
-###ACTOR: VISITOR
+### ACTOR: VISITOR
 
 **View plant image gallary by scanning QR-code:**
 - **Precondition**: System is running, QR code was generated from admin, printed out and is visible on plant
