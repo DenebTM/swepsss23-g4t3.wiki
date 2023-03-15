@@ -29,4 +29,10 @@
     <td>Team Meeting</td>
     <td>Use-Case Diagram finalisieren Ausarbeitung Konzept</td>
   </tr>
+  <tr>
+    <td>15.03.2023</td>
+    <td>1:00</td>
+    <td>Work at home</td>
+    <td>Use-Case Diagram Überarbeitung, Use - cases ausschreiben</td>
+  </tr>
 <table>
