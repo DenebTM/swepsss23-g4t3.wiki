@@ -30,6 +30,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 
 ## Use cases per actor
 ACTOR: USER
+
 **Login:**
 - **Precondition**: System is running, user who wants to log in exists already
 - **Process**: User is on login page, types in username and password, clicks login-button
