@@ -2,7 +2,7 @@ Software Konzept: Deadline V1 <b>16.03.2023</b>
 
 [[_TOC_]]
 
-# 1. Systemüberblick
+# 1. System Overview
 
 The aim of this project is to enable non-gardeners to grow plants by integrating intelligent greenhouses in their homes or workplaces. The system should monitor the plants’ environment and communicate boundary violations audio-visually.
 
@@ -25,7 +25,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - `sensor stations` (Arduino)
 - `access points` (Raspberry Pi)
 
-## Use-case-diagramm
+## Use Case Diagram
 [Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
 
 ## Use Cases Per Actor
@@ -155,11 +155,11 @@ In the following, actors are written in `code font` to distinguish them from oth
 - **Unsuccessfully**: data is not processed, `admin` is notified
 
 
-# 3. Klassendiagramm
+# 3. Class Diagram
 
 ![SE23_G4T3_UML-Class_Diagram.drawio](uploads/d6fe8753b8c854e57f224e8f246083af/SE23_G4T3_UML-Class_Diagram.drawio.png)
 
-# 4. SW-Architektur
+# 4. Software Architecture
 
 > Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem arc42[¹] Template dokumentieren. 
 Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
@@ -174,16 +174,16 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 - T5: If the BLE connection is dropped, then the Raspberry Pi should attempt to reconnect. If this cannot be successfully done within a certain amount of time (same as T1), then the Pi should communicate this to the backend and a message should be shown in the web app.
 
 
-# 6. GUI Prototyp
+# 6. GUI Prototype
 
 An interactive Figma mood board is viewable [here](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1). The main body of the mood board is shown below:
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
 
-# 7. Projektplan
+Full wireframes will be added to the final software concept (see #18 ).
 
-> Dieser Abschnitt soll die Aufteilung der Verantwortlichkeiten im Projektteam beschreiben und einen groben Zeitplan mit Meilensteinen beinhalten. Dieser Zeitplan soll folgende Fragestellungen beantworten:
-> - In welchen Inkrementen wird das System implementiert (wann sind diese Inkremente fertig und welche Funktionalität ist in ihnen umgesetzt?) Bitte beachten Sie, dass ein Inkrement ein qualitätsgesichertes, lauffähiges Stück Software darstellt.
-> - Welche anderen Aufgaben werden bis wann erledigt?
+# 7. Project Plan
+
+The most current status of tasks can be found under [Issues](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/issues). The project development has been split into [nine sprints](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/milestones), each with corresponding issues.
 
 ![projektplan_first_try](uploads/eef4c0c83c40b21a728be5d72957c3da/projektplan_first_try.png)
 
