@@ -15,6 +15,8 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 
 # 2. Use Cases
 
+This section summarises use cases for the developed software.
+
 ## Actors
 - `admins`
 - `gardeners`
@@ -157,7 +159,7 @@ In the following, actors are written in `code font` to distinguish them from oth
 ![SE23_G4T3_UML-Class_Diagram.drawio](uploads/d6fe8753b8c854e57f224e8f246083af/SE23_G4T3_UML-Class_Diagram.drawio.png)
 
 
-# 4. Software Architecture
+# 4. Software Architecture [WIP]
 
 > Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem arc42[¹] Template dokumentieren. 
 Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
