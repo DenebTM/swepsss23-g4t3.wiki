@@ -117,8 +117,8 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 An interactive Figma mood board is viewable [here](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1).
 
-The main body of the mood board is shown below.
-![image](uploads/ea1facad7cf7cea8634264c7e08d63ec/image.png)
+The main body of the mood board is shown below:
+![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
 
 # 7. Projektplan
 
