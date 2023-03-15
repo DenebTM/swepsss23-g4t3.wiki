@@ -259,12 +259,7 @@ An interactive Figma mood board is viewable [here](https://www.figma.com/file/Vg
 
 # 7. Projektplan
 
-> Dieser Abschnitt soll die Aufteilung der Verantwortlichkeiten im Projektteam beschreiben und einen groben Zeitplan mit Meilensteinen beinhalten. Dieser Zeitplan soll folgende Fragestellungen beantworten:
-> - In welchen Inkrementen wird das System implementiert (wann sind diese Inkremente fertig und welche Funktionalität ist in ihnen umgesetzt?) Bitte beachten Sie, dass ein Inkrement ein qualitätsgesichertes, lauffähiges Stück Software darstellt.
-> - Welche anderen Aufgaben werden bis wann erledigt?
-
-![projektplan_first_try](uploads/eef4c0c83c40b21a728be5d72957c3da/projektplan_first_try.png)
-
+![projektplan_first_try](uploads/77b2b35a7ddc9f733d7a43e39d7bba1e/projektplan_first_try.png)
 ## Responsibilities
 
 | Name               | Tasks           |
