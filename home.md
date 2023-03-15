@@ -14,9 +14,9 @@
 |      JF        |                 |
 |      LG        |                 |
 
-## Inhalt
+## Contents
 
-> Überblick über alle Wiki Einträge (mit kurzen Erklärungen, falls Ihr Team zusätzliche Einträge zu den für die Abgabe verlangten erstellt).
+### Documentation
 
 [Software Konzept](Software Konzept) `Status: WIP`
 
@@ -27,6 +27,8 @@
 [Abnahmetest](Abnahmetest) `Status: WIP`
 
 [Abschlussbericht](Abschlussbericht) `Status: WIP`
+
+### Timesheets
 
 [Timesheet REDACTED-2](Timesheet REDACTED-2)
 
