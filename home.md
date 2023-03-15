@@ -1,12 +1,18 @@
 # Projektwiki des Teams G4T3
 
-## Projektname
+## Plant Health Plant Hub
 
 > Ein kurzer Überblick über das Projekt
 
-## Teammitglieder und Verantwortlichkeiten
+## Team Members and Responsibilities
 
-> Eine Auflistung aller Teammitglieder gefolgt von ihren Verantwortlichkeiten im Projekt.
+| Name           | Tasks           |
+| -------------- | --------------- |
+|      AS        |                 |
+|      AB        |                 |
+|      CH        |                 |
+|      JF        |                 |
+|      LG        |                 |
 
 ## Inhalt
 
