@@ -6,13 +6,13 @@
 
 ## Team Members and Responsibilities
 
-| Name           | Tasks           |
-| -------------- | --------------- |
-|      AS        |                 |
-|      AB        |                 |
-|      CH        |                 |
-|      JF        |                 |
-|      LG        |                 |
+| Name               | Tasks           |
+| ------------------ | --------------- |
+| REDACTED-2     |  Raspberry Pi   |
+| REDACTED-3  |  Spring         |
+| deneb         |  Arduino        |
+| REDACTED-1          |  Frontend       |
+| REDACTED-4 |  Spring         |
 
 ## Contents
 
