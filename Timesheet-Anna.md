@@ -49,13 +49,13 @@
   </tr>  
   <tr>
     <td>13.03.2023</td>
-    <td>2:30</td>
-    <td>Konzept</td>
+    <td>3:00</td>
+    <td>Softwarekonzept</td>
     <td>Beschreibung Use cases von Gärtner, User und Visitor, grafische Darstellung Projektplan</td>
   </tr>
 <table>
 
-_current sum = 15.5h_
+_current sum = 16h_
 
 ## Zukünftige PS Einheiten
 <table>
