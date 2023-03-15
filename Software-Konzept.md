@@ -29,7 +29,7 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 [Use_Case_Diagram.vpd.pdf](uploads/d61197ce1582809a71cd47143e326363/Use_Case_Diagram.vpd.pdf)
 
 ## Use cases per actor
-ACTOR: USER
+###ACTOR: USER
 
 **Login:**
 - **Precondition**: System is running, user who wants to log in exists already
@@ -51,6 +51,22 @@ ACTOR: USER
 - **Success**: message “Plant added successfully to your dashboard” and when returning to dashboard, user sees added plants
 - **Unsuccessfully**: plants aren’t added to dashboard, shouldn’t happen; if so retry button to add plant
 - **Involved classes**: User, Sensorstation
+
+###ACTOR: VISITOR
+
+**View plant image gallary by scanning QR-code:**
+- **Precondition**: System is running, QR code was generated from admin, printed out and is visible on plant
+- **Process**: Visitor scans QR-code with phone
+- **Success**: Visitor sees image gallery corresponding to plant
+- **Unsuccessfully**: Either not working at all or being redirected to an error page, that the scanned link isn’t available 
+- **Involved classes**: Sensorstation
+
+**Upload photographs:**
+- **Precondition**:  Visitor scanned QR - code succesfully
+- **Process**: Visitor clicks on button to upload photo, selects photo and confirms
+- **Success**: message “Upload successful” is being displayed, added photo is in image gallary
+- **Unsuccessfully**: upload is being interrupted after a certain amount of time and visitor sees image gallery again, without his photos added
+- **Involved classes**: Sensorstation
 
 
 # 3. Klassendiagramm
