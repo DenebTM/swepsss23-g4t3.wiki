@@ -35,4 +35,10 @@
     <td>Work at home</td>
     <td>Use-Case Diagram Überarbeitung, Use - cases ausschreiben</td>
   </tr>
+  <tr>
+    <td>15.03.2023</td>
+    <td>3:00</td>
+    <td>Arduino Workshop</td>
+    <td>Arduino Workshop</td>
+  </tr>
 <table>
