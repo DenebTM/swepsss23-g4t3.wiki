@@ -1,4 +1,4 @@
-Software Konzept: Deadline V1 <b>16.03.2023</b>
+The following document summarises the project overview, use cases, documentation diagrams, and implementation plan.
 
 [[_TOC_]]
 
@@ -14,8 +14,6 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 
 
 # 2. Use Cases
-
-> Dieser Abschnitt gibt einen Überblick über die Akteuer und deren Anforderungen an das System. Hierzu soll ein Use Case Diagramm erstellt werden und mit entsprechenden textuellen Beschreibungen der Use Cases (Vorbedingung, Basisablauf, Alternativen, involvierte Klassen, vgl. Unterlagen Workshop 2) ergänzt werden. Orientieren Sie sich für diesen Abschnitt an den Folien aus Workshop 2 und dem in Workshop 2 besprochenen Beispiel (Terminverwaltung).
 
 ## Actors
 - `admins`
@@ -54,7 +52,6 @@ In the following, actors are written in `code font` to distinguish them from oth
 - **Success**: message “Deleted successfully” is displayed and delete photos are not visible any more in the image gallery
 - **Unsuccessfully**: error message “The picture could not be deleted. Please try again.”
 - **Involved classes**: SensorStation, User
-
 
 
 ### Actor: User
@@ -159,12 +156,14 @@ In the following, actors are written in `code font` to distinguish them from oth
 
 ![SE23_G4T3_UML-Class_Diagram.drawio](uploads/d6fe8753b8c854e57f224e8f246083af/SE23_G4T3_UML-Class_Diagram.drawio.png)
 
+
 # 4. Software Architecture
 
 > Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem arc42[¹] Template dokumentieren. 
 Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
 
 [¹]: https://arc42.org (Zugriff: 17.02.2023)
+
 
 # 5. Resiliency
 - T1: If the Raspberry Pi cannot reach the sensor station, then handle as in T5. If the sensor station cannot communicate with the Pi for a set time, then the sensor station should emit a beep code to inform people in the vicinity, as this information cannot be conveyed via the web app without a connection to the Raspberry Pi.
@@ -180,6 +179,7 @@ An interactive Figma mood board is viewable [here](https://www.figma.com/file/Vg
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
 
 Full wireframes will be added to the final software concept (see #18 ).
+
 
 # 7. Project Plan
 
