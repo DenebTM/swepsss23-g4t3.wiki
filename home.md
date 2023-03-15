@@ -1,6 +1,4 @@
-# Projektwiki des Teams G4T3
-
-## Plant Health Plant Hub
+# Plant Health Plant Hub - Team G4T3
 
 > Ein kurzer Überblick über das Projekt
 
@@ -14,7 +12,7 @@
 | REDACTED-1          |  Frontend       |
 | REDACTED-4 |  Spring         |
 
-## Contents
+## Wiki Contents
 
 ### Documentation
 
