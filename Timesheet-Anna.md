@@ -46,10 +46,16 @@
     <td>2:00</td>
     <td>Teammeeting</td>
     <td>Ausarbeitung Softwarekonzept</td>
+  </tr>  
+  <tr>
+    <td>13.03.2023</td>
+    <td>2:30</td>
+    <td>Konzept</td>
+    <td>Beschreibung Use cases von Gärtner, User und Visitor, grafische Darstellung Projektplan</td>
   </tr>
 <table>
 
-_current sum = 12h_
+_current sum = 14.5h_
 
 ## Zukünftige PS Einheiten
 <table>
