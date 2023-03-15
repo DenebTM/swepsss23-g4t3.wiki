@@ -185,7 +185,11 @@ An interactive Figma mood board is viewable [here](https://www.figma.com/file/Vg
 ![projektplan_first_try](uploads/eef4c0c83c40b21a728be5d72957c3da/projektplan_first_try.png)
 
 ## Responsibilities
-- Jamie _frontend_
-- REDACTED-4 and REDACTED-3 _backend_: database, services, REST connections to frontend and Raspberry Pi
-- REDACTED-2 _Raspberry Pi_
-- deneb _Arduino_
+
+| Name               | Tasks           |
+| ------------------ | --------------- |
+| REDACTED-2     |  Raspberry Pi   |
+| REDACTED-3  |  Spring Backend |
+| deneb         |  Arduino        |
+| REDACTED-1          |  Frontend       |
+| REDACTED-4 |  Spring Backend |
