@@ -43,8 +43,8 @@
   </tr>
   <tr>
     <td>15.03.23</td>
-    <td>x:x0</td>
+    <td>3:00</td>
     <td>Software Concept Update</td>
-    <td>Improved GUI mockups, improved Wiki structure, and worked on software concept.</td>
+    <td>Improved GUI mockups, improved Wiki structure, added issues for all major frontend tasks, and worked on software concept.</td>
   </tr>
 <table>
