@@ -34,71 +34,72 @@ In the following, actors are written in `code font` to distinguish them from oth
 
 ### Actor: Admin
 
+
 **Monitor sensor data from all access points**
-- **Precondition**:  Userrole=Admin 
+- **Precondition**: UserRole=ADMIN 
 - **Process**: admin views dashboard with all data from the access points
 - **Success**: page with the data is called and appears
 - **Unsuccessfully**: page with the data is unreachable
-- **Involved classes**: User, Accesspoint 
+- **Involved classes**: User, AccessPoint 
 
 **Manage users**
-- **Precondition**:  Userrole=Admin
+- **Precondition**: UserRole=ADMIN
 - **Process**: admin calls page to manage users, then chooses to either edit, add, delete or set roles. 
 - **Success**: message "edited/added/deleted/set roles successfully" is displayed, changes to user are stored persistently in the database
 - **Unsuccessfully**: error message “Something went wrong while editing/adding/deleting/setting the roles of the user, try again.”, changes are not saved in the database
 - **Involved classes**: User
 
 **Manage greenhouses**
-- **Precondition**:  Userrole=Admin
+- **Precondition**: UserRole=ADMIN
 - **Process**: admin calls page to manage greenhouses, then chooses to either edit, add or delete.
-- **Success**: message "edited/added/deleted  successfully" is displayed, changes to greenhouse are stored persistently in the database
+- **Success**: message "edited/added/deleted successfully" is displayed, changes to greenhouse are stored persistently in the database
 - **Unsuccessfully**: error message “Something went wrong while editing/adding/deleting greenhouse, try again.”, changes are not saved in the database
-- **Involved classes**: User, Sensorstation
+- **Involved classes**: User, SensorStation
 
 **Manage access points**
-- **Precondition**:  Userrole=Admin
+- **Precondition**: UserRole=ADMIN
 - **Process**: admin calls page to manage access points, then chooses to either edit, add or delete.
-- **Success**: message "edited/added/deleted  successfully" is displayed, changes to access point are stored persistently in the database
+- **Success**: message "edited/added/deleted successfully" is displayed, changes to access point are stored persistently in the database
 - **Unsuccessfully**: error message “Something went wrong while editing/adding/deleting greenhouse, try again.”, changes are not saved in the database
-- **Involved classes**: User, Accesspoint
+- **Involved classes**: User, AccessPoint
 
 **Start search for sensor stations on access point**
-- **Precondition**:  Userrole=Admin 
+- **Precondition**: UserRole=ADMIN 
 - **Process**: admin calls page to manage access points, then clicks on "search for greenhouses".
 - **Success**: message "searching for greenhouses..." is displayed, access point receives instruction to start search
 - **Unsuccessfully**: error message “Something went wrong while searching for greenhouses, try again.”
-- **Involved classes**: User, Sensorstation
+- **Involved classes**: User, SensorStation
 
 **Link access point to sensor station**
-- **Precondition**:  Userrole=Admin
+- **Precondition**: UserRole=ADMIN
 - **Process**: admin calls page to access points, clicks on "add greenhouse" and chooses from available greenhouses
 - **Success**: message "added greenhouse successfully" is displayed, changes to greenhouse and access point are stored persistently in the database
 - **Unsuccessfully**: error message “Something went wrong while adding greenhouse, try again.”, changes are not saved in the database
-- **Involved classes**: User, Sensorstation
+- **Involved classes**: User, SensorStation
 
 **Assign greenhouses to gardeners**
-- **Precondition**:  Userrole=Admin
+- **Precondition**: UserRole=ADMIN
 - **Process**: admin calls page to manage greenhouses, selects a specific greenhouse, clicks on assign gardener, then chooses gardener
 - **Success**: message "assigned gardener successfully" is displayed, changes to greenhouse and gardener are stored persistently in the database
 - **Unsuccessfully**: error message “Something went wrong while assigning gardener to greenhouse, try again.”, changes are not saved in the database
-- **Involved classes**: User, Sensorstation
+- **Involved classes**: User, SensorStation
 
 **Print URL as QR-Code**
-- **Precondition**:  Userrole=Admin 
+- **Precondition**: UserRole=ADMIN 
 - **Process**: admin calls page to manage greenhouses, selects a specific greenhouse, then clicks on "print QR-Code" 
 - **Success**: a file containing the QR-Code is downloaded as image
 - **Unsuccessfully**: error message “Something went wrong while printing QR-Code, try again.”, changes are not saved in the database
-- **Involved classes**: User, Sensorstation
+- **Involved classes**: User, SensorStation
 
 **Assign UUID to sensor station**
-- **Precondition**:  Userrole=Admin, Person who approaches the sensor station is assumed to be an admin and not just a random user
+- **Precondition**: UserRole=ADMIN, Person who approaches the sensor station is assumed to be an admin and not just a random user
 - **Process**: Admin flips the dip switch, UUID is assigned automatically
 - **Success**: UUID is updated persistently in database
 - **Unsuccessfully**: UUID is not saved in the database, error message "sensor station could not be initialized" is displayed on admin main page
-- **Involved classes**: Sensorstation
+- **Involved classes**: SensorStation
 
 **View system logs**
-- **Precondition**:  Userrole=Admin 
+- **Precondition**: UserRole=ADMIN 
 - **Process**: admin calls page to view system logs
 - **Success**: page to display system logs appears
 - **Unsuccessfully**: page to display system logs is unreachable
@@ -107,25 +108,25 @@ In the following, actors are written in `code font` to distinguish them from oth
 ### Actor: Gardener
 
 **Change transmission intervals:**
-- **Precondition**:  Userrole=Gardener, SS is assigned to you 
-- **Process**: gardener selects sensorstation, clicks edit, types in the new transmission interval in the right field and confirms
+- **Precondition**: UserRole=GARDENER, SS is assigned to you 
+- **Process**: gardener selects sensor station, clicks edit, types in the new transmission interval in the right field and confirms
 - **Success**: message “Updated successfully” is being displayed, from the moment when the AP sends data the next time, the new interval is being transmitted to the AP
-- **Unsuccessfully**: error message “Something went wrong while editing the sensorstation, try again.”
-- **Involved classes**: User, Accesspoint, Sensorstation
+- **Unsuccessfully**: error message “Something went wrong while editing the sensor station, try again.”
+- **Involved classes**: User, AccessPoint, SensorStation
 
 **Adjust thresholds:**
-- **Precondition**:  Userrole=Gardener, SS is assigned to you 
-- **Process**: gardener selects sensorstation, clicks edit, types in the new thresholds for the categories he would like to change and confirms
+- **Precondition**: UserRole=GARDENER, SS is assigned to you 
+- **Process**: gardener selects senso rstation, clicks edit, types in the new thresholds for the categories he would like to change and confirms
 - **Success**: message “Updated successfully” is being displayed, thresholds are adjusted
-- **Unsuccessfully**: error message “Something went wrong while editing the sensorstation, try again.”
-- **Involved classes**: User, Sensorstation
+- **Unsuccessfully**: error message “Something went wrong while editing the sensor station, try again.”
+- **Involved classes**: User, SensorStation
 
 **Delete images:**
-- **Precondition**:  Userrole=Gardener, Sensorstation is assigned to you and there are pictures in the image gallery
+- **Precondition**: UserRole=GARDENER, sensor station is assigned to you and there are pictures in the image gallery
 - **Process**: gardener selects photo to delete, clicks on delete-button and confirms
 - **Success**: message “Deleted successfully” is being displayed, delete photos are not visible anymore in image gallery
 - **Unsuccessfully**: error message “Something went wrong while deleting the pictures, try again.”
-- **Involved classes**: Sensorstation, User
+- **Involved classes**: SensorStation, User
 
 
 
@@ -150,7 +151,7 @@ In the following, actors are written in `code font` to distinguish them from oth
 - **Process**: User clicks library on sideboard, there he can choose plants to add to his dashboard
 - **Success**: message “Plant added successfully to your dashboard” and when returning to dashboard, user sees added plants
 - **Unsuccessfully**: plants aren’t added to dashboard, shouldn’t happen; if so retry button to add plant
-- **Involved classes**: User, Sensorstation
+- **Involved classes**: User, SensorStation
 
 ### Actor: Visitor
 
@@ -159,14 +160,14 @@ In the following, actors are written in `code font` to distinguish them from oth
 - **Process**: Visitor scans QR-code with phone
 - **Success**: Visitor sees image gallery corresponding to plant
 - **Unsuccessfully**: Either not working at all or being redirected to an error page, that the scanned link isn’t available 
-- **Involved classes**: Sensorstation
+- **Involved classes**: SensorStation
 
 **Upload photographs:**
-- **Precondition**:  Visitor scanned QR - code successfully
+- **Precondition**: Visitor scanned QR - code successfully
 - **Process**: Visitor clicks on button to upload photo, selects photo and confirms
 - **Success**: message “Upload successful” is being displayed, added photo is in image gallery
 - **Unsuccessfully**: upload is being interrupted after a certain amount of time and visitor sees image gallery again, without his photos added
-- **Involved classes**: Sensorstation
+- **Involved classes**: SensorStation
 
 
 ### Actor: Access point
@@ -180,14 +181,14 @@ In the following, actors are written in `code font` to distinguish them from oth
 **Pair with multiple sensor stations (Arduinos)**
 - **Precondition**: System is running, Bluetooth is active, sensor stations are running
 - **Process**: Access point searches for sensor station to connect to and saves the connection in the database
-- **Success**: Connection is established and  sensor station (information) is stored in the database
+- **Success**: Connection is established and sensor station (information) is stored in the database
 - **Unsuccessfully**: Connection is not established, admin is notified about it
 - **Involved classes**: Access Point, web server, admin, sensor station
 
 **Detect if sensor goes down**
 - **Precondition**: System is running, Bluetooth is active, sensor stations are down
 - **Process**: Access point doesn’t get new information from the sensor station
-- **Success**: Access point notifies web server that sensorstation is down, starts audiovisual information on sensor station
+- **Success**: Access point notifies web server that sensor station is down, starts audiovisual information on sensor station
 - **Unsuccessfully**: Access Point is also down. Admin is notified about it
 - **Involved classes**: Access Point, web server, admin, sensor station
 
@@ -212,14 +213,14 @@ In the following, actors are written in `code font` to distinguish them from oth
 - **Unsuccessfully**: Log file is not saved. Data is missing or log file destroyed
 - **Involved classes**: Access Point
 
-### Actor: Sensorstation
+### Actor: SensorStation
 
 **Search for an access point to pair with (via BLE) when a button is pressed**
 - **Precondition**: System is running
 - **Process**: Button is pressed to enter pair mode
-- **Success**: Sensorstation is paired with access point
-- **Unsuccessfully**: Sensorstation is not paired, admin gets notified
-- **Involved classes**: Sensorstation, Access Point, Admin
+- **Success**: SensorStation is paired with access point
+- **Unsuccessfully**: SensorStation is not paired, admin gets notified
+- **Involved classes**: SensorStation, Access Point, Admin
 
 
 **Transmit data to paired access point**
@@ -227,7 +228,7 @@ In the following, actors are written in `code font` to distinguish them from oth
 - **Process**: Sensor station sends data to access point via BLE
 - **Success**: Data gets transferred and saved in access point
 - **Unsuccessfully**: data is not sent, admin gets notified
-- **Involved classes**: Sensorstation, Access Point, Admin
+- **Involved classes**: SensorStation, Access Point, Admin
 
 **Read data from sensors**
 - **Precondition**: System is running
