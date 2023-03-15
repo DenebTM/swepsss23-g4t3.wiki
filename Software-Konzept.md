@@ -74,9 +74,9 @@ In the following, actors are written in `code font` to distinguish them from oth
 
 **Select plants to display:**
 - **Precondition**: `user` is logged in, system is running
-- **Process**: `user` clicks library on sideboard, there they can choose plants to add to their dashboard
-- **Success**: message “Plant added successfully to your dashboard” and when returning to dashboard, `user` sees added plants
-- **Unsuccessfully**: plants aren’t added to dashboard, shouldn’t happen; if so retry button to add plant
+- **Process**: `user` clicks on filter button at top of screen and can select plants to view in dashboard overview
+- **Success**: the user only sees summary statistics for the selected plants
+- **Unsuccessfully**: an error message will be displayed and the user can try again
 - **Involved classes**: User, SensorStation
 
 ### Actor: Visitor
@@ -103,10 +103,10 @@ In the following, actors are written in `code font` to distinguish them from oth
 - **Success**: `access point` establishes connection to web server
 - **Unsuccessfully**: connection is not established, `admin` is notified about it
 
-**Pair with multiple `sensor station`s (Arduinos)**
-- **Precondition**: system is running, BLE is active, `sensor station`s are running
+**Pair with multiple sensor stations (Arduinos)**
+- **Precondition**: system is running, BLE is active, at least one `sensor station` is running
 - **Process**: `access point` searches for `sensor station` to connect to and saves the connection in the database
-- **Success**: connection is established and `sensor station` (information) is stored in the database
+- **Success**: connection is established and `sensor station` (information) is stored in the database. Any existing connections to other sensor stations are not modified.
 - **Unsuccessfully**: connection is not established, `admin` is notified about it
 
 **Detect if sensor goes down**
