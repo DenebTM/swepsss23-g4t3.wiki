@@ -173,56 +173,66 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - **Process**: Access point starts config.yaml file and connects to the web server via wifi and IP address
 - **Success**: Access point establishes connection to web server
 - **Unsuccessfully**: Connection is not established, admin is notified about it
+- **Involved classes**: Access Point, web server, admin
 
 **Pair with multiple sensor stations (Arduinos)**
 - **Precondition**: System is running, Bluetooth is active, sensor stations are running
 - **Process**: Access point searches for sensor station to connect to and saves the connection in the database
 - **Success**: Connection is established and  sensor station (information) is stored in the database
 - **Unsuccessfully**: Connection is not established, admin is notified about it
+- **Involved classes**: Access Point, web server, admin, sensor station
 
 **Detect if sensor goes down**
 - **Precondition**: System is running, Bluetooth is active, sensor stations are down
 - **Process**: Access point doesn’t get new information from the sensor station
 - **Success**: Access point notifies web server that sensorstation is down, starts audiovisual information on sensor station
 - **Unsuccessfully**: Access Point is also down. Admin is notified about it
+- **Involved classes**: Access Point, web server, admin, sensor station
 
 **Submit data to web server**
 - **Precondition**: System is running, Bluetooth is active, data was received from sensor station
 - **Process**: Access point sends data to web server via wifi
 - **Success**: Web server receives data
 - **Unsuccessfully**: Web server doesn’t receive data. Admin is notified
+- **Involved classes**: Access Point, web server
 
 **Delete sensor data after successful transmission**
 - **Precondition**: System is running, connection to web server is active, data was received from sensor station
 - **Process**: Access point deletes data after confirming success of transmission
 - **Success**: Access point sends data, receives confirmation and deletes database entries
 - **Unsuccessfully**: Confirmation is not received, access point saves data for now
+- **Involved classes**: Access Point, web server
 
 **Create log file about communication with sensor stations and web server**
 - **Precondition**: System is running, connection to web server and sensor stations is active
 - **Process**: Access point logs all connection data and saves it into a log file
 - **Success**: Access point saves log file
 - **Unsuccessfully**: Log file is not saved. Data is missing or log file destroyed
+- **Involved classes**: Access Point
 
 ### Actor: Sensorstation
 
 **Search for an access point to pair with (via BLE) when a button is pressed**
 - **Precondition**: System is running
 - **Process**: Button is pressed to enter pair mode
-- **Success**: Sensor station is paired with access point
-- **Unsuccessfully**: sensor station is not paired, admin gets notified
+- **Success**: Sensorstation is paired with access point
+- **Unsuccessfully**: Sensorstation is not paired, admin gets notified
+- **Involved classes**: Sensorstation, Access Point, Admin
+
 
 **Transmit data to paired access point**
 - **Precondition**: System is running, connection to sensor station active
 - **Process**: Sensor station sends data to access point via BLE
 - **Success**: Data gets transferred and saved in access point
 - **Unsuccessfully**: data is not sent, admin gets notified
+- **Involved classes**: Sensorstation, Access Point, Admin
 
 **Read data from sensors**
 - **Precondition**: System is running
 - **Process**: Sensor station gathers and prepares data
 - **Success**: Data is read and processed
 - **Unsuccessfully**: Data is not processed, admin gets notified
+- **Involved classes**: Access Point, Admin
 
 
 # 3. Klassendiagramm
