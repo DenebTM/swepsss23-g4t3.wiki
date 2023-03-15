@@ -1,8 +1,8 @@
-Software Konzept: Deadline V1 <b>16.03.2023</b>
+The following document summarises the project architecture, use cases, documentation diagrams, and implementation plan.
 
 [[_TOC_]]
 
-# 1. Systemüberblick
+# 1. System Overview
 
 The aim of this project is to enable non-gardeners to grow plants by integrating intelligent greenhouses in their homes or workplaces. The system should monitor the plants’ environment and communicate boundary violations audio-visually.
 
@@ -15,20 +15,22 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 
 # 2. Use Cases
 
-> Dieser Abschnitt gibt einen Überblick über die Akteuer und deren Anforderungen an das System. Hierzu soll ein Use Case Diagramm erstellt werden und mit entsprechenden textuellen Beschreibungen der Use Cases (Vorbedingung, Basisablauf, Alternativen, involvierte Klassen, vgl. Unterlagen Workshop 2) ergänzt werden. Orientieren Sie sich für diesen Abschnitt an den Folien aus Workshop 2 und dem in Workshop 2 besprochenen Beispiel (Terminverwaltung).
+This section summarises use cases for the developed software.
 
 ## Actors
-- Admins
-- Gardeners
-- Users
-- Guests
-- Sensor station (Arduino)
-- Access points (Raspberry Pi)
+- `admins`
+- `gardeners`
+- `users`
+- `visitors`
+- `sensor stations` (Arduino)
+- `access points` (Raspberry Pi)
 
-## Use-case-diagramm
+## Use Case Diagram
 [Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
 
-## Use cases per actor
+## Use Cases Per Actor
+
+In the following, actors are written in `code font` to distinguish them from other nouns.
 
 ### Actor: Admin
 
@@ -235,11 +237,11 @@ Users can have one of the roles of administrator, gardener, or user. Admins have
 - **Involved classes**: Access Point, Admin
 
 
-# 3. Klassendiagramm
+# 3. Class Diagram
 
 ![SE23_G4T3_UML-Class_Diagram.drawio](uploads/d6fe8753b8c854e57f224e8f246083af/SE23_G4T3_UML-Class_Diagram.drawio.png)
 
-# 4. SW-Architektur
+# 4. Software Architecture [WIP]
 
 > Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem arc42[¹] Template dokumentieren. 
 Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
@@ -254,7 +256,7 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 - T5: If the BLE connection is dropped, then the Raspberry Pi should attempt to reconnect. If this cannot be successfully done within a certain amount of time (same as T1), then the Pi should communicate this to the backend and a message should be shown in the web app.
 
 
-# 6. GUI Prototyp
+# 6. GUI Prototype
 
 An interactive Figma mood board is viewable [here](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1). The main body of the mood board is shown below:
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
