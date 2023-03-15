@@ -101,6 +101,8 @@ The main body of the mood board is shown below.
 > - In welchen Inkrementen wird das System implementiert (wann sind diese Inkremente fertig und welche Funktionalität ist in ihnen umgesetzt?) Bitte beachten Sie, dass ein Inkrement ein qualitätsgesichertes, lauffähiges Stück Software darstellt.
 > - Welche anderen Aufgaben werden bis wann erledigt?
 
+![projektplan_first_try](uploads/2fda87aa9c6d07a5e5be5bbb39ef6bfd/projektplan_first_try.png)
+
 ## Responsibilities
 - Jamie _frontend_
 - REDACTED-4 and REDACTED-3 _backend_: database, services, REST connections to frontend and Raspberry Pi
