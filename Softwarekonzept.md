@@ -234,8 +234,8 @@ In the following, the actors in each use case are written in `code font` to dist
 
 
 # 3. Class Diagram
+![Class_Diagram](uploads/82da5b75c554166348f7bdec905a2555/Class_Diagram.png)
 
-![SE23_G4T3_UML-Class_Diagram.drawio](uploads/d6fe8753b8c854e57f224e8f246083af/SE23_G4T3_UML-Class_Diagram.drawio.png)
 
 # 4. Software Architecture [WIP]
 
@@ -256,6 +256,7 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 An interactive Figma mood board is viewable [here](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1). The main body of the mood board is shown below:
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
+
 
 # 7. Projektplan
 
