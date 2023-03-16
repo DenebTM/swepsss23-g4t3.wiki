@@ -6,19 +6,19 @@
     <th>Anmerkung</th>
   </tr>
   <tr>
-    <td>06.03.23</td>
+    <td>06.03.2023</td>
     <td>2:00</td>
     <td>Proseminar</td>
     <td>Initial proseminar</td>
   </tr>
   <tr>
-    <td>07.03.23</td>
+    <td>07.03.2023</td>
     <td>2:00</td>
     <td>Workshop</td>
     <td>SE Workshop 1</td>
   </tr>
   <tr>
-    <td>08.03.23</td>
+    <td>08.03.2023</td>
     <td>2:00</td>
     <td>Workshop</td>
     <td>SE Workshop 2</td>
@@ -42,7 +42,7 @@
     <td>Klassendiagramm finalisieren, Wiki erstellen</td>
   </tr>
   <tr>
-    <td>15.03.23</td>
+    <td>15.03.2023</td>
     <td>3:00</td>
     <td>Workshop</td>
     <td>SE Workshop 3 (Arduino)</td>
