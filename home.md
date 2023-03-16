@@ -16,7 +16,7 @@
 
 ### Documentation
 
-[Software Konzept](Software Konzept) `Status: WIP`
+[Softwarekonzept](Softwarekonzept) `Status: WIP`
 
 [Testdrehbuch](Testdrehbuch) `Status: WIP`
 
