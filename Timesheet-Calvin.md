@@ -15,13 +15,13 @@
     <td>07.03.23</td>
     <td>2:00</td>
     <td>Workshop</td>
-    <td>SE workshop 1</td>
+    <td>SE Workshop 1</td>
   </tr>
   <tr>
     <td>08.03.23</td>
     <td>2:00</td>
     <td>Workshop</td>
-    <td>SE workshop 2</td>
+    <td>SE Workshop 2</td>
   </tr>
   <tr>
     <td>09.03.2023</td>
@@ -40,5 +40,17 @@
     <td>2:30</td>
     <td>Gemeinsame Ausarbeitung Softwarekonzept</td>
     <td>Klassendiagramm finalisieren, Wiki erstellen</td>
+  </tr>
+  <tr>
+    <td>15.03.23</td>
+    <td>3:00</td>
+    <td>Workshop</td>
+    <td>SE Workshop 3 (Arduino)</td>
+  </tr>
+  <tr>
+    <td>15.03.2023</td>
+    <td>2:00</td>
+    <td>Personal milestones, Klassendiagramm</td>
+    <td></td>
   </tr>
 <table>
