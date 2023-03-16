@@ -265,9 +265,9 @@ An interactive Figma mood board is viewable [here](https://www.figma.com/file/Vg
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
 
 
-# 7. Projektplan
+# 7. Project plan (Timeline)
+![projektplan_final](uploads/e3231ebd8342bab4d65fbcfa7f2056b5/projektplan_final.png)
 
-![projektplan_first_try](uploads/77b2b35a7ddc9f733d7a43e39d7bba1e/projektplan_first_try.png)
 ## Responsibilities
 
 | Name               | Tasks           |
