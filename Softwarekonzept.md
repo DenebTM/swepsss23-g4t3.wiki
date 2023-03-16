@@ -12,6 +12,8 @@ Every sensor station is connected to one access point via Bluetooth LE and sends
 
 Users can have one of the roles of administrator, gardener, or user. Admins have the rights of every other role. Gardeners can set the time interval in which their assigned access points send data, adjust the ranges of acceptable sensor values, and manage the photo gallery for plants in their assigned greenhouses. Users can log in and select plants to see in a central dashboard. Admins can manage users, sensor stations, assign a UUID to a greenhouse, and print out a corresponding QR-Code which can be attached to the greenhouse so that its photo gallery can be accessed without logging in. Admins also manage access points and assign greenhouses to gardeners.
 
+For simplicity, communication between the backend and access point is unidirectional, with the access point being the initiator of each transmission. Actions that are initiated on the backend - such as configuration changes or requests to add a greenhouse - are communicated to the access point by means of regular polling.
+
 
 # 2. Use Cases
 
