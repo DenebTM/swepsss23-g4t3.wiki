@@ -53,4 +53,10 @@
     <td>Personal milestones, Klassendiagramm</td>
     <td></td>
   </tr>
+  <tr>
+    <td>19.03.2023</td>
+    <td>5:00</td>
+    <td>Schaltplan erstellen</td>
+    <td></td>
+  </tr>
 <table>
