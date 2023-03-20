@@ -47,4 +47,10 @@
     <td>Implementierung</td>
     <td>Grundlegende implementierung der Modellklassen</td>
   </tr>
+<tr>
+    <td>20.03.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme an zweiter PS Einheit</td>
+  </tr>
 <table>
