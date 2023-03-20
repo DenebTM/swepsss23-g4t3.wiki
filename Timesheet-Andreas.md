@@ -41,4 +41,10 @@
     <td>Arduino Workshop</td>
     <td>Arduino Workshop</td>
   </tr>
+  <tr>
+    <td>20.03.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Erster Ps Termin</td>
+  </tr>
 <table>
