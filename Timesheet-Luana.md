@@ -41,4 +41,10 @@
     <td>Teammeeting</td>
     <td>Ausarbeitung Softwarekonzept</td>
   </tr>
+<tr>
+    <td>19.03.2023</td>
+    <td>2:00</td>
+    <td>Implementierung</td>
+    <td>Grundlegende implementierung der Modellklassen</td>
+  </tr>
 <table>
