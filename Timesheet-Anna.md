@@ -65,7 +65,12 @@
     <td>programming</td>
     <td>Login jwt Token und Postman setup</td>
   </tr>
-
+  <tr>
+    <td>20.03.2023</td>
+    <td>1:00</td>
+    <td>planning</td>
+    <td>Hinzufügen von Issues abgeleitet aus Projektplan und Issues zum Feedback vom Softwarekonzept </td>
+  </tr>
 <table>
 
 _current sum = 21h_
