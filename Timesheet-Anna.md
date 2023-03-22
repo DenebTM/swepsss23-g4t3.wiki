@@ -53,6 +53,19 @@
     <td>Softwarekonzept</td>
     <td>Beschreibung Use cases von Gärtner, User und Visitor, grafische Darstellung Projektplan</td>
   </tr>
+  <tr>
+    <td>20.03.2023</td>
+    <td>2:00</td>
+    <td>2. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+  <tr>
+    <td>20.03.2023</td>
+    <td>3:00</td>
+    <td>programming</td>
+    <td>Login jwt Token und Postman setup</td>
+  </tr>
+
 <table>
 
 _current sum = 16h_
@@ -64,12 +77,6 @@ _current sum = 16h_
     <th>Dauer</th>
     <th>Primäre Tätigkeit</th>
     <th>Anmerkung</th>
-  </tr>
-  <tr>
-    <td>20.03.2023</td>
-    <td>2:00</td>
-    <td>2. LV-Einheit</td>
-    <td>Teilnahme an PS Einheit</td>
   </tr>
   <tr>
     <td>17.04.2023</td>
