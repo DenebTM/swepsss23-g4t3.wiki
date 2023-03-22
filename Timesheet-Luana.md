@@ -53,4 +53,10 @@
     <td>LV-Einheit</td>
     <td>Teilnahme an zweiter PS Einheit</td>
   </tr>
+<tr>
+    <td>22.03.2023</td>
+    <td>3:00</td>
+    <td>Implementierung</td>
+    <td>Modellklassen, Recherche Logging, Mariadb und Docker</td>
+  </tr>
 <table>
