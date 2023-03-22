@@ -68,7 +68,7 @@
 
 <table>
 
-_current sum = 16h_
+_current sum = 21h_
 
 ## Zukünftige PS Einheiten
 <table>
