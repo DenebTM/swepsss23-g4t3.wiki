@@ -59,4 +59,10 @@
     <td>Implementierung</td>
     <td>Modellklassen, Recherche Logging, Mariadb und Docker</td>
   </tr>
+<tr>
+    <td>24.03.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Bugfixing</td>
+  </tr>
 <table>
