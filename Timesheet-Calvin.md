@@ -1,9 +1,9 @@
 <table>
   <tr>
-    <th>Datum</th>
-    <th>Dauer</th>
-    <th>Primäre Tätigkeit</th>
-    <th>Anmerkung</th>
+    <th>Date</th>
+    <th>Time (hh:mm)</th>
+    <th>Primary activity</th>
+    <th>Comment</th>
   </tr>
   <tr>
     <td>06.03.2023</td>
@@ -26,20 +26,20 @@
   <tr>
     <td>09.03.2023</td>
     <td>3:00</td>
-    <td>Gemeinsame Ausarbeitung Softwarekonzept</td>
-    <td>Klassendiagramm konzipieren, Kommunikationswege einrichten</td>
+    <td>Team meeting</td>
+    <td>Software concept, class diagram, set up team communication</td>
   </tr>
   <tr>
     <td>12.03.2023</td>
     <td>1:00</td>
-    <td>Klassendiagramm überarbeiten</td>
+    <td>Class diagram</td>
     <td></td>
   </tr>
   <tr>
     <td>13.03.2023</td>
     <td>2:30</td>
-    <td>Gemeinsame Ausarbeitung Softwarekonzept</td>
-    <td>Klassendiagramm finalisieren, Wiki erstellen</td>
+    <td>Team meeting</td>
+    <td>Software concept, finish class diagram, set up wiki</td>
   </tr>
   <tr>
     <td>15.03.2023</td>
@@ -50,13 +50,25 @@
   <tr>
     <td>15.03.2023</td>
     <td>2:00</td>
-    <td>Personal milestones, Klassendiagramm</td>
+    <td>Personal milestones, fix class diagram</td>
     <td></td>
   </tr>
   <tr>
     <td>19.03.2023</td>
     <td>5:00</td>
-    <td>Schaltplan erstellen</td>
+    <td>Create circuit diagram</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>20.03.2023</td>
+    <td>2:00</td>
+    <td>Proseminar</td>
+    <td>Review of project concept</td>
+  </tr>
+  <tr>
+    <td>24.03.2023</td>
+    <td>1:30</td>
+    <td>Try BLE stuff, fix circuit diagram<td>
     <td></td>
   </tr>
 <table>
