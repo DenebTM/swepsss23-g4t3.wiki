@@ -9,7 +9,7 @@
 | 15.03.23 | 4:00 | Software Concept Update | Improved GUI mockups, improved Wiki structure, added issues for all major frontend tasks, and worked on software concept use cases. |
 | 21.03.23 | 3:15 | Structural Wireframes | Created Figma project and reusable component and mocked Dashboard |
 | 23.03.23 | 2:00 | Code Review and Wireframes | Reviewed !4 and created a second version of the dashboard with activity log |
-| 23.03.23 | 6:15 | Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview and photo gallery |
+| 23.03.23 | 11:15 | Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview, photo gallery, admin home, and user management pages |
 <table>
 <tr></tr>
 </table>
