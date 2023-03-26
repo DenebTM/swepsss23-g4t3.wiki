@@ -65,4 +65,10 @@
     <td>Implementierung</td>
     <td>Bugfixing</td>
   </tr>
+<tr>
+    <td>26.03.2023</td>
+    <td>3:00</td>
+    <td>Implementierung</td>
+    <td>Modellklassen und Repositories</td>
+  </tr>
 <table>
