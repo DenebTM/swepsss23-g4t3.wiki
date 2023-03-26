@@ -71,4 +71,10 @@
     <td>Try BLE stuff, fix circuit diagram<td>
     <td></td>
   </tr>
+  <tr>
+    <td>26.03.2023</td>
+    <td>1:30</td>
+    <td>UML work</td>
+    <td></td>
+  </tr>
 <table>
