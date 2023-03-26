@@ -10,7 +10,7 @@
 | 21.03.23 | 3:15 | Structural Wireframes | Created Figma project and reusable component and mocked Dashboard |
 | 23.03.23 | 2:00 | Code Review and Wireframes | Reviewed !4 and created a second version of the dashboard with activity log |
 | 23.03.23 | 11:15 | Structural Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview, photo gallery, admin home, and user management pages |
-| 23.03.23 | 04:15| Structural Wireframes | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management. |
+| 23.03.23 | 04:45| Structural Wireframes | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management. |
 <table>
 <tr></tr>
 </table>
