@@ -61,7 +61,7 @@
   </tr>
 <tr>
     <td>24.03.2023</td>
-    <td>0:30</td>
+    <td>2:00</td>
     <td>Implementierung</td>
     <td>Bugfixing</td>
   </tr>
