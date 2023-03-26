@@ -261,11 +261,13 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 # 6. GUI Prototype
 
-GUI development was split into three phases:
-1. [Initial Moodboard](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1) (#1 )
-2. [Structural Wireframes](https://www.figma.com/file/xzK8shKu0CYUE641UjDb01/Structural-Wireframes?node-id=11-1833&t=Nhf0pAR7MktXgj4g-0) (#13 )
-3. High-Fidelity Wireframes `WIP` (#18 )
-
+GUI development was split into three distinct phases:
+| Phase   | Figma Link | Summary   | Issue     |
+| ------- | ---------- |---------- | --------- |
+|  1      | [Initial Moodboard](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1) |  Initial ideas, comparison with existing products, and rough app structure | #1   |
+|  2      | [Structural Wireframes](https://www.figma.com/file/xzK8shKu0CYUE641UjDb01/Structural-Wireframes?node-id=11-1833&t=Nhf0pAR7MktXgj4g-0)  |  Add page structure and hierarchy, links, and UI components (Material Design) | #13  |
+|  3      | High-Fidelity Wireframes (`WIP`)  |  Add colour scheme, icons, and spacing considerations | #18  |
+ 
 The main body of the mood board is shown below:
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
 
