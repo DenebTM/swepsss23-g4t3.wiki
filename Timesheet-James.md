@@ -1,14 +1,14 @@
-| Date | Time (h:mm) | Primary Activity | Comment |
+| Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
-| 06.03.23 | 2:00 | Proseminar | Initial proseminar. |
-| 07.03.23 | 2:00 | Workshop | SE workshop 1. |
-| 08.03.23 | 2:00 | Lecture | SE workshop 2. |
-| 09.03.23 | 2:30 | Project Overview | Read project description and started software concept. Collaboratively worked on the entity diagram and UML. |
-| 12.03.23 | 4:00 | GUI Sketches | Created Figma mood board and worked on software concept. |
-| 13.03.23 | 2:30 | Project Meeting | Collaborative work on software concept and wiki. |
-| 15.03.23 | 4:00 | Software Concept Update | Improved GUI mockups, improved Wiki structure, added issues for all major frontend tasks, and worked on software concept use cases. |
-| 21.03.23 | 3:15 | Structural Wireframes | Created Figma project and reusable component and mocked Dashboard |
-| 23.03.23 | 2:00 | Code Review and Wireframes | Reviewed !4 and created a second version of the dashboard with activity log |
+| 06.03.23 | 02:00 | Proseminar | Initial proseminar. |
+| 07.03.23 | 02:00 | Workshop | SE workshop 1. |
+| 08.03.23 | 02:00 | Lecture | SE workshop 2. |
+| 09.03.23 | 02:30 | Project Overview | Read project description and started software concept. Collaboratively worked on the entity diagram and UML. |
+| 12.03.23 | 04:00 | GUI Sketches | Created Figma mood board and worked on software concept. |
+| 13.03.23 | 02:30 | Project Meeting | Collaborative work on software concept and wiki. |
+| 15.03.23 | 04:00 | Software Concept Update | Improved GUI mockups, improved Wiki structure, added issues for all major frontend tasks, and worked on software concept use cases. |
+| 21.03.23 | 03:15 | Structural Wireframes | Created Figma project and reusable component and mocked Dashboard |
+| 23.03.23 | 02:00 | Code Review and Wireframes | Reviewed !4 and created a second version of the dashboard with activity log |
 | 26.03.23 | 11:15 | Structural Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview, photo gallery, admin home, and user management pages |
 | 27.03.23 | 12:15 | Structural Wireframes & API Definition | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management. Then defined REST API format for all frontend routes in Postman. |
 <table>
