@@ -1,4 +1,4 @@
-# Plant Health Plant Hub - Team G4T3
+# Plant Health Project - Team G4T3
 
 > Ein kurzer Überblick über das Projekt
 
