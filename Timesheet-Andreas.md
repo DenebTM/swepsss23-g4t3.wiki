@@ -53,4 +53,10 @@
     <td>Workshop Python Rest und Co.</td>
     <td>Workshop Python Rest und Co.</td>
   </tr>
+  <tr>
+    <td>27.03.2023</td>
+    <td>1:00</td>
+    <td>Team-Meeting</td>
+    <td>Review Sprint 1 and other Stuff</td>
+  </tr>
 <table>
