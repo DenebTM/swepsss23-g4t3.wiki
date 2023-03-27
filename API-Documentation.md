@@ -21,7 +21,7 @@ PlantHealth
 ```
 
 
-#### Testing a Route
+#### Testing a Request
 
 1. Start the backend locally with `spring-boot:run`.
 2. Make sure the Postman environment `Development` is set to set required environment variables.
