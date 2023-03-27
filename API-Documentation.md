@@ -50,3 +50,9 @@ APIs/PlantHealth
     b) Add the request (i.e. `get:`, `put:`, `post:`, or `delete:`) inside the `myPath.yaml` file including the expected body and response types. It might be useful to define new reusable schemas: see existing definitions for examples. Add error responses if relevant.
 
 3. Add an example request in the correct folder of `APIs/PlantHealth/...` and test that it works as expected. If creating a new collection for which the user needs to be logged in, make sure that auth type `Bearer Token` is set with Token value `{{JWT}}` to send the JWT with each request.
+
+
+# Related Issues
+
+- Frontend <-> REST API: #31 
+- Raspberry Pi <-> REST API: #60 
