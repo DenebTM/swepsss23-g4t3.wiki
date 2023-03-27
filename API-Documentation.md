@@ -6,7 +6,7 @@ The Raspberry Pi and React Frontend both communicate with a REST API defined in 
 
 Rest routes are documented in [Postman](https://www.postman.com/). To get started, download the Postman desktop client and log in with username `g7t3`.
 
-## API Definition
+### Postman Structure
 
 The Postman API is structured as follows:
 ```
@@ -21,7 +21,7 @@ PlantHealth
 ```
 
 
-#### Testing a Request
+### Testing a Request
 
 1. Start the backend locally with `spring-boot:run`.
 2. Make sure the Postman environment `Development` is set to set required environment variables.
@@ -30,7 +30,7 @@ PlantHealth
 5. Click "Send".
 ![image](uploads/629aaaec0d0f97c1e3f8ccacccf28987/image.png)
 
-#### Adding a New API Request
+### Adding a New API Request
 
 1. Check the API definition for an existing request that does what you want. If the request exists, then update the definition and/or the example request so that they are in agreement about the route structure, body, and response type.
 ![image](uploads/4189ae83a7b578d568ce76088adc7709/image.png)
