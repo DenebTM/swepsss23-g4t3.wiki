@@ -4,7 +4,7 @@ The Raspberry Pi and React Frontend both communicate with a REST API defined in 
 
 # Postman
 
-Rest routes are documented in [Postman](https://www.postman.com/).
+REST routes are documented in [Postman](https://www.postman.com/).
 
 ### Using The API Definition
 
