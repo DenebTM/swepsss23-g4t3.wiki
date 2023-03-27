@@ -9,8 +9,9 @@
 | 15.03.23 | 04:00 | Software Concept Update | Improved GUI mockups, improved Wiki structure, added issues for all major frontend tasks, and worked on software concept use cases. |
 | 21.03.23 | 03:15 | Structural Wireframes | Created Figma project and reusable component and mocked Dashboard |
 | 23.03.23 | 02:00 | Code Review and Wireframes | Reviewed !4 and created a second version of the dashboard with activity log |
-| 26.03.23 | 11:15 | Structural Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview, photo gallery, admin home, and user management pages (#13 ) |
-| 27.03.23 | 12:15 | Structural Wireframes & API Definition | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management (#13 ). Then defined REST API format for all frontend routes in Postman (#31 ). |
+| 25.03.23 | 11:15 | Structural Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview, photo gallery, admin home, and user management pages (#13 ) |
+| 26.03.23 | 12:15 | Structural Wireframes & API Definition | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management (#13 ). Then defined REST API format for all frontend routes in Postman (#31 ). |
+| 27.03.23 | 02:45 | REST API Wiki documentation & team meeting | Wrote additional Wiki page explaining REST docs and team planning meeting |
 <table>
 <tr></tr>
 </table>
