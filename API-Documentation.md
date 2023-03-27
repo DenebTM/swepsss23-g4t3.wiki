@@ -10,13 +10,13 @@ Rest routes are documented in [Postman](https://www.postman.com/). To get starte
 
 The Postman API is structured as follows:
 ```
-PlantHealth
+APIs/PlantHealth
 ├──Definition
-│   ├───index.yaml   -- Definition root. Defines all request paths.
-│   ├───schemas      -- Reusable object types (e.g. SensorStation, User, etc.)
-│   ├───responses    -- Reusable response objects
-│   ├───paths        -- Main source code 
-│   └───parameters   -- Reusable request parameters
+│   ├───index.yaml           -- Definition root. Defines all request paths.
+│   ├───schemas              -- Reusable object types (e.g. SensorStation, User, etc.)
+│   ├───responses            -- Reusable response objects
+│   ├───paths                -- Main source code 
+│   └───parameters           -- Reusable request parameters
 └──[runnable example requests]
 ```
 
