@@ -4,7 +4,15 @@ The Raspberry Pi and React Frontend both communicate with a REST API defined in 
 
 # Postman
 
-Rest routes are documented in [Postman](https://www.postman.com/). To get started, download the Postman desktop client and log in with username `g7t3`.
+Rest routes are documented in [Postman](https://www.postman.com/).
+
+### Using The API Definition
+
+1. Download the [Postman](https://www.postman.com/) desktop client and log in with username `g7t3`.
+2. Navigate to APIs.
+3. Click on `Definition` to preview the definition.
+4. Search for any required routes including expected body and response types.
+![image](uploads/4c54de7352536c38bbfd146d1f4f79eb/image.png)
 
 ### Postman Structure
 
@@ -32,9 +40,10 @@ APIs/PlantHealth
 
 ### Adding a New API Request
 
-1. Check the API definition for an existing request that does what you want. If the request exists, then update the definition and/or the example request so that they are in agreement about the route structure, body, and response type.
-![image](uploads/4189ae83a7b578d568ce76088adc7709/image.png)
-2. If the request does not exist, the create a route **definition** in `APIs/PlantHealth/Definition` definition using [OpenApi 3.0 format](https://swagger.io/docs/specification/basic-structure/):
+1. Check the API definition for an existing request that does what you want (see [Using The API Definition](Using The API Definition)). If the request exists, then update the definition and/or the example request so that they are in agreement about the route structure, body, and response type.
+![image](uploads/2eaf9657ac2b53f9eaa73f2fcaea89c8/image.png)
+
+2. If the request does not exist, the create a route **definition** in `APIs/PlantHealth/Definition` using [OpenApi 3.0 YAML format](https://swagger.io/docs/specification/basic-structure/):
 
     a) If the route _path_ does not yet exist, then add the route path to the `paths:` attribute in `APIs/PlantHealth/Definition/index.yaml` and create a `.yaml` file in `APIs/PlantHealth/Definition/paths/.../myPath.yaml` for the corresponding path. See existing routes for the structure.
 
