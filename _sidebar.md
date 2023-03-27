@@ -1,13 +1,13 @@
 ### [Home](home)
 
 ##### [Softwarekonzept](Softwarekonzept)
-1. [System Overview](Softwarekonzept##1-system-overview)
-2. [Use Cases](Softwarekonzept##2-use-cases)
-3. [Class Diagram](Softwarekonzept##3-class-diagram)
-4. [Software Architecture \[WIP\]](Softwarekonzept##4-software-architecture-wip)
-5. [Resiliency](Softwarekonzept##5-resiliency)
-6. [GUI Prototype](Softwarekonzept##6-gui-prototype)
-7. [Project plan (Timeline)](Softwarekonzept##7-project-plan-timeline)
+1. [System Overview](Softwarekonzept#1-system-overview)
+2. [Use Cases](Softwarekonzept#2-use-cases)
+3. [Class Diagram](Softwarekonzept#3-class-diagram)
+4. [Software Architecture \[WIP\]](Softwarekonzept#4-software-architecture-wip)
+5. [Resiliency](Softwarekonzept#5-resiliency)
+6. [GUI Prototype](Softwarekonzept#6-gui-prototype)
+7. [Project plan (Timeline)](Softwarekonzept#7-project-plan-timeline)
 
 ##### [Testdrehbuch](Testdrehbuch)
 
