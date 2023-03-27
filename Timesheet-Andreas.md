@@ -45,6 +45,12 @@
     <td>20.03.2023</td>
     <td>2:00</td>
     <td>LV-Einheit</td>
-    <td>Zweiter Ps Termin</td>
+    <td>Zweiter PS Termin</td>
+  </tr>
+  <tr>
+    <td>27.03.2023</td>
+    <td>2:00</td>
+    <td>Workshop Python Rest und Co.</td>
+    <td>Workshop Python Rest und Co.</td>
   </tr>
 <table>
