@@ -6,6 +6,8 @@ The Raspberry Pi and React Frontend both communicate with a REST API defined in 
 
 REST routes are documented in [Postman](https://www.postman.com/).
 
+:warning: :warning:  The [API Definition](https://www.postman.com/sweng-23/workspace/soft-eng-ss23/overview) should be the single source of truth for the routes and responses expected by the Raspberry Pi, Spring, and frontend to enable synchronisation across teams. Efforts should be made to communicate any changes and update the example routes accordingly. :warning: :warning: 
+
 ### Using The API Definition
 
 1. Download the [Postman](https://www.postman.com/) desktop client and log in with username `g7t3`.
