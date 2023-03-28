@@ -28,6 +28,8 @@
 
 [API Documentation](API Documentation) `Status: WIP`
 
+[Continuous Integration](Continuous Integration) `Status: WIP`
+
 ### Timesheets
 
 [Timesheet REDACTED-2](Timesheet REDACTED-2)
