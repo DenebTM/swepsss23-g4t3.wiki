@@ -172,14 +172,14 @@ In the following, the actors in each use case are written in `code font` to dist
 
 **Pair with web server**
 - **Precondition**: `web server` is running, `access point` is on and not yet connected to the `web server`
-- **Process**: `access point` starts _config_ script and connects to the `web server` via WiFi using a set IP address
+- **Process**: `access point` starts _config_ script and connects to the `web server` via WiFi using a set IP address, `Admin` needs to approve connection
 - **Success**: `access point` establishes connection to `web server`
 - **Unsuccessfully**: Connection is not established and this is saved in the error log of the `access point`
 - **Involved classes**: AccessPoint, AuditLogEntry
 
 **Pair with multiple sensor stations (Arduinos)**
 - **Precondition**: System is running, BLE is active, sensor stations are running
-- **Process**: `access point` searches for `sensor station` to connect with and saves the connection in the database
+- **Process**: `access point` searches for `sensor station` to connect with, sends list of available `sensor stations` to backend, `admin` chooses `sensor station` to connect, backend saves the connection in the database
 - **Success**: Connection is established and information about the `sensor station` is stored in the database of the `access point`. Any existing connections to other sensor stations are not modified.
 - **Unsuccessfully**: Connection is not established and this is saved in the error log of the `access point`
 - **Involved classes**: AccessPoint, AuditLogEntry, SensorStation
