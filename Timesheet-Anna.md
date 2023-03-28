@@ -83,9 +83,15 @@
     <td>reviewing</td>
     <td>Review MR !3 bezüglich Modellklassen</td>
   </tr>
+  <tr>
+    <td>27.03.2023</td>
+    <td>2:00</td>
+    <td>refactor</td>
+    <td>Abändern der Use Cases nach erhaltenem Feedback #55 and #10 </td>
+  </tr>
 <table>
 
-_current sum = 24h_
+_current sum = 26h_
 
 ## Zukünftige PS Einheiten
 <table>
