@@ -24,8 +24,9 @@ This section summarises use cases for the developed software.
 - `gardeners`: Gardeners can set the time interval in which they get data from their assigned sensor stations, adjust thresholds of sensor values, and manage the photo gallery for plants in their assigned greenhouses. 
 - `users`: Users can log in and select plants to see in a central dashboard. 
 - `visitors`: Can scan a QR code to see and upload photos of plants
+- `access points` (Raspberry Pi): handles communication between backend/frontend and sensor stations, collects data from sensorstation and sends it according to a adjustable timeinterval to the frontend
 - `sensor stations` (Arduino): constantly monitor sensor data consisting of humidity, air pressure, temperature, air quality, soil moisture, and light intensity. 
-- `access points` (Raspberry Pi)
+
 
 ## Use Case Diagram
 [Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
