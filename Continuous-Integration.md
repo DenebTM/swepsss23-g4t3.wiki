@@ -4,9 +4,23 @@ This page contains information about continuous integration and testing in the p
 
 [to add: MRs should never be merged if the pipeline is failing]
 
-### Sonarqube
+### SonarQube
 
-[to add: how can we log in on sonarqube? Which tests are run?]
+SonarQube website: https://qe-sonarqube.uibk.ac.at
+
+**TODO**: Update project files so that frontend code (once present) is analyzed, and unit tests are excluded from code coverage reports.
+
+After every push to the `main` and `dev` branches, the quality of the web server front- and backend code is automatically analyzed by SonarQube. This helps to catch potential security vulnerabilities, forgotten TODOs, "code smells" (hard-to-read or inefficient code), etc.
+
+![image](uploads/2e96c88530f549ab5e47c7c393196438/image.png)
+
+There is also a code browser that makes it easy to find out which lines of code are covered by unit tests (green) and which are not (red).
+
+![image](uploads/508340a078996c771397f0a72f014bf3/image.png)
+
+Analysis results are accessible to all project members at https://qe-sonarqube.uibk.ac.at under the project named "g4t3". The login details for this website are the same as other university services such as OpenOLAT. Any problems found during code analysis can be assigned to different team members
+
+**Note**: To access the SonarQube website from outside the university network, you must be connected to the university's Cisco AnyConnect VPN (in short, this allows your computer to access internal university resources as if it were local). Instructions on how to set up the VPN connection can be found [here](https://www.uibk.ac.at/zid/netz-komm/vpn/anyconnect/)
 
 ### JUnit
 
