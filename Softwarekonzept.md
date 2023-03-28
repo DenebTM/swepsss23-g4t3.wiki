@@ -185,11 +185,11 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: AccessPoint, AuditLogEntry, SensorStation
 
 **Detect if sensor goes down**
-- **Precondition**: System is running, BLE is active, and a previously connected `sensor station` goes offline
-- **Process**: `access point` does not get new information from the `sensor station`
-- **Success**: `access point` notifies `web server` that `sensor station` is down and triggers audiovisual output from the `sensor station`
-- **Unsuccessfully**: if the `access point` is also down then the `web server` will notify admins of this
-- **Involved classes**: AccessPoint, User, SensorStation
+- **Precondition**: System is running, BLE is active, and a previously connected `sensor station` has one or more sensors defect
+- **Process**: `access point` does not get new information from the `sensor station` for one specific sensor
+- **Success**: `access point` notifies `web server` that one specific sensor of `sensor station` is down and triggers audiovisual output from the `sensor station`
+- **Unsuccessfully**: if the `sensor station` is down, same result as success, but without audiovisual signal
+- **Involved classes**: AccessPoint, SensorStation
 
 **Submit data to web server**
 - **Precondition**: System is running, BLE is active, data has been received from at least one sensor station
