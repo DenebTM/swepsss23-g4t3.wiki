@@ -267,10 +267,30 @@ GUI development was split into three distinct phases:
 |  1      | [Initial Moodboard](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1) |  Initial ideas, comparison with existing products, and rough app structure | #1   |
 |  2      | [Structural Wireframes](https://www.figma.com/file/xzK8shKu0CYUE641UjDb01/Structural-Wireframes?node-id=11-1833&t=Nhf0pAR7MktXgj4g-0)  |  Add page structure and hierarchy, links, and UI components (Material Design) | #13  |
 |  3      | High-Fidelity Wireframes (`WIP`)  |  Add colour scheme, icons, and spacing considerations | #18  |
- 
-The main body of the mood board is shown below:
+
+## Screenshots
+The main body of the mood board is shown below. See the Figma project for more details.
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
 
+## Design Considerations
+
+Four key areas were considered in the design: usability, accessibility, responsiveness, and brand identity.
+
+### Usability
+
+[to add: how the design considers usability]
+
+### Accessibility
+
+[to add: how the design considers accessibility]
+
+### Responsiveness
+
+[to add: how the design considers responsiveness]
+
+### Brand Identity
+
+[to add: how the design represents PlantHealth in an attractive and consistent way]
 
 # 7. Project plan (Timeline)
 ![projektplan_final](uploads/e3231ebd8342bab4d65fbcfa7f2056b5/projektplan_final.png)
