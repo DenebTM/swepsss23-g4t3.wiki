@@ -1,6 +1,6 @@
 This page contains information about continuous integration and testing in the project.
 
-### Gitlabs
+### Gitlab
 
 [to add: MRs should never be merged if the pipeline is failing]
 
@@ -8,9 +8,9 @@ This page contains information about continuous integration and testing in the p
 
 SonarQube website: https://qe-sonarqube.uibk.ac.at
 
-**TODO**: Update project files so that frontend code (once present) is analyzed, and unit tests are excluded from code coverage reports.
+**TODO**: Update project files so that frontend code (once present) is analyzed, and unit tests are excluded from code coverage reports. _Also, is it possible to /Python code?
 
-After every push to the `main` and `dev` branches, the quality of the web server front- and backend code is automatically analyzed by SonarQube. This helps to catch potential security vulnerabilities, forgotten TODOs, "code smells" (hard-to-read or inefficient code), etc.
+After every push to the `main` and `dev` branches, the quality of the web server front- and backend code is automatically analyzed by SonarQube. This helps greatly to identify potential bugs, security vulnerabilities, forgotten TODOs, "code smells" (hard-to-read or inefficient code), etc. beyond the analysis tools built into the IDE, and should be looked over at least once a week to keep technical debt from adding up.
 
 ![image](uploads/2e96c88530f549ab5e47c7c393196438/image.png)
 
