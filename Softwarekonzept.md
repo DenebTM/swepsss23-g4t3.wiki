@@ -35,6 +35,7 @@ This section summarises use cases for the developed software.
 
 In the following, the actors in each use case are written in `code font` to distinguish them from other nouns.
 
+### Actor: Admin
 **Monitor sensor data from all access points**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` views dashboard and sees the data from all the `access points`
@@ -68,7 +69,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Process**: `admin` calls page to manage `access points`, then clicks on "search for sensor stations".
 - **Success**: message "searching for sensor stations..." is displayed, `access point` receives instruction to start search
 - **Unsuccessfully**: error message "Something went wrong while searching for sensor stations, please try again."
-- **Involved classes**: User, SensorStation
+- **Involved classes**: User, SensorStation, Accesspoint
 
 **Link access point to sensor station**
 - **Precondition**: UserRole=ADMIN
