@@ -19,6 +19,8 @@
 
 ##### [API Documentation](API Documentation)
 
+##### [Continuous Integration](Continuous Integration)
+
 ---
 
 ##### Timesheets
