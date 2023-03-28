@@ -269,12 +269,12 @@ GUI development was split into three distinct phases:
 |  3      | High-Fidelity Wireframes (`WIP`)  |  Add colour scheme, icons, and spacing considerations | #18  |
 
 ## Screenshots
-The main body of the mood board is shown below. See the Figma project for more details.
+The main body of the mood board is shown below. See the [Figma project](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1) for more details.
 ![Wireframes_Mood_Board__1_](uploads/e4d8c1b543679d0d8d981c9720ce08c0/Wireframes_Mood_Board__1_.png)
 
 ## Design Considerations
 
-Four key areas were considered in the design: usability, accessibility, responsiveness, and brand identity.
+Four key areas were considered in the design: usability, accessibility, responsiveness, and brand identity. The design is based on Google's [Material Design v2](https://m2.material.io/).
 
 ### Usability
 
