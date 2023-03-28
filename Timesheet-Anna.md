@@ -81,7 +81,7 @@
     <td>27.03.2023</td>
     <td>1:00</td>
     <td>reviewing</td>
-    <td>Review MR!3 bezüglich Modellklassen</td>
+    <td>Review MR !3 bezüglich Modellklassen</td>
   </tr>
 <table>
 
