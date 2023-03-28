@@ -27,7 +27,7 @@
     <td>09.03.2023</td>
     <td>1:00</td>
     <td>Aufgabenstellung</td>
-    <td>eigenständiges auseinandersetzen mit Aufgabenstellung</td>
+    <td>eigenständiges Auseinandersetzen mit Aufgabenstellung</td>
   </tr>
   <tr>
     <td>09.03.2023</td>
@@ -51,7 +51,7 @@
     <td>13.03.2023</td>
     <td>3:00</td>
     <td>Softwarekonzept</td>
-    <td>Beschreibung Use cases von Gärtner, User und Visitor, grafische Darstellung Projektplan</td>
+    <td>Beschreibung Use cases von Gärtner, User und Visitor #8 grafische Darstellung Projektplan #6</td>
   </tr>
   <tr>
     <td>20.03.2023</td>
@@ -63,7 +63,7 @@
     <td>20.03.2023</td>
     <td>3:00</td>
     <td>programming</td>
-    <td>Login jwt Token und Postman setup</td>
+    <td>Login jwt Token #17 und Postman setup</td>
   </tr>
   <tr>
     <td>20.03.2023</td>
@@ -75,13 +75,13 @@
     <td>27.03.2023</td>
     <td>1:00</td>
     <td>Teammeeting</td>
-    <td>Review und Besprechung der API Routen</td>
+    <td>Review und Besprechung der API Routen #31</td>
   </tr>
   <tr>
     <td>27.03.2023</td>
     <td>1:00</td>
     <td>reviewing</td>
-    <td>Review MR bezüglich Modellklassen</td>
+    <td>Review MR!3 bezüglich Modellklassen</td>
   </tr>
 <table>
 
