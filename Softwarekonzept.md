@@ -282,7 +282,7 @@ Four key areas were considered in the design: usability, accessibility, responsi
 
 ### Accessibility
 
-[to add: how the design considers accessibility]
+[to add: how the design considers accessibility: colour blindness, a11y props, lighthouse]. Dark mode and screen reader integration are not officially supported due to being outside the scope of this project.
 
 ### Responsiveness
 
