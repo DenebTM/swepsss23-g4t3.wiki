@@ -71,9 +71,21 @@
     <td>planning</td>
     <td>Hinzufügen von Issues abgeleitet aus Projektplan und Issues zum Feedback vom Softwarekonzept </td>
   </tr>
+  <tr>
+    <td>27.03.2023</td>
+    <td>1:00</td>
+    <td>Teammeeting</td>
+    <td>Review und Besprechung der API Routen</td>
+  </tr>
+  <tr>
+    <td>27.03.2023</td>
+    <td>1:00</td>
+    <td>reviewing</td>
+    <td>Review MR bezüglich Modellklassen</td>
+  </tr>
 <table>
 
-_current sum = 22h_
+_current sum = 24h_
 
 ## Zukünftige PS Einheiten
 <table>
