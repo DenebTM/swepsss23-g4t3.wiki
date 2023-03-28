@@ -20,13 +20,12 @@ For simplicity, communication between the backend and access point is unidirecti
 This section summarises use cases for the developed software.
 
 ## Actors
-- `admins`
-- `gardeners`
-- `users`
-- `visitors`
-- `sensor stations` (Arduino)
+- `admins`: Admins can manage users, sensor stations, assign a UUID to a greenhouse, and print out a corresponding QR-Code which can be attached to the greenhouse so that its photo gallery can be accessed without logging in. Admins also manage access points and assign greenhouses to gardeners. Admins also have all functionallity of gardeners and users.
+- `gardeners`: Gardeners can set the time interval in which they get data from their assigned sensor stations, adjust thresholds of sensor values, and manage the photo gallery for plants in their assigned greenhouses. 
+- `users`: Users can log in and select plants to see in a central dashboard. 
+- `visitors`: Can scan a QR code to see and upload photos of plants
+- `sensor stations` (Arduino): constantly monitor sensor data consisting of humidity, air pressure, temperature, air quality, soil moisture, and light intensity. 
 - `access points` (Raspberry Pi)
-- `web server`
 
 ## Use Case Diagram
 [Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
