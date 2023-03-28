@@ -77,4 +77,16 @@
     <td>UML work</td>
     <td></td>
   </tr>
+  <tr>
+    <td>27.03.2023</td>
+    <td>1:30</td>
+    <td>Team meeting</td>
+    <td>Discuss REST, Git, changes to UML, set up SonarQube</td>
+  </tr>
+  <tr>
+    <td>28.03.2023</td>
+    <td>0:30</td>
+    <td>Document SonarQube in [wiki](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/wikis/Continuous%20Integration)</td>
+    <td></td>
+  </tr>
 <table>
