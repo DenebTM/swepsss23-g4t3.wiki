@@ -19,6 +19,8 @@
 
 ##### [API Documentation](API Documentation)
 
+##### [BLE Communication Spec](Bluetooth LE Communication Spec)
+
 ##### [Continuous Integration](Continuous Integration)
 
 ---
