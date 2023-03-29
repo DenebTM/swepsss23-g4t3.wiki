@@ -95,4 +95,16 @@
     <td>Arduino development</td>
     <td>Set up PlatformIO project, send station ID via BLE</td>
   </tr>
+  <tr>
+    <td>29.03.2023</td>
+    <td>2:00</td>
+    <td>SE Workshop 4 (BLE)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>29.03.2023</td>
+    <td>3:00</td>
+    <td>Arduino development and documentation</td>
+    <td>Create wiki page for BLE communication spec</td>
+  </tr>
 <table>
