@@ -241,7 +241,7 @@ In the following, the actors in each use case are written in `code font` to dist
 
 ## Notes:
 1. The transmission interval is not used by the sensor station itself, but by the access point to determine when to send its data to the web server on a per-station basis. This is also the period over which sensor data will be aggregated.
-2. Internally on the sensor station, there will be an “OK” and “BAD” status for each sensor. At each transmission interval, the access point will check its aggregate data against the configured bounds, and send a message to the station containing the status for each sensor.
+2. Internally on the sensor station, there will be an “OK” and “WARNING” status for each sensor. At each transmission interval, the access point will check its aggregate data against the configured bounds, and send a message to the station containing the status for each sensor.
 
 
 
