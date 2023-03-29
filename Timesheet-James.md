@@ -13,7 +13,7 @@
 | 26.03.23 | 12:15 | Structural Wireframes & API Definition | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management (#13 ). Then defined REST API format for all frontend routes in Postman (#31 ). |
 | 27.03.23 | 02:45 | REST API Wiki documentation & team meeting | Wrote additional Wiki page explaining REST docs and team planning meeting |
 | 28.03.23 | 04:00 | Documentation and wireframes | Updated GUI documentation and wiki, remade greenhouse settings menu wireframe, and added wireframes for photo upload and logs |
-| 29.03.23 | 13.15-...  | - |
+| 29.03.23 | 05:30 | React Integration | Integrated React with backend (!9, !10, !11), theme research, and structural wireframe for login |
 <table>
 <tr></tr>
 </table>
