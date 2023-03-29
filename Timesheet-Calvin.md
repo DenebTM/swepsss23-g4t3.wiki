@@ -97,13 +97,13 @@
   </tr>
   <tr>
     <td>29.03.2023</td>
-    <td>2:00</td>
+    <td>2:15</td>
     <td>SE Workshop 4 (BLE)</td>
     <td></td>
   </tr>
   <tr>
     <td>29.03.2023</td>
-    <td>3:00</td>
+    <td>4:30</td>
     <td>Arduino development and documentation</td>
     <td>Create [wiki page](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/wikis/Bluetooth%20LE%20Communication%20Spec) for BLE communication spec</td>
   </tr>
