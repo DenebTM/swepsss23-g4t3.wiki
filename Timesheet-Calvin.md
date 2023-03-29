@@ -89,4 +89,10 @@
     <td>Document SonarQube in [wiki](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/wikis/Continuous%20Integration)</td>
     <td></td>
   </tr>
+  <tr>
+    <td>29.03.2023</td>
+    <td>2:00</td>
+    <td>Arduino development</td>
+    <td>Set up PlatformIO project, send station ID via BLE</td>
+  </tr>
 <table>
