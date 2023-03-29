@@ -1,4 +1,4 @@
-# Bluetooth Low Energy Communication Spec
+⚠️⚠️⚠️ **WIP**, subject to change (mostly done though)
 
 This document details the Bluetooth LE services and characteristics used to
 transmit information between sensor stations and access points.
