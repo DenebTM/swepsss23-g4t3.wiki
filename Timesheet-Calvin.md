@@ -86,8 +86,8 @@
   <tr>
     <td>28.03.2023</td>
     <td>0:30</td>
-    <td>Document SonarQube in [wiki](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/wikis/Continuous%20Integration)</td>
-    <td></td>
+    <td>Documentation</td>
+    <td>Create [wiki page](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/wikis/Continuous%20Integration) for SonarQube</td>
   </tr>
   <tr>
     <td>29.03.2023</td>
@@ -105,6 +105,6 @@
     <td>29.03.2023</td>
     <td>3:00</td>
     <td>Arduino development and documentation</td>
-    <td>Create wiki page for BLE communication spec</td>
+    <td>Create [wiki page](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/wikis/Bluetooth%20LE%20Communication%20Spec) for BLE communication spec</td>
   </tr>
 <table>
