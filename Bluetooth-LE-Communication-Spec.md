@@ -1,17 +1,18 @@
 ⚠️⚠️⚠️ **WIP**, subject to change (mostly done though)
 
-This document details, among other things, the Bluetooth LE services
-and characteristics used to
-transmit information between sensor stations and access points.
+This document details, among other things, the Bluetooth LE services and
+characteristics used to transmit information between sensor stations and
+access points.
 
-External documents are referenced, please see the 'External references'
-section at the end of this document.
+External documents are referenced, please find them in the
+[External references](#external-references) section at the end of this document.
+
 
 ## General information
 
-Bluetooth Low Energy sends information as a collection of bytes.
-Multi-byte values are sent in little-endian order, meaning the least
-significant byte comes first.
+Bluetooth Low Energy sends information as a collection of bytes. Multi-byte
+values are sent in little-endian order, meaning the least significant byte comes
+first.
 
 ### Abbreviations used
 
@@ -42,7 +43,8 @@ significant byte comes first.
 
 **UUID**: `180a`
 
-This service is part of the official Bluetooth specification, but has been extended by the "Station ID" characteristic for our purposes.
+This service is part of the official Bluetooth specification, but has been
+extended by the "Station ID" characteristic for our purposes.
 
 | Characteristic           | UUID | data type | R/W/N | Notes                                                                 |
 | ------------------------ | ---- | --------- | ----- | --------------------------------------------------------------------- |
@@ -53,10 +55,9 @@ This service is part of the official Bluetooth specification, but has been exten
 
 **UUID**: `181a`
 
-This service is part of the official Bluetooth LE specification, but has been extended for our purposes;
-air quality index and soil moisture are not part of the official spec,
-so those attributes have been added - this is technically not allowed by the
-aforementioned spec, but I don't care (TODO: marketing speak).
+This service is part of the official Bluetooth LE specification, but has been
+extended for our purposes; in particular, air quality index and soil moisture
+are not part of the official spec, so those attributes have been added.
 
 | Characteristic    | UUID | data type | R/W/N | Notes                                                                   |
 | ----------------- | ---- | --------- | ----- | ----------------------------------------------------------------------- |
@@ -64,7 +65,7 @@ aforementioned spec, but I don't care (TODO: marketing speak).
 | Temperature       | 2a6e | sint16    | R/N   | See [2]                                                                 |
 | Humidity          | 2a6f | uint16    | R/N   | See [2]                                                                 |
 | Illuminance       | 2afb | uint24    | R/N   | See [2]                                                                 |
-| Air quality index | f105 | uint16    | R/N   | See [3]                                                                 |
+| Air quality index | f105 | uint16    | R/N   | Index value between 0 and 500; see [3]                                                                 |
 | Soil moisture     | f106 | uint8     | R/N   | Percentage value between 0 and 100; 0xff (255) indicates sensor failure |
 
 ### Sensor Warning Service
