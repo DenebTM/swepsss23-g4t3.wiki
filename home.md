@@ -1,4 +1,4 @@
-# Plant Health Project - Team G4T3
+# Plant Health Project --- Team G4T3
 
 > Ein kurzer Überblick über das Projekt
 
@@ -27,6 +27,8 @@
 [Abschlussbericht](Abschlussbericht) `Status: WIP`
 
 [API Documentation](API Documentation) `Status: WIP`
+
+[BLE Communication Spec](Bluetooth LE Communication Spec) `Status: WIP`
 
 [Continuous Integration](Continuous Integration) `Status: WIP`
 
