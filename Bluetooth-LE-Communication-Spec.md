@@ -1,19 +1,9 @@
 ⚠️⚠️⚠️ **WIP**, subject to change (mostly done though)
 
-This document details the Bluetooth LE services and characteristics used to
+This document details, among other things, the Bluetooth LE services and characteristics used to
 transmit information between sensor stations and access points.
 
 External documents are referenced, please see the [final section](#External References)
-
-## Device appearance
-
-- **Device name**: PH SensorStation
-- **Manufacturer name**: UIBK SE G4T3
-- **Appearance value (see [1])**: `0x3621`
-  - This appearance value is not defined by the Bluetooth spec, so it is (at
-    least in theory) unique to our devices. Recommend looking for this
-    appearance value instead of the device name when searching for sensor
-    stations.
 
 ## General information
 
@@ -33,7 +23,19 @@ significant byte comes first.
   - W: Write; sent by the access point
   - N: Notify; can be subscribed to by the access point to receive updates automatically
 
-## Device Information Service
+## Device appearance
+
+- **Device name**: PH SensorStation
+- **Manufacturer name**: UIBK SE G4T3
+- **Appearance value (see [1])**: `0x3621`
+  - This appearance value is not defined by the Bluetooth spec, so it is (at
+    least in theory) unique to our devices. Recommend looking for this
+    appearance value instead of the device name when searching for sensor
+    stations.
+
+## Services
+
+### Device Information Service
 
 **UUID**: `180a`
 
@@ -44,7 +46,7 @@ This service is part of the official Bluetooth specification, but has been exten
 | Manufacturer Name String | 2a29 | string    | R     | Is always "UIBK SE G4T3"                                              |
 | Station ID               | f001 | uint8     | R/N   | Set by DIP switch on the sensor station; also part of the device name |
 
-## Environmental Sensing Service (ESS)
+### Environmental Sensing Service (ESS)
 
 **UUID**: `181a`
 
@@ -62,7 +64,7 @@ aforementioned spec, but I don't care (TODO: marketing speak).
 | Air quality index | f105 | uint16    | R/N   | See [3]                                                                 |
 | Soil moisture     | f106 | uint8     | R/N   | Percentage value between 0 and 100; 0xff (255) indicates sensor failure |
 
-## Sensor Warning Service
+### Sensor Warning Service
 
 **UUID**: `ff00`
 
