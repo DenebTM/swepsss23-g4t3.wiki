@@ -3,7 +3,7 @@
 This document details, among other things, the Bluetooth LE services and characteristics used to
 transmit information between sensor stations and access points.
 
-External documents are referenced, please see the [final section](#External References)
+External documents are referenced, please find those at the end of this document.
 
 ## General information
 
@@ -27,7 +27,7 @@ significant byte comes first.
 
 - **Device name**: PH SensorStation
 - **Manufacturer name**: UIBK SE G4T3
-- **Appearance value (see [1])**: `0x3621`
+- **Appearance value (see [1][1])**: `0x3621`
   - This appearance value is not defined by the Bluetooth spec, so it is (at
     least in theory) unique to our devices. Recommend looking for this
     appearance value instead of the device name when searching for sensor
@@ -86,7 +86,7 @@ Sensor IDs are assigned as follows:
 
 ## External references
 
-[1]: [Bluetooth Assigned Numbers document](https://btprodspecificationrefs.blob.core.windows.net/assigned-numbers/Assigned%20Number%20Types/Assigned_Numbers.pdf)
+[1]: <https://btprodspecificationrefs.blob.core.windows.net/assigned-numbers/Assigned%20Number%20Types/Assigned_Numbers.pdf> Bluetooth Assigned Numbers document
 
 [2]: [Bluetooth GATT Specification Supplement, Version 8](https://www.bluetooth.org/docman/handlers/DownloadDoc.ashx?doc_id=555004)
 
