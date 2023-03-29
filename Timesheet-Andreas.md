@@ -59,4 +59,22 @@
     <td>Team-Meeting</td>
     <td>Review Sprint 1 and other Stuff</td>
   </tr>
+  <tr>
+    <td>29.03.2023</td>
+    <td>2:00</td>
+    <td>Set Up Raspberry and SSH (had some Problems)</td>
+    <td>Set Up Raspberry and SSH (had some Problems)</td>
+  </tr>
+  <tr>
+    <td>29.03.2023</td>
+    <td>1:30</td>
+    <td>BLE Raspi Configuration</td>
+    <td>BLE Raspi Configuration</td>
+  </tr>
+  <tr>
+    <td>29.03.2023</td>
+    <td>2:00</td>
+    <td>Workshop BLE</td>
+    <td>Workshop BLE</td>
+  </tr>
 <table>
