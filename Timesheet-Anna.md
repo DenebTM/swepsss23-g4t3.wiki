@@ -81,7 +81,7 @@
     <td>27.03.2023</td>
     <td>1:00</td>
     <td>reviewing</td>
-    <td>Review MR !3 bezüglich Modellklassen</td>
+    <td>Bugsuche in MR !3 von REDACTED-4</td>
   </tr>
   <tr>
     <td>27.03.2023</td>
@@ -89,9 +89,15 @@
     <td>refactor</td>
     <td>Abändern der Use Cases nach erhaltenem Feedback #55 and #10 </td>
   </tr>
+  <tr>
+    <td>28.03.2023</td>
+    <td>3:00</td>
+    <td>reviewing+planning</td>
+    <td>Review MR !3, besprochene Routen aus #31 in die bereits erstellten Git Issues einarbeiten, erstes auseinandersetzen mit API Routen</td>
+  </tr>
 <table>
 
-_current sum = 26h_
+_current sum = 29h_
 
 ## Zukünftige PS Einheiten
 <table>
