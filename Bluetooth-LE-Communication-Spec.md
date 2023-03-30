@@ -57,7 +57,7 @@ extended by the "Station ID" characteristic for our purposes.
 | Characteristic           | UUID | data type | R/W/N | Notes                                                                 |
 | ------------------------ | ---- | --------- | ----- | --------------------------------------------------------------------- |
 | Manufacturer Name String | 2a29 | string    | R     | Is always "UIBK SE G4T3"                                              |
-| Station ID               | f001 | uint8     | R/N   | Set by DIP switch on the sensor station; also part of the device name |
+| Station ID               | f001 | uint8     | R/N   | Set by DIP switch on the sensor station; also available via service data for UUID `180a` before a connection is established |
 
 ### Environmental Sensing Service (ESS)
 
