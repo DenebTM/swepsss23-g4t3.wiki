@@ -107,4 +107,10 @@
     <td>Arduino development and documentation</td>
     <td>Create [wiki page](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/wikis/Bluetooth%20LE%20Communication%20Spec) for BLE communication spec</td>
   </tr>
+  <tr>
+    <td>30.03.2023</td>
+    <td>5:15</td>
+    <td>Arduino development</td>
+    <td>Implement pairing mode</td>
+  </tr>
 <table>
