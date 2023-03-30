@@ -77,4 +77,10 @@
     <td>Workshop BLE</td>
     <td>Workshop BLE</td>
   </tr>
+  <tr>
+    <td>30.03.2023</td>
+    <td>2:00</td>
+    <td>Research BLE Config</td>
+    <td>Research BLE Config Python</td>
+  </tr>
 <table>
