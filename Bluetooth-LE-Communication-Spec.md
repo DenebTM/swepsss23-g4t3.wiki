@@ -14,6 +14,14 @@ Bluetooth Low Energy sends information as a collection of bytes. Multi-byte
 values are sent in little-endian order, meaning the least significant byte comes
 first.
 
+### UUID format
+
+For brevity's sake, short-form 16-bit UUIDs are used. These map to the following, long-form UUID format:
+
+  `0000xxxx-0000-1000-8000-00805f9b34fb`
+
+Where `xxxx` is substituted for the UUID specified in this document.
+
 ### Abbreviations used
 
 - uint&lt;N&gt;: unsigned integer with a length of N bits
