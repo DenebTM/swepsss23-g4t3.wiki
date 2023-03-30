@@ -68,7 +68,7 @@
   <tr>
     <td>24.03.2023</td>
     <td>1:30</td>
-    <td>Try BLE stuff, fix circuit diagram<td>
+    <td>Try BLE stuff, fix circuit diagram</td>
     <td></td>
   </tr>
   <tr>
