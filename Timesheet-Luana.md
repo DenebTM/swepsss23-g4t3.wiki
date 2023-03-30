@@ -71,4 +71,10 @@
     <td>Implementierung</td>
     <td>Modellklassen und Repositories</td>
   </tr>
+<tr>
+    <td>29.03.2023</td>
+    <td>1:00</td>
+    <td>Implementierung</td>
+    <td>Threads im MR lösen</td>
+  </tr>
 <table>
