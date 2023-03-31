@@ -6,7 +6,9 @@ This page contains information about continuous integration and testing in the p
 
 ### SonarQube
 
-SonarQube website: https://qe-sonarqube.uibk.ac.at (only works inside the UIBK network).
+SonarQube website: https://qe-sonarqube.uibk.ac.at
+
+**Note**: To access the SonarQube website from outside the university network, you must be connected to the university's Cisco AnyConnect VPN (in short, this allows your computer to access internal university resources as if it were local). Instructions on how to set up the VPN connection can be found [here](https://www.uibk.ac.at/zid/netz-komm/vpn/anyconnect/)
 
 **TODO**: Investigate possibility of SonarQube analysis of Arduino/RasPi code.
 
@@ -19,8 +21,6 @@ There is also a code browser that makes it easy to find out which lines of code 
 ![image](uploads/508340a078996c771397f0a72f014bf3/image.png)
 
 Analysis results are accessible to all project members at https://qe-sonarqube.uibk.ac.at under the project named "g4t3". The login details for this website are the same as other university services such as OpenOLAT. Any problems found during code analysis can be given a severity level, assigned to different team members, either resolved or marked as false positive/WONTFIX, etc.
-
-**Note**: To access the SonarQube website from outside the university network, you must be connected to the university's Cisco AnyConnect VPN (in short, this allows your computer to access internal university resources as if it were local). Instructions on how to set up the VPN connection can be found [here](https://www.uibk.ac.at/zid/netz-komm/vpn/anyconnect/)
 
 ### JUnit
 
