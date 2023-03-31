@@ -15,7 +15,7 @@
 | 28.03.23 | 04:00 | Documentation and wireframes | Updated GUI documentation and wiki, remade greenhouse settings menu wireframe, and added wireframes for photo upload and logs |
 | 29.03.23 | 10:30 | React Integration | Integrated React with backend (!9, !10, !11), created an initial mock API server (!12), theme research, and added structural wireframe for login |
 | 30.03.23 | 11:00| API Mocking | Added documentation and better typing for mock API server (!12), added frontend models (!15), frontend error context (!16), frontend mock API factories (!17), and reviewed !8 |
-| 31.03.23 | 08:15| Skeleton Frontend & Sidebar | Added Sonarqube to the frontend in !9 and built skeleton components, routes, and tests for all frontend pages (!18). Then added sidebar (!20) and global app context (!21) and added more mock REST routes (!23 ). |
+| 31.03.23 | 10:45| Skeleton Frontend & Sidebar | Added Sonarqube to the frontend in !9 and built skeleton components, routes, and tests for all frontend pages (!18). Then added sidebar (!20), and global app context (!21), and added more mock REST routes (!23 ). |
 <table>
 <tr></tr>
 </table>
