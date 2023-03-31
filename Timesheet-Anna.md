@@ -95,9 +95,15 @@
     <td>reviewing+planning</td>
     <td>Review MR !3, besprochene Routen aus #31 in die bereits erstellten Git Issues einarbeiten, erstes auseinandersetzen mit API Routen</td>
   </tr>
+  <tr>
+    <td>31.03.2023</td>
+    <td>4:00</td>
+    <td>programming</td>
+    <td>first GET routes #41 and a lot of bugfixing and changing connections between classes</td>
+  </tr>
 <table>
 
-_current sum = 29h_
+_current sum = 33h_
 
 ## Zukünftige PS Einheiten
 <table>
