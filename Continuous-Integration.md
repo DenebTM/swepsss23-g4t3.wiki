@@ -6,7 +6,7 @@ This page contains information about continuous integration and testing in the p
 
 ### SonarQube
 
-SonarQube website: https://qe-sonarqube.uibk.ac.at
+SonarQube website: https://qe-sonarqube.uibk.ac.at (only works inside the UIbk network).
 
 **TODO**: Update project files so that frontend code (once present) is analyzed, and unit tests are excluded from code coverage reports. _Also, investigate SonarQube analysis of Arduino/RasPi code._
 
