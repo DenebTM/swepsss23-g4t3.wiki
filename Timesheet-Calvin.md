@@ -113,4 +113,10 @@
     <td>Arduino development</td>
     <td>Implement pairing mode</td>
   </tr>
+  <tr>
+    <td>31.03.2023</td>
+    <td>4:00</td>
+    <td>Git stuff</td>
+    <td>Review merge requests, rework code based on comments</td>
+  </tr>
 <table>
