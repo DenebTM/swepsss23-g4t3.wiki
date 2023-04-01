@@ -83,4 +83,10 @@
     <td>Research BLE Config</td>
     <td>Research BLE Config Python</td>
   </tr>
+  <tr>
+    <td>1.04.2023</td>
+    <td>4:00</td>
+    <td>Work at Home</td>
+    <td>Merge requests, Sequence Diagram, BLE Scripts</td>
+  </tr>
 <table>
