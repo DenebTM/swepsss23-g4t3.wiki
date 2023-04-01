@@ -97,13 +97,13 @@
   </tr>
   <tr>
     <td>31.03.2023</td>
-    <td>4:00</td>
+    <td>6:00</td>
     <td>programming</td>
     <td>first GET routes #41 and a lot of bugfixing and changing connections between classes</td>
   </tr>
 <table>
 
-_current sum = 33h_
+_current sum = 35h_
 
 ## Zukünftige PS Einheiten
 <table>
