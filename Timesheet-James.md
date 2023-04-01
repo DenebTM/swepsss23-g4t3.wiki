@@ -16,6 +16,7 @@
 | 29.03.23 | 10:30 | React Integration | Integrated React with backend (!9, !10, !11), created an initial mock API server (!12), theme research, and added structural wireframe for login |
 | 30.03.23 | 11:00| API Mocking | Added documentation and better typing for mock API server (!12), added frontend models (!15), frontend error context (!16), frontend mock API factories (!17), and reviewed !8 |
 | 31.03.23 | 10:45| Skeleton Frontend & Sidebar | Added Sonarqube to the frontend in !9 and built skeleton components, routes, and tests for all frontend pages (!18). Then added sidebar (!20), and global app context (!21), and added more mock REST routes (!23 ). |
+| 01.04.23 | 00:30 | Sprint planning | Created frontend issues for [Sprint 4](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/milestones/6#tab-issues) |
 <table>
 <tr></tr>
 </table>
