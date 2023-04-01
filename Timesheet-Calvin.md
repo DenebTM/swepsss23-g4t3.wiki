@@ -119,4 +119,10 @@
     <td>Git stuff</td>
     <td>Review merge requests, rework code based on comments</td>
   </tr>
+  <tr>
+    <td>31.03.2023</td>
+    <td>4:00</td>
+    <td>Arduino development + team assistance</td>
+    <td>Read data from BME688</td>
+  </tr>
 <table>
