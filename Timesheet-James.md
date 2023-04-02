@@ -1,5 +1,3 @@
-# Timesheet
-
 [TOC]
 
 ## Sprints 1-3
