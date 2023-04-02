@@ -23,7 +23,7 @@
 | 30.03.23 | 11:00| API Mocking | Added documentation and better typing for mock API server (!12), added frontend models (!15), frontend error context (!16), frontend mock API factories (!17), and reviewed !8 |
 | 31.03.23 | 10:45| Skeleton Frontend & Sidebar | Added Sonarqube to the frontend in !9 and built skeleton components, routes, and tests for all frontend pages (!18). Then added sidebar (!20), and global app context (!21), and added more mock REST routes (!23). |
 | 01.04.23 | 02:30 | Planning & Code Review | Created frontend issues for [Sprint 4](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/milestones/6#tab-issues), reviewed and bugfixed !19, and reviewed !24 |
-| 02.04.23 | 2:00 | Project Management | Further project planning, feedback on sequence diagrams, reviewed !25 and !26, and sprint 3 release (!14) |
+| 02.04.23 | 2:00 | Project Management | Further project planning, feedback on sequence diagrams, reviewed !25 and !26, and bugfixed and merged sprint 3 release (!14) |
  
 ## Sprint 5
 
