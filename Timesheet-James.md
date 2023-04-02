@@ -2,7 +2,7 @@
 
 ## Sprints 1-3
 
-**Total**: 89h45min
+**Total**: 91h15min
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
@@ -15,15 +15,15 @@
 | 15.03.23 | 04:00 | Software Concept Update | Improved GUI mockups, improved Wiki structure, added issues for all major frontend tasks, and worked on software concept use cases. |
 | 21.03.23 | 03:15 | Structural Wireframes | Created Figma project and reusable component and mocked Dashboard |
 | 23.03.23 | 02:00 | Code Review and Wireframes | Reviewed !4 and created a second version of the dashboard with activity log |
-| 25.03.23 | 11:15 | Structural Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview, photo gallery, admin home, and user management pages (#13 ) |
-| 26.03.23 | 12:15 | Structural Wireframes & API Definition | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management (#13 ). Then defined REST API format for all frontend routes in Postman (#31 ). |
+| 25.03.23 | 11:15 | Structural Wireframes | Researched similar designs and created structural wireframes for the greenhouse overview, photo gallery, admin home, and user management pages (#13) |
+| 26.03.23 | 12:15 | Structural Wireframes & API Definition | Integrated team feedback into existing wireframes and added structural wireframes for user, greenhouse, and access point management (#13). Then defined REST API format for all frontend routes in Postman (#31 ). |
 | 27.03.23 | 02:45 | REST API Wiki documentation & team meeting | Wrote additional Wiki page explaining REST docs and team planning meeting |
 | 28.03.23 | 04:00 | Documentation and wireframes | Updated GUI documentation and wiki, remade greenhouse settings menu wireframe, and added wireframes for photo upload and logs |
 | 29.03.23 | 10:30 | React Integration | Integrated React with backend (!9, !10, !11), created an initial mock API server (!12), theme research, and added structural wireframe for login |
 | 30.03.23 | 11:00| API Mocking | Added documentation and better typing for mock API server (!12), added frontend models (!15), frontend error context (!16), frontend mock API factories (!17), and reviewed !8 |
-| 31.03.23 | 10:45| Skeleton Frontend & Sidebar | Added Sonarqube to the frontend in !9 and built skeleton components, routes, and tests for all frontend pages (!18). Then added sidebar (!20), and global app context (!21), and added more mock REST routes (!23 ). |
+| 31.03.23 | 10:45| Skeleton Frontend & Sidebar | Added Sonarqube to the frontend in !9 and built skeleton components, routes, and tests for all frontend pages (!18). Then added sidebar (!20), and global app context (!21), and added more mock REST routes (!23). |
 | 01.04.23 | 02:30 | Planning & Code Review | Created frontend issues for [Sprint 4](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/milestones/6#tab-issues), reviewed and bugfixed !19, and reviewed !24 |
-| 02.04.23 | 0:30 | Project Management | Further project planning, feedback on sequence diagrams, and sprint 3 release (!14 ) |
+| 02.04.23 | 2:00 | Project Management | Further project planning, feedback on sequence diagrams, reviewed !25 and !26, and sprint 3 release (!14) |
  
 ## Sprint 5
 
