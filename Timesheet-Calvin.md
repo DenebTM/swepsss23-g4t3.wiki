@@ -125,4 +125,10 @@
     <td>Arduino development + team assistance</td>
     <td>Read data from BME688</td>
   </tr>
+  <tr>
+    <td>31.03.2023</td>
+    <td>6:30</td>
+    <td>Arduino development</td>
+    <td>Read useful data from hygrometer and yell at phototransistor</td>
+  </tr>
 <table>
