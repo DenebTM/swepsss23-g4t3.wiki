@@ -247,6 +247,12 @@ In the following, the actors in each use case are written in `code font` to dist
 
 # 4. Software Architecture [WIP]
 
+Sequence diagram - Establish connection and data transfer
+[SequenceDiagram_ConnectionAndDataTransfer.pdf](uploads/39419966362d17b3d9adf1a6778d2df8/SequenceDiagram_ConnectionAndDataTransfer.pdf)
+
+Sequence diagram - Photo upload
+[SequenceDiagram_PictureUpload.pdf](uploads/2efbf00669f7183efb7c23f4cfc33418/SequenceDiagram_PictureUpload.pdf)
+
 > Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem arc42[¹] Template dokumentieren. 
 Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
 
