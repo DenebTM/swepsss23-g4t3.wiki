@@ -1,4 +1,4 @@
-# Plant Health Project --- Team G4T3
+# PlantHealth Project - Team G4T3
 
 > Ein kurzer Überblick über das Projekt
 
