@@ -131,4 +131,10 @@
     <td>Arduino development</td>
     <td>Read useful data from hygrometer and yell at phototransistor</td>
   </tr>
+  <tr>
+    <td>31.03.2023</td>
+    <td>2:00</td>
+    <td>Arduino development</td>
+    <td>Use software timer library instead of dumb</td>
+  </tr>
 <table>
