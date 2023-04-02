@@ -89,4 +89,10 @@
     <td>Work at Home</td>
     <td>Merge requests, Sequence Diagram, BLE Scripts</td>
   </tr>
+  <tr>
+    <td>2.04.2023</td>
+    <td>1:00</td>
+    <td>Work at Home</td>
+    <td>Sequence Diagram</td>
+  </tr>
 <table>
