@@ -77,4 +77,16 @@
     <td>Implementierung</td>
     <td>Threads im MR lösen</td>
   </tr>
+<tr>
+    <td>01.04.2023</td>
+    <td>1:00</td>
+    <td>Implementierung</td>
+    <td>Recherche Logging</td>
+  </tr>
+<tr>
+    <td>02.04.2023</td>
+    <td>2:30</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+  </tr>
 <table>
