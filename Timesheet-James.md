@@ -4,8 +4,8 @@
 
 **Total**: 91h15min
 
-| Date | Time (hh:mm) | Primary Activity | Comment |
-|------|-------------|------------------|---------|
+| Date     | Time (hh:mm) | Primary Activity | Comment |
+|----------|--------------|------------------|---------|
 | 06.03.23 | 02:00 | Proseminar | Initial proseminar. |
 | 07.03.23 | 02:00 | Workshop | SE workshop 1. |
 | 08.03.23 | 02:00 | Lecture | SE workshop 2. |
@@ -27,9 +27,9 @@
  
 ## Sprint 5
 
-| Date | Time (hh:mm) | Primary Activity | Comment |
-|------|-------------|------------------|---------|
-
+| Date     | Time (hh:mm) | Primary Activity | Comment |
+|----------|--------------|------------------|---------|
+| 03.04.23 | 02:15 | Proseminar | Reviewed !27 and worked on header (!28 ) and dashboard skeleton (!29 ) |
 
 ## Sprint 6
 
