@@ -272,6 +272,10 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 # 6. GUI Prototype
 
+Details on the frontend design and how it considers usability are documented in [Frontend UI & UX](Frontend UI & UX).
+
+## Frontend Development
+
 GUI development was split into three distinct phases:
 | Phase   | Figma Link | Summary   | Issue     |
 | ------- | ---------- |---------- | --------- |
@@ -283,31 +287,6 @@ GUI development was split into three distinct phases:
 The main screens of the structural wireframes are shown below. See the [Figma project](https://www.figma.com/file/xzK8shKu0CYUE641UjDb01/Structural-Wireframes?node-id=53344-41152&t=OZ6cA3kNpwso3JbV-0) for all screens. The colour scheme, icons, and consistent spacing will be defined in #18 .
 
 ![image](uploads/5d503cc69f5e8436e9d63ce2b0c9dcb4/image.png)
-
-
-## Design Considerations [WIP]
-
-Four key areas were considered in the design: usability, accessibility, responsiveness, and brand identity. The design is loosely based on Google's [Material Design v2](https://m2.material.io/) implemented with [Material UI](https://mui.com/).
-
-### Usability
-
-- All references to individual users, access points, or sensor stations should be hyperlinked to the relevant settings page (for users with permission to view these pages).
-- Every Promise must have a `.catch` handler (enforced with linter rules) and  a timeout, and display the caught errors to the user.
-
-### Accessibility
-
-- Status changes must be indicated with icon or textual indicators (As well as colour changes) to support colour-blind users. Text and colour contrast ratio should be evaluated with automated tools for accessibility.
-- All images must have a useful alt-text defined
-- The accessibility of each merge to main should be tested for accessibility with Lighthouse
-- Dark mode and screen reader integration outside the scope of this project and therefore not officially supported.
-
-### Responsiveness
-
-The sidebar is collapsible and grid layouts are implemented with breakpoints to support multiple screen resolution. The frontend should be tested on screens of size 360×800px, 1366×768px, and 1920×1080.
-
-### Brand Identity
-
-[to add: how the design represents PlantHealth in an attractive and consistent way: colour scheme, logo, consistent UI/UX across web and mobile devices]
 
 # 7. Project plan (Timeline)
 ![projektplan_final](uploads/e3231ebd8342bab4d65fbcfa7f2056b5/projektplan_final.png)
