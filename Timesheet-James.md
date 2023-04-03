@@ -29,7 +29,7 @@
 
 | Date     | Time (hh:mm) | Primary Activity | Comment |
 |----------|--------------|------------------|---------|
-| 03.04.23 | 06:15 | Skeleton Components| Reviewed !27, created header (!28 ) and dashboard skeleton (!29), and started high-fidelity wireframes |
+| 03.04.23 | 06:30 | Skeleton Components| Reviewed !27, created header (!28 ) and dashboard skeleton (!29), and started high-fidelity wireframes |
 
 ## Sprint 6
 
