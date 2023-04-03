@@ -95,4 +95,16 @@
     <td>Implementierung</td>
     <td>Bugfixing MR</td>
   </tr>
+<tr>
+    <td>03.04.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+  </tr>
+<tr>
+    <td>03.04.2023</td>
+    <td>1:30</td>
+    <td>Dokumentation</td>
+    <td>Komponentendiagramm</td>
+  </tr>
 <table>
