@@ -32,6 +32,8 @@
 
 [Continuous Integration](Continuous Integration) `Status: WIP`
 
+[Frontend UI & UX](Frontend UI & UX) `Status: WIP`
+
 ### Timesheets
 
 [Timesheet REDACTED-2](Timesheet REDACTED-2)
