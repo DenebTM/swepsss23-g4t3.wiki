@@ -25,6 +25,8 @@
 
 ##### [Continuous Integration](Continuous Integration)
 
+#####  [Frontend UI & UX](Frontend UI & UX)
+
 ---
 
 ##### Timesheets
