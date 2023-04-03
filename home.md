@@ -2,6 +2,8 @@
 
 > Ein kurzer Überblick über das Projekt
 
+[TOC]
+
 ## Team Members and Responsibilities
 
 | Name               | Tasks           |
@@ -14,7 +16,7 @@
 
 ## Wiki Contents
 
-### Documentation
+### Project Documentation
 
 [Softwarekonzept](Softwarekonzept) `Status: WIP`
 
@@ -26,6 +28,8 @@
 
 [Abschlussbericht](Abschlussbericht) `Status: WIP`
 
+### Other Documentation
+
 [API Documentation](API Documentation) `Status: WIP`
 
 [BLE Communication Spec](Bluetooth LE Communication Spec) `Status: WIP`
@@ -34,7 +38,7 @@
 
 [Frontend UI & UX](Frontend UI & UX) `Status: WIP`
 
-### Timesheets
+## Timesheets
 
 [Timesheet REDACTED-2](Timesheet REDACTED-2)
 
