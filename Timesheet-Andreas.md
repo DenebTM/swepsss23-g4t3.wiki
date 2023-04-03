@@ -95,4 +95,10 @@
     <td>Work at Home</td>
     <td>Sequence Diagram</td>
   </tr>
+  <tr>
+    <td>3.04.2023</td>
+    <td>1:00</td>
+    <td>Work at Home</td>
+    <td>BLE Script first concept</td>
+  </tr>
 <table>
