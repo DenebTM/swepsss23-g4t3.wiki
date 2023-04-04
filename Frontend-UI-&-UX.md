@@ -5,7 +5,7 @@ Frontend UI/UX Documentation [WIP]
 
 ## Theme
 
-The theme was generating using the [Material Theme Builder](Material Theme Builder) with primary colour $`\textcolor{#002d08}{\text{■ \#002d08}}`$.
+The theme was generating using the [Material Theme Builder](Material Theme Builder) with primary colour $`\textcolor{#002d08}{\text{■■ \#002d08}}`$.
 
 
 ### Code
@@ -19,6 +19,17 @@ The colours for themeing are implemented in `frontend/styles/theme.ts`.
 ### Tonal Palettes
 
 ![image](uploads/1bc4a1276c62171b23fc37cdd8cb5f72/image.png)
+
+### Additional Colours
+
+Additional colours for sensor data visualisation can be previewed [here](https://coolors.co/ec9f07-00ab45-39656b-6c75ac-e26e8b-af432c). These are:
+
+1. Warning: $`\textcolor{#ec9f07}{\text{■■ \#ec9f07}}`$
+2. Green: $`\textcolor{#00AB45}{\text{■■ \#00AB45}}`$
+3. Tertiary: $`\textcolor{#39656B}{\text{■■ \#39656B}}`$
+4. Purple: $`\textcolor{#6C75AC}{\text{■■\#6C75AC}}`$
+5. Pink: $`\textcolor{#E26E8B}{\text{■■ \#E26E8B}}`$
+6. Red: $`\textcolor{#AF432C}{\text{■■ \#AF432C}}`$
 
 ## Design Considerations [WIP]
 
