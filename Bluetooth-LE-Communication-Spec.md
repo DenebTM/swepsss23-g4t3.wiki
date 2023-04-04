@@ -89,9 +89,9 @@ Sensor IDs are assigned as follows:
 | ID  | Sensor            |
 | --- | ----------------- |
 | 0   | _Reserved_        |
-| 1   | Humidity          |
-| 2   | Air pressure      |
-| 3   | Temperature       |
+| 1   | Air pressure      |
+| 2   | Temperature       |
+| 3   | Humidity          |
 | 4   | Illuminance       |
 | 5   | Air quality index |
 | 6   | Soil moisture     |
