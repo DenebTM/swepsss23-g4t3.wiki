@@ -22,12 +22,12 @@ The colours for themeing are implemented in `frontend/styles/theme.ts`.
 
 ### Additional Colours
 
-Additional, approximately [visually equidistant](https://www.learnui.design/tools/data-color-picker.html) colours for sensor data visualisation can be previewed [here](https://coolors.co/00a769-39656b-4274a2-a171b7-fa687e-ec9f07). They are :
+Additional, approximately [visually equidistant](https://www.learnui.design/tools/data-color-picker.html) colours for sensor data visualisation can be previewed [here](https://coolors.co/00a769-39656b-4c75a8-a171b7-fa687e-ec9f07). They are :
 
 1. Warning: $`\textcolor{#EC9F07}{\text{■■ \#EC9F07}}`$
 2. Green: $`\textcolor{#00A769}{\text{■■ \#00A769}}`$
 3. Tertiary: $`\textcolor{#39656B}{\text{■■ \#39656B}}`$
-4. Blue: $`\textcolor{#4274A2}{\text{■■\#4274A2}}`$
+4. Blue: $`\textcolor{#4C75A8}{\text{■■\#4C75A8}}`$
 5. Purple: $`\textcolor{#A171B7}{\text{■■ \#A171B7}}`$
 6. Pink: $`\textcolor{#FA687E}{\text{■■ \#FA687E}}`$
 
