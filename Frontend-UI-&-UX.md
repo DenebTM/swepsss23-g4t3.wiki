@@ -14,7 +14,7 @@ The colours for themeing are implemented in `frontend/styles/theme.ts`.
 
 ### Main Theme
 
-![image](uploads/473efceb5d422806998ad6f849d91f1c/image.png)
+![image](uploads/26aa001398bdf636d08f4cf5dde274d2/image.png)
 
 ### Tonal Palettes
 
