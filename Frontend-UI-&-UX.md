@@ -33,7 +33,7 @@ Additional, approximately [visually equidistant](https://www.learnui.design/tool
 
 ## Design Considerations [WIP]
 
-Four key areas were considered in the design: usability, accessibility, responsiveness, and brand identity. The design is loosely based on Google's [Material Design v2](https://m2.material.io/) implemented with [Material UI](https://mui.com/).
+Four key areas were considered in the design: usability, accessibility, responsiveness, and brand identity. The design is loosely based on Google's [Material Design v3](https://m3.material.io/) implemented with [Material UI](https://mui.com/).
 
 ### Usability
 
