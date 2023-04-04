@@ -69,10 +69,10 @@ are not part of the official spec, so those attributes have been added.
 
 | Characteristic    | UUID | data type | R/W/N | Notes                                                                   |
 | ----------------- | ---- | --------- | ----- | ----------------------------------------------------------------------- |
-| Air pressure      | 2a6d | uint32    | R/N   | See [2]                                                                 |
-| Temperature       | 2a6e | sint16    | R/N   | See [2]                                                                 |
-| Humidity          | 2a6f | uint16    | R/N   | See [2]                                                                 |
-| Illuminance       | 2afb | uint24    | R/N   | See [2]                                                                 |
+| Air pressure      | 2a6d | uint32    | R/N   | See [2] (3.175)                                                         |
+| Temperature       | 2a6e | sint16    | R/N   | See [2] (3.211)                                                         |
+| Humidity          | 2a6f | uint16    | R/N   | See [2] (3.121)                                                         |
+| Illuminance       | 2afb | uint24    | R/N   | See [2] (3.123)                                                           |
 | Air quality index | f105 | uint16    | R/N   | Index value between 0 and 500; see [3]                                                                 |
 | Soil moisture     | f106 | uint8     | R/N   | Percentage value between 0 and 100; 0xff (255) indicates sensor failure |
 
