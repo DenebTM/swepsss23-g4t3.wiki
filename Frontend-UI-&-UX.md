@@ -2,9 +2,23 @@ Frontend UI/UX Documentation [WIP]
 
 [TOC]
 
+
 ## Theme
 
-WIP
+The theme was generating using the [Material Theme Builder](Material Theme Builder) with primary colour $`\textcolor{#002d08}{\text{■ \#002d08}}`$.
+
+
+### Code
+
+The colours for themeing are implemented in `frontend/styles/theme.ts`.
+
+### Main Theme
+
+![image](uploads/473efceb5d422806998ad6f849d91f1c/image.png)
+
+### Tonal Palettes
+
+![image](uploads/1bc4a1276c62171b23fc37cdd8cb5f72/image.png)
 
 ## Design Considerations [WIP]
 
@@ -37,4 +51,4 @@ The sidebar is collapsible and grid layouts are implemented with breakpoints to 
 | ------- | ---------- |---------- | --------- |
 |  1      | [Initial Moodboard](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1) |  Initial ideas, comparison with existing products, and rough app structure | #1   |
 |  2      | [Structural Wireframes](https://www.figma.com/file/xzK8shKu0CYUE641UjDb01/Structural-Wireframes?node-id=11-1833&t=Nhf0pAR7MktXgj4g-0)  |  Add page structure and hierarchy, links, and UI components (Material Design) | #13  |
-|  3      | High-Fidelity Wireframes (`WIP`)  |  Add colour scheme, icons, and spacing considerations | #18  |
+|  3      | [High-Fidelity Wireframes](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=53323-34743&t=rEJxqEd2XGslaKuL-0)  |  Add colour scheme, icons, and spacing considerations | #18  |
