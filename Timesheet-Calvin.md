@@ -139,7 +139,7 @@
   </tr>
   <tr>
     <td>04.04.2023</td>
-    <td>3:30</td>
+    <td>4:00</td>
     <td>Arduino development</td>
     <td>Send sensor values via BLE</td>
   </tr>
