@@ -258,7 +258,9 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 - [Photo upload](uploads/2efbf00669f7183efb7c23f4cfc33418/SequenceDiagram_PictureUpload.pdf)
 
+## Component diagram
 
+- [component_diagram.pdf](uploads/682238c046f6c337266805fa1941e189/component_diagram.pdf)
 
 [¹]: https://arc42.org (Zugriff: 17.02.2023)
 
