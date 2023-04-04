@@ -274,21 +274,10 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 # 6. GUI Prototype
 
-Details on the frontend design and how it considers usability are documented in [Frontend UI & UX](Frontend UI & UX).
+Details on the frontend theme and how the design considers usability are documented in [Frontend UI & UX](Frontend UI & UX). The main screens of the wireframes are shown below. See the [Figma project](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=11-1833&t=V669lyPmbdLmvDtt-0) for more details.
 
-## Frontend Development
+![image](uploads/59ef18c73d50635eac7ed7e342c28ad3/image.png)
 
-GUI development was split into three distinct phases:
-| Phase   | Figma Link | Summary   | Issue     |
-| ------- | ---------- |---------- | --------- |
-|  1      | [Initial Moodboard](https://www.figma.com/file/VgiLQXOQHe01luw6bmkFoD/Wireframes-Mood-Board?node-id=0%3A1) |  Initial ideas, comparison with existing products, and rough app structure | #1   |
-|  2      | [Structural Wireframes](https://www.figma.com/file/xzK8shKu0CYUE641UjDb01/Structural-Wireframes?node-id=11-1833&t=Nhf0pAR7MktXgj4g-0)  |  Add page structure and hierarchy, links, and UI components (Material Design) | #13  |
-|  3      | High-Fidelity Wireframes (`WIP`)  |  Add colour scheme, icons, and spacing considerations | #18  |
-
-## Screenshots
-The main screens of the structural wireframes are shown below. See the [Figma project](https://www.figma.com/file/xzK8shKu0CYUE641UjDb01/Structural-Wireframes?node-id=53344-41152&t=OZ6cA3kNpwso3JbV-0) for all screens. The colour scheme, icons, and consistent spacing will be defined in #18 .
-
-![image](uploads/5d503cc69f5e8436e9d63ce2b0c9dcb4/image.png)
 
 # 7. Project plan (Timeline)
 ![projektplan_final](uploads/e3231ebd8342bab4d65fbcfa7f2056b5/projektplan_final.png)
