@@ -298,8 +298,7 @@ Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des 
 
 Details on the frontend theme and how the design considers usability are documented in [Frontend UI & UX](Frontend UI & UX). The main screens of the wireframes are shown below. See the [Figma project](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=11-1833&t=V669lyPmbdLmvDtt-0) for more details.
 
-![image](uploads/59ef18c73d50635eac7ed7e342c28ad3/image.png)
-
+![image](uploads/3eec6538c43893ad7b4aa99380dc3af2/image.png)
 
 # 7. Project plan (Timeline)
 ![projektplan_final](uploads/e3231ebd8342bab4d65fbcfa7f2056b5/projektplan_final.png)
