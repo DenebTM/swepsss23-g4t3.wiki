@@ -299,7 +299,7 @@ In the following, the actors in each use case are written in `code font` to dist
 
 # 4. Software Architecture [WIP]
 
-> Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem arc42[¹] Template dokumentieren.
+> Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem [arc42](https://arc42.org) Template dokumentieren.
 > Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
 
 ## Sequence Diagrams
@@ -312,9 +312,8 @@ In the following, the actors in each use case are written in `code font` to dist
 
 ## Component diagram
 
-- [component_diagram.pdf](uploads/682238c046f6c337266805fa1941e189/component_diagram.pdf)
-
-[¹]: https://arc42.org "Zugriff: 17.02.2023"
+(uploads/682238c046f6c337266805fa1941e189/component_diagram.pdf)
+![image](uploads/12739002eb351f2588bc64899f0636cf/image.png)
 
 # 5. Resiliency
 
