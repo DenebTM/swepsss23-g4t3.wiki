@@ -30,6 +30,7 @@ This section summarises use cases for the developed software.
 
 ## Use Case Diagram
 [Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
+![Use_Case_Diagram.vpd](uploads/27216810b8b2927ffc6a12b6288029aa/Use_Case_Diagram.vpd.png)
 
 ## Use Cases Per Actor
 
