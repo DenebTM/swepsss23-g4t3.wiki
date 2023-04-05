@@ -41,70 +41,70 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` views dashboard and sees the data from all the `access points`
 - **Success**: data is loaded from the `web server` and shown in the frontend
-- **Unsuccessfully**: page with the data is unreachable
+- **Unsuccessful**: page with the data is unreachable
 - **Involved classes**: User, AccessPoint
 
 **Manage users**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens the page to manage users, then chooses to either edit, add, delete, or set roles.
 - **Success**: message "edited/added/deleted/set roles successfully" is displayed and changes to the chosen `user` are stored persistently in the database
-- **Unsuccessfully**: error message "Something went wrong while editing/adding/deleting/setting the roles of the user, please try again." and changes are not saved in the database
+- **Unsuccessful**: error message "Something went wrong while editing/adding/deleting/setting the roles of the user, please try again." and changes are not saved in the database
 - **Involved classes**: User
 
 **Manage greenhouses**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage sensor stations, then chooses to either edit, add or delete a `sensor station`.
 - **Success**: message "edited/added/deleted successfully" is displayed, changes to `sensor station` are stored persistently in the database
-- **Unsuccessfully**: error message "Something went wrong while editing/adding/deleting sensor station, please try again.", changes are not saved in the database
+- **Unsuccessful**: error message "Something went wrong while editing/adding/deleting sensor station, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
 **Manage access points**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage `access points`, then chooses to either edit, add or delete.
 - **Success**: message "edited/added/deleted successfully" is displayed, changes to `access point` are stored persistently in the database
-- **Unsuccessfully**: error message "Something went wrong while editing/adding/deleting greenhouse, please try again.", changes are not saved in the database
+- **Unsuccessful**: error message "Something went wrong while editing/adding/deleting greenhouse, please try again.", changes are not saved in the database
 - **Involved classes**: User, AccessPoint
 
 **Start search for sensor stations on access point**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage `access points`, then clicks on "search for sensor stations".
 - **Success**: message "searching for sensor stations..." is displayed, `access point` receives instruction to start search
-- **Unsuccessfully**: error message "Something went wrong while searching for sensor stations, please try again."
+- **Unsuccessful**: error message "Something went wrong while searching for sensor stations, please try again."
 - **Involved classes**: User, SensorStation, Accesspoint
 
 **Link access point to sensor station**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` views page to manage `access points`, clicks on "add sensor station" and chooses from available `sensor stations`
 - **Success**: message "successfully added sensor station" is displayed and the changes to `sensor station` and `access point` are stored persistently in the database
-- **Unsuccessfully**: error message "Something went wrong while adding greenhouse, please try again.", changes are not saved in the database
+- **Unsuccessful**: error message "Something went wrong while adding greenhouse, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
 **Assign greenhouses to gardeners**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens page to manage sensor stations, selects a specific `sensor station`, clicks on assign `gardener`, then chooses `gardener`
 - **Success**: message "assigned gardener successfully" is displayed, changes to `sensor station` and `gardener` are stored persistently in the database
-- **Unsuccessfully**: error message "Something went wrong while assigning gardener to greenhouse, please try again.", changes are not saved in the database
+- **Unsuccessful**: error message "Something went wrong while assigning gardener to greenhouse, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
 **Print URL as QR-Code**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens page to manage sensor stations, selects a specific `sensor station`, then clicks on "print QR-Code"
 - **Success**: an image containing the QR-Code is downloaded
-- **Unsuccessfully**: error message "Something went wrong while printing QR-Code, please try again.", changes are not saved in the database
+- **Unsuccessful**: error message "Something went wrong while printing QR-Code, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
 **Assign UUID to sensor station**
 - **Precondition**: UserRole=ADMIN, person who approaches the sensor station is assumed to be an admin and not just a random user
 - **Process**: `admin` flips the dip switch, UUID is assigned automatically
 - **Success**: UUID is updated persistently in database
-- **Unsuccessfully**: UUID is not saved in the database, error message "sensor station could not be initialized" is displayed on admin main page
+- **Unsuccessful**: UUID is not saved in the database, error message "sensor station could not be initialized" is displayed on admin main page
 - **Involved classes**: SensorStation
 
 **View system logs**
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to view system logs
 - **Success**: page to display system logs appears
-- **Unsuccessfully**: page to display system logs is unreachable
+- **Unsuccessful**: page to display system logs is unreachable
 - **Involved classes**: User
 
 ### Actor: Gardener
@@ -113,28 +113,28 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`
 - **Process**: `gardener` selects `sensor station`, clicks edit transmission interval, types in the new transmission interval, and confirms
 - **Success**: message "Updated successfully" is displayed. From the moment of update, the AP start sending data at the new interval
-- **Unsuccessfully**: error message "Something went wrong while editing the transmission interval, please try again."
+- **Unsuccessful**: error message "Something went wrong while editing the transmission interval, please try again."
 - **Involved classes**: User, AccessPoint, SensorStation
 
 **Adjust thresholds:**
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`
 - **Process**: `gardener` selects `sensor station`, clicks edit, types in the new thresholds for the categories they would like to change, and confirms
 - **Success**: message "Updated successfully" is displayed and thresholds are adjusted
-- **Unsuccessfully**: error message "Something went wrong while updating the threshold values, please try again."
+- **Unsuccessful**: error message "Something went wrong while updating the threshold values, please try again."
 - **Involved classes**: User, SensorStation
 
 **Reset threshold detection on Sensor**
 - **Precondition**: UserRole=GARDENER, `Sensor station` and `access point` are running, `sensor station` gives audio-visual alert to notify surroundings about `sensor values` being to high or to low.
 - **Process**: `Gardener` sees warning in web application, goes to `sensor station` and sees/hears audio-visual alert, presses button on `sensor station` to reset the threshold detection
 - **Success**: audio-visual alert shut down, 
-- **Unsuccessfully**: audio-visual alert still going on, try pressing button again
+- **Unsuccessful**: audio-visual alert still going on, try pressing button again
 - **Involved classes**: Gardener, sensor station
 
 **Delete images:**
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`, and there is at least one picture in the image gallery for a given sensor station
 - **Process**: `gardener` selects photo to delete, clicks on the delete button, and confirms
 - **Success**: message "Deleted successfully" is displayed and deleted photos are no longer visible in image gallery
-- **Unsuccessfully**: error message "Something went wrong while deleting the pictures, please try again."
+- **Unsuccessful**: error message "Something went wrong while deleting the pictures, please try again."
 - **Involved classes**: SensorStation, User
 
 ### Actor: User
@@ -143,28 +143,28 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Precondition**: System is running, `user` who wants to log in already has an enabled account
 - **Process**: `user` is on login page, types in username and password, and clicks the login button
 - **Success**: `user` is logged in and sees the dashboard
-- **Unsuccessfully**: Error message (either wrong password or username) is displayed, stay on login page
+- **Unsuccessful**: Error message (either wrong password or username) is displayed, stay on login page
 - **Involved classes**: User
 
 **Logout:**
 - **Precondition**: `user` is logged in, system is running
 - **Process**: `user` clicks the logout button
 - **Success**: `user` is logged out and sees login page
-- **Unsuccessfully**: -
+- **Unsuccessful**: -
 - **Involved classes**: User
 
 **Select plants to display:**
 - **Precondition**: `user` is logged in, system is running
 - **Process**: `user` clicks on filter button at top of dashboard and can select plants to view in the dashboard overview
 - **Success**: the user only sees summary statistics for the selected plants
-- **Unsuccessfully**: an error message will be displayed and the user can try again
+- **Unsuccessful**: an error message will be displayed and the user can try again
 - **Involved classes**: User, SensorStation
 
 **View and filter xyz**
 - **Precondition**: `User` is logged in 
 - **Process**: navigate to one of the overview pages (for example myGreenhouses), if `user` wants to only view them all, process finished here; if `user` wants to filter them, click on filter button and select which criteria should be filtered
 - **Success**: Either whole list or filtered list of items according to criteria is being shown
-- **Unsuccessfully**: error page of some kind, or full list if filter isn’t working the way it should
+- **Unsuccessful**: error page of some kind, or full list if filter isn’t working the way it should
 - **Involved classes**: User, access points, sensor station, … (basically everything that can be filtered)
 
 ### Actor: Visitor
@@ -173,14 +173,14 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Precondition**: System is running, QR code was generated by an admin, printed out, and is visible on plant
 - **Process**: `visitor` scans QR-code with phone
 - **Success**: `visitor` sees image gallery corresponding to plant
-- **Unsuccessfully**: The `visitor` will either see an error message from their QR code scanner or browser, or be redirected to an error page stating that the scanned link is not available
+- **Unsuccessful**: The `visitor` will either see an error message from their QR code scanner or browser, or be redirected to an error page stating that the scanned link is not available
 - **Involved classes**: SensorStation
 
 **Upload photographs:**
 - **Precondition**: `visitor` scanned a QR code which was successfully parsed and directed the user to an image gallery
 - **Process**: `visitor` clicks on button to upload photo, selects photo, and confirms
 - **Success**: message "Upload successful" is displayed and the uploaded photo is visible in the image gallery
-- **Unsuccessfully**: upload is stopped after a certain amount of time and the `visitor` sees the image gallery screen again with an error message and without the uploaded photo
+- **Unsuccessful**: upload is stopped after a certain amount of time and the `visitor` sees the image gallery screen again with an error message and without the uploaded photo
 - **Involved classes**: SensorStation
 
 ### Actor: Access point
@@ -189,42 +189,42 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Precondition**: `web server` is running, `access point` is on and not yet connected to the `web server`
 - **Process**: `access point` starts _config_ script and connects to the `web server` via WiFi using a set IP address, `Admin` needs to approve connection
 - **Success**: `access point` establishes connection to `web server`
-- **Unsuccessfully**: Connection is not established and this is saved in the error log of the `access point`
+- **Unsuccessful**: Connection is not established and this is saved in the error log of the `access point`
 - **Involved classes**: AccessPoint, AuditLogEntry
 
 **Pair with multiple sensor stations (Arduinos)**
 - **Precondition**: System is running, BLE is active, sensor stations are running
 - **Process**: `access point` searches for `sensor station` to connect with, sends list of available `sensor stations` to backend, `admin` chooses `sensor station` to connect, backend saves the connection in the database
 - **Success**: Connection is established and information about the `sensor station` is stored in the database of the `access point`. Any existing connections to other sensor stations are not modified.
-- **Unsuccessfully**: Connection is not established and this is saved in the error log of the `access point`
+- **Unsuccessful**: Connection is not established and this is saved in the error log of the `access point`
 - **Involved classes**: AccessPoint, AuditLogEntry, SensorStation
 
 **Detect if sensor goes down**
 - **Precondition**: System is running, BLE is active, and a previously connected `sensor station` has one or more sensors defect
 - **Process**: `access point` does not get new information from the `sensor station` for one specific sensor
 - **Success**: `access point` notifies `web server` that one specific sensor of `sensor station` is down and triggers audiovisual output from the `sensor station`
-- **Unsuccessfully**: if the `sensor station` is down, same result as success, but without audiovisual signal
+- **Unsuccessful**: if the `sensor station` is down, same result as success, but without audiovisual signal
 - **Involved classes**: AccessPoint, SensorStation
 
 **Submit data to web server**
 - **Precondition**: System is running, BLE is active, data has been received from at least one sensor station
 - **Process**: `access point` sends data to `web server` via WiFi
 - **Success**: web server receives data
-- **Unsuccessfully**: web server does not receive data and admins will be notified
+- **Unsuccessful**: web server does not receive data and admins will be notified
 - **Involved classes**: AccessPoint
 
 **Delete sensor data after successful transmission**
 - **Precondition**: System is running, connection to web server is active, data was received from sensor station
 - **Process**: `access point` deletes data after receiving confirmation of successful transmission
 - **Success**: `access point` sends data, receives a confirmation that is was received, and deletes database entries
-- **Unsuccessfully**: Confirmation is not received and `access point` saves data for now
+- **Unsuccessful**: Confirmation is not received and `access point` saves data for now
 - **Involved classes**: AccessPoint, SensorValues
 
 **Create log file about communication with sensor stations and web server**
 - **Precondition**: System is running, connection to both the `web server` and at least one sensor station is active
 - **Process**: `access point` logs all connection data
 - **Success**: `access point` saves log entries persistently into a log file
-- **Unsuccessfully**: log file is not updated: data is missing or log file destroyed
+- **Unsuccessful**: log file is not updated: data is missing or log file destroyed
 - **Involved classes**: AccessPoint, AuditLogEntry
 
 ### Actor: SensorStation
@@ -233,28 +233,28 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Precondition**: System is running
 - **Process**: Button is pressed to enter pairing mode
 - **Success**: `sensor station` is paired with access point
-- **Unsuccessfully**: `sensor station` is not paired and a notification is shown in the frontend
+- **Unsuccessful**: `sensor station` is not paired and a notification is shown in the frontend
 - **Involved classes**: SensorStation, AccessPoint
 
 **Transmit data to paired access point**
 - **Precondition**: System is running, connection to sensor station active
 - **Process**: `sensor station` sends data to `access point` via BLE
 - **Success**: data is transferred and saved in the `access point`
-- **Unsuccessfully**: data is either not sent or not received and admins are notified in the frontend
+- **Unsuccessful**: data is either not sent or not received and admins are notified in the frontend
 - **Involved classes**: SensorStation, AccessPoint
 
 **Read data from sensors**
 - **Precondition**: System is running
 - **Process**: `sensor station` gathers and prepares data
 - **Success**: Data is read and processed
-- **Unsuccessfully**: Data is not processed and admins are notified
+- **Unsuccessful**: Data is not processed and admins are notified
 - **Involved classes**: SensorStation, AccessPoint, User
 
 **audio-visual alerts for threshold-detection and pairing success/error**
 - **Precondition**: Either `sensor values` above/below threshold over a certain period or pairing success/error
 - **Process**: `Sensor station` gets notified to send audio-visual alert.
 - **Success**: audio- and visual- signals are being given by `sensor station`, `Gardener` can shut them down
-- **Unsuccessfully**: no alerts given by `sensor station`
+- **Unsuccessful**: no alerts given by `sensor station`
 - **Involved classes**: SensorStation, Gardener
 
 
