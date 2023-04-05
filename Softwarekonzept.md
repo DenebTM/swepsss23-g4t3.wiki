@@ -123,7 +123,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation
 
 **Reset threshold detection on Sensor**
-- **Precondition**: `Sensor station` and `access point` are running, `sensor station` gives audio-visual alert to notify surroundings about `sensor values` being to high or to low.
+- **Precondition**: UserRole=GARDENER, `Sensor station` and `access point` are running, `sensor station` gives audio-visual alert to notify surroundings about `sensor values` being to high or to low.
 - **Process**: `Gardener` sees warning in web application, goes to `sensor station` and sees/hears audio-visual alert, presses button on `sensor station` to reset the threshold detection
 - **Success**: audio-visual alert shut down, 
 - **Unsuccessfully**: audio-visual alert still going on, try pressing button again
