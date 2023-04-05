@@ -152,7 +152,7 @@
   <tr>
     <td>05.04.2023</td>
     <td>2:00</td>
-    <td>Git bullshit</td>
-    <td>why does this gitlab instance not support fucking caching</td>
+    <td>Git</td>
+    <td>ZID has not set up pipeline caching properly. This is an attack on me personally.</td>
   </tr>
 <table>
