@@ -5,16 +5,11 @@ Frontend UI/UX Documentation [WIP]
 
 ## Theme
 
-The theme was generating using the [Material Theme Builder](Material Theme Builder) with primary colour $`\textcolor{#002d08}{\text{■■ \#002D08}}`$. The full palette is saved in [Figma](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?t=V669lyPmbdLmvDtt-0).
-
-
-### Code
-
-The colours for themeing are implemented in `frontend/styles/theme.ts`.
+The theme was generating using the [Material Theme Builder](Material Theme Builder) with primary colour $`\textcolor{#002d08}{\text{■■ \#002D08}}`$. The full palette is saved in [Figma](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?t=V669lyPmbdLmvDtt-0) and the colours for themeing are implemented in `frontend/styles`.
 
 ### Main Theme
 
-![image](uploads/26aa001398bdf636d08f4cf5dde274d2/image.png)
+![image](uploads/a11b345887903182513eced5a62bbcdd/image.png)
 
 ### Tonal Palettes
 
