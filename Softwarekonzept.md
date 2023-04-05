@@ -122,6 +122,13 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessfully**: error message "Something went wrong while updating the threshold values, please try again."
 - **Involved classes**: User, SensorStation
 
+**Reset threshold detection on Sensor**
+- **Precondition**: `Sensor station` and `access point` are running, `sensor station` gives audio-visual alert to notify surroundings about `sensor values` being to high or to low.
+- **Process**: `Gardener` sees warning in web application, goes to `sensor station` and sees/hears audio-visual alert, presses button on `sensor station` to reset the threshold detection
+- **Success**: audio-visual alert shut down, 
+- **Unsuccessfully**: audio-visual alert still going on, try pressing button again
+- **Involved classes**: Gardener, sensor station
+
 **Delete images:**
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`, and there is at least one picture in the image gallery for a given sensor station
 - **Process**: `gardener` selects photo to delete, clicks on the delete button, and confirms
@@ -151,6 +158,13 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Success**: the user only sees summary statistics for the selected plants
 - **Unsuccessfully**: an error message will be displayed and the user can try again
 - **Involved classes**: User, SensorStation
+
+**View and filter xyz**
+- **Precondition**: `User` is logged in 
+- **Process**: navigate to one of the overview pages (for example myGreenhouses), if `user` wants to only view them all, process finished here; if `user` wants to filter them, click on filter button and select which criteria should be filtered
+- **Success**: Either whole list or filtered list of items according to criteria is being shown
+- **Unsuccessfully**: error page of some kind, or full list if filter isn’t working the way it should
+- **Involved classes**: User, access points, sensor station, … (basically everything that can be filtered)
 
 ### Actor: Visitor
 
@@ -234,6 +248,13 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Success**: Data is read and processed
 - **Unsuccessfully**: Data is not processed and admins are notified
 - **Involved classes**: SensorStation, AccessPoint, User
+
+**audio-visual alerts for threshold-detection and pairing success/error**
+- **Precondition**: Either `sensor values` above/below threshold over a certain period or pairing success/error
+- **Process**: `Sensor station` gets notified to send audio-visual alert.
+- **Success**: audio- and visual- signals are being given by `sensor station`, `Gardener` can shut them down
+- **Unsuccessfully**: no alerts given by `sensor station`
+- **Involved classes**: SensorStation, Gardener
 
 
 # 3. Class Diagram
