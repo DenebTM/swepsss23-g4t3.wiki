@@ -39,10 +39,11 @@ Four key areas were considered in the design: usability, accessibility, responsi
 
 - All references to individual users, access points, or sensor stations should be hyperlinked to the relevant settings page (for users with permission to view these pages).
 - Every Promise must have a `.catch` handler (enforced with linter rules) and  a timeout, and display the caught errors to the user.
+- Layouts, colour schemes, and branding should be consistent across mobile and web views.
 
 ### Accessibility
 
-- Status changes must be indicated with icon or textual indicators (As well as colour changes) to support colour-blind users. Text and colour contrast ratio should be evaluated with automated tools for accessibility.
+- Status changes must be indicated with icon or textual indicators (as well as colour changes) to support colour-blind users. Text and colour contrast ratio should be evaluated with automated tools for accessibility.
 - All images must have a useful alt-text defined
 - The accessibility of each merge to main should be tested for accessibility with Lighthouse
 - Dark mode and screen reader integration outside the scope of this project and therefore not officially supported.
@@ -50,10 +51,6 @@ Four key areas were considered in the design: usability, accessibility, responsi
 ### Responsiveness
 
 The sidebar is collapsible and grid layouts are implemented with breakpoints to support multiple screen resolution. The frontend should be tested on screens of size 360×800px, 1366×768px, and 1920×1080.
-
-### Brand Identity
-
-[to add: how the design represents PlantHealth in an attractive and consistent way: colour scheme, logo, consistent UI/UX across web and mobile devices]
 
 
 ## Figma Projects
