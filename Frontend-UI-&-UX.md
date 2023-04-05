@@ -26,9 +26,9 @@ Additional, approximately [visually equidistant](https://www.learnui.design/tool
 5. Purple: $`\textcolor{#A171B7}{\text{■■ \#A171B7}}`$
 6. Pink: $`\textcolor{#FA687E}{\text{■■ \#FA687E}}`$
 
-## Design Considerations [WIP]
+## Design Considerations
 
-Four key areas were considered in the design: usability, accessibility, responsiveness, and brand identity. The design is loosely based on Google's [Material Design v3](https://m3.material.io/) implemented with [Material UI](https://mui.com/).
+Three key areas were considered in the design: usability, accessibility, and responsiveness The design is loosely based on Google's [Material Design v3](https://m3.material.io/) implemented with [Material UI](https://mui.com/).
 
 ### Usability
 
@@ -46,7 +46,6 @@ Four key areas were considered in the design: usability, accessibility, responsi
 ### Responsiveness
 
 The sidebar is collapsible and grid layouts are implemented with breakpoints to support multiple screen resolution. The frontend should be tested on screens of size 360×800px, 1366×768px, and 1920×1080.
-
 
 ## Figma Projects
 
