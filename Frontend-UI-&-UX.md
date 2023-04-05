@@ -17,7 +17,7 @@ The theme was generating using the [Material Theme Builder](Material Theme Build
 
 ### Additional Colours
 
-Additional, approximately [visually equidistant](https://www.learnui.design/tools/data-color-picker.html) colours for sensor data visualisation can be previewed [here](https://coolors.co/00a769-39656b-5680b3-a171b7-fa687e-ec9f07). They are :
+Additional, approximately [visually equidistant](https://www.learnui.design/tools/data-color-picker.html) colours for sensor data visualisation can be previewed [here](https://coolors.co/00a769-39656b-5680b3-a171b7-fa687e-ec9f07). They are:
 
 1. Warning: $`\textcolor{#EC9F07}{\text{■■ \#EC9F07}}`$
 2. Green: $`\textcolor{#00A769}{\text{■■ \#00A769}}`$
