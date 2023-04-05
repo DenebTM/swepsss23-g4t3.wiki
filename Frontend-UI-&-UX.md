@@ -1,4 +1,4 @@
-Frontend UI/UX Documentation [WIP]
+This page documents the frontend UI/UX including theme, design, and links to wireframes.
 
 [TOC]
 
