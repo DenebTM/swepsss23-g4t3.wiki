@@ -101,4 +101,10 @@
     <td>Work at Home</td>
     <td>BLE Script first concept</td>
   </tr>
+  <tr>
+    <td>4.04.2023</td>
+    <td>4:00</td>
+    <td>Work at Home</td>
+    <td>BLE Implement Database functionality and transmission</td>
+  </tr>
 <table>
