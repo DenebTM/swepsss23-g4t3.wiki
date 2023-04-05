@@ -107,9 +107,15 @@
     <td>programming+reviewing</td>
     <td>bugfixing and documentation !19 and reviewing !23 </td>
   </tr>
+<tr>
+    <td>04.04.2023</td>
+    <td>2:30</td>
+    <td>programming</td>
+    <td>bugfixing !19 </td>
+  </tr>
 <table>
 
-_current sum = 37h_
+_current sum = 39.5h_
 
 ## Zukünftige PS Einheiten
 <table>
