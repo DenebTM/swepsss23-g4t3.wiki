@@ -116,7 +116,7 @@
   <tr>
     <td>31.03.2023</td>
     <td>4:00</td>
-    <td>Git stuff</td>
+    <td>Git</td>
     <td>Review merge requests, rework code based on comments</td>
   </tr>
   <tr>
