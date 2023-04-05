@@ -31,7 +31,7 @@
 |----------|--------------|------------------|---------|
 | 03.04.23 | 06:30 | Skeleton Components| Reviewed !27, created header (!28 ) and dashboard skeleton (!29), and started high-fidelity wireframes |
 | 04.04.23 | 06:30 | Design | Completed high-fidelity wireframes iteration (#18), created frontend M3 colour theme, and implemented it in the frontend (!31) |
-| 05.04.23 | 01:00 | Git | Responded to review comments and merged !28, !29, !31, and did a 2nd review of !19  |
+| 05.04.23 | 02:00 | Git | Responded to review comments and merged !28, !29, !31, did a 2nd review of !19, and improved high-fidelity wireframes (closing #18)  |
 
 ## Sprint 6
 
