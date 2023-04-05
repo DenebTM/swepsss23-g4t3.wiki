@@ -149,4 +149,10 @@
     <td>Git</td>
     <td>Review MRs</td>
   </tr>
+  <tr>
+    <td>05.04.2023</td>
+    <td>2:00</td>
+    <td>Git bullshit</td>
+    <td>why does this gitlab instance not support fucking caching</td>
+  </tr>
 <table>
