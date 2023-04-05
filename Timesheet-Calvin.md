@@ -143,4 +143,10 @@
     <td>Arduino development</td>
     <td>Send sensor values via BLE</td>
   </tr>
+  <tr>
+    <td>05.04.2023</td>
+    <td>0:30</td>
+    <td>Git</td>
+    <td>Review MRs</td>
+  </tr>
 <table>
