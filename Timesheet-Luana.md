@@ -107,4 +107,10 @@
     <td>Dokumentation</td>
     <td>Komponentendiagramm</td>
   </tr>
+<tr>
+    <td>06.04.2023</td>
+    <td>0:30</td>
+    <td>Teammeeting</td>
+    <td>Backend Besprechung</td>
+  </tr>
 <table>
