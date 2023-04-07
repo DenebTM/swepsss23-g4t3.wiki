@@ -32,7 +32,7 @@
 | 03.04.23 | 06:30 | Skeleton Components| Reviewed !27, created header (!28 ) and dashboard skeleton (!29), and started high-fidelity wireframes |
 | 04.04.23 | 06:30 | Design | Completed high-fidelity wireframes iteration (#18), created frontend M3 colour theme, and implemented it in the frontend (!31) |
 | 05.04.23 | 03:30 | Git Admin and UI | Responded to review comments and merged !28, !29, !31, did a 2nd review of !19, improved high-fidelity wireframes (closing #18), and removed hardcoded theme values from the frontend (!33)  |
-| 07.04.23 | 05:15 | Table Component | Added a sortable, filterable, editable table component (!34), admin home page (!35), and app favicon and logo (!36)  |
+| 07.04.23 | 09:45 | Frontend Implementation | Added a sortable, filterable, editable table component (!34), admin home page (!35), app favicon and logo (!36), greenhouse view header (!37), breadcrumbs component (!38), and started work on typography (!39).  |
 
 ## Sprint 6
 
