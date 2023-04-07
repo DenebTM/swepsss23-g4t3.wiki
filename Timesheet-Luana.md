@@ -114,8 +114,14 @@
     <td>Backend Besprechung</td>
   </tr>
 <tr>
-    <td>02.04.2023</td>
+    <td>06.04.2023</td>
     <td>2:00</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+  </tr>
+<tr>
+    <td>07.04.2023</td>
+    <td>1:00</td>
     <td>Implementierung</td>
     <td>Logging</td>
   </tr>
