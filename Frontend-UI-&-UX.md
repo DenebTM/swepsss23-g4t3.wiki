@@ -5,7 +5,7 @@ This page documents the frontend UI/UX including theme, design, and links to wir
 
 ## Theme
 
-The theme was generating using the [Material Theme Builder](Material Theme Builder) with primary colour $`\textcolor{#002d08}{\text{■■ \#002D08}}`$. The full palette is saved in [Figma](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?t=V669lyPmbdLmvDtt-0) and the colours for themeing are implemented in `frontend/styles`.
+The theme was generating using the [Material Theme Builder](https://m3.material.io/theme-builder#/dynamic) with primary colour $`\textcolor{#002d08}{\text{■■ \#002D08}}`$. The full palette is saved in [Figma](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?t=V669lyPmbdLmvDtt-0) and the colours for themeing are implemented in `frontend/styles`.
 
 ### Main Theme
 
