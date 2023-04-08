@@ -155,4 +155,10 @@
     <td>Git</td>
     <td>ZID has not set up pipeline caching properly. This is an attack on me personally.</td>
   </tr>
+  <tr>
+    <td>08.04.2023</td>
+    <td>2:15</td>
+    <td>Git</td>
+    <td>Reviewing MRs</td>
+  </tr>
 <table>
