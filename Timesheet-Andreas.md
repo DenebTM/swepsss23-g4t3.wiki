@@ -112,7 +112,7 @@
     <td>Work at Home</td>
     <td>BLE First rough overwiew</td>
   </tr>
-  </tr>
+  <tr>
     <td>7.04.2023</td>
     <td>2:00</td>
     <td>Work at Home</td>
