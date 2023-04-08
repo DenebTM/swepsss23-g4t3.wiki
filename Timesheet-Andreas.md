@@ -107,4 +107,15 @@
     <td>Work at Home</td>
     <td>BLE Implement Database functionality and transmission</td>
   </tr>
+    <td>5.04.2023</td>
+    <td>4:00</td>
+    <td>Work at Home</td>
+    <td>BLE First rough overwiew</td>
+  </tr>
+  </tr>
+    <td>7.04.2023</td>
+    <td>2:00</td>
+    <td>Work at Home</td>
+    <td>Work on script, research sqlite functionalities and asyncio</td>
+  </tr>
 <table>
