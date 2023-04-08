@@ -25,7 +25,7 @@
 | 01.04.23 | 02:30 | Planning & Code Review | Created frontend issues for [Sprint 4](https://git.uibk.ac.at/informatik/qe/swess23/group4/g4t3/-/milestones/6#tab-issues), reviewed and bugfixed !19, and reviewed !24 |
 | 02.04.23 | 2:00 | Project Management | Further project planning, feedback on sequence diagrams, reviewed !25 and !26, and bugfixed and merged sprint 3 release (!14) |
  
-## Sprint 5
+## Sprint 4
 
 | Date     | Time (hh:mm) | Primary Activity | Comment |
 |----------|--------------|------------------|---------|
@@ -34,6 +34,12 @@
 | 05.04.23 | 03:30 | Git Admin and UI | Responded to review comments and merged !28, !29, !31, did a 2nd review of !19, improved high-fidelity wireframes (closing #18), and removed hardcoded theme values from the frontend (!33)  |
 | 07.04.23 | 09:45 | Frontend Implementation | Added a sortable, filterable, editable table component (!34), admin home page (!35), app favicon and logo (!36), greenhouse view header (!37), breadcrumbs component (!38), and started work on typography (!39).  |
 | 08.04.23 | 05:30 | Frontend Implementation | Finished typography (!39), added gallery view (!40), and added confirmation dialog (!41) |
+
+## Sprint 5
+
+| Date | Time (hh:mm) | Primary Activity | Comment |
+|------|-------------|------------------|---------|
+
 
 ## Sprint 6
 
