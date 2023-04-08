@@ -125,4 +125,10 @@
     <td>Implementierung</td>
     <td>Logging</td>
   </tr>
+<tr>
+    <td>08.04.2023</td>
+    <td>2:30</td>
+    <td>Implementierung</td>
+    <td>Logging Bugfixes</td>
+  </tr>
 <table>
