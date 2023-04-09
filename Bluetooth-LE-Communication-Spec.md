@@ -91,7 +91,7 @@ are not part of the official spec, so those attributes have been added.
 | Air quality index | ff05 | uint8     | W     | *     |
 | Soil moisture     | ff06 | uint8     | W     | *     |
 
-* Writing >= `1` sets the warning for the sensor. Writing `0` clears the warning.
+\* Writing >= `1` sets the warning for the sensor. Writing `0` clears the warning.
 
 
 ## External references
