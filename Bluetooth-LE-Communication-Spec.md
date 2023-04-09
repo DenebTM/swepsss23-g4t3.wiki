@@ -35,6 +35,7 @@ Where `xxxx` is substituted for the UUID specified in this document.
   - N: Notify; can be subscribed to by the access point to receive
     updates automatically
 
+
 ## Device appearance
 
 - **Device name**: PH SensorStation
@@ -44,6 +45,7 @@ Where `xxxx` is substituted for the UUID specified in this document.
     least in theory) unique to our devices. Recommend looking for this
     appearance value instead of the device name when searching for sensor
     stations.
+
 
 ## Services
 
@@ -80,21 +82,17 @@ are not part of the official spec, so those attributes have been added.
 
 **UUID**: `ff00`
 
-| Characteristic  | UUID | data type | R/W/N | Notes                                                                                                                                                      |
-| --------------- | ---- | --------- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Sensor warnings | ff01 | uint8     | W     | Bitmask; a HIGH bit at position `N` (LSB, so "starting from the right") corresponds to a warning about the sensor with ID `N` according to the table below |
+| Characteristic    | UUID | data type | R/W/N | Notes |
+| ---------------   | ---- | --------- | ----- | ----- |
+| Air pressure      | ff01 | uint8     | W     | *     |
+| Temperature       | ff02 | uint8     | W     | *     |
+| Humidity          | ff03 | uint8     | W     | *     |
+| Illuminance       | ff04 | uint8     | W     | *     |
+| Air quality index | ff05 | uint8     | W     | *     |
+| Soil moisture     | ff06 | uint8     | W     | *     |
 
-Sensor IDs are assigned as follows:
+* Writing >= `1` sets the warning for the sensor. Writing `0` clears the warning.
 
-| ID  | Sensor            |
-| --- | ----------------- |
-| 0   | _Reserved_        |
-| 1   | Air pressure      |
-| 2   | Temperature       |
-| 3   | Humidity          |
-| 4   | Illuminance       |
-| 5   | Air quality index |
-| 6   | Soil moisture     |
 
 ## External references
 
