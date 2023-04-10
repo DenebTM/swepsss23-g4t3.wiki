@@ -2,7 +2,7 @@
 
 ## Sprints 1-3
 
-**Total**: 91h15min
+**Sprint Total**: 91h15min
 
 | Date     | Time (hh:mm) | Primary Activity | Comment |
 |----------|--------------|------------------|---------|
