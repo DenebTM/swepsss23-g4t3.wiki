@@ -161,4 +161,10 @@
     <td>Git</td>
     <td>Reviewing MRs</td>
   </tr>
+  <tr>
+    <td>08.04.2023</td>
+    <td>2:15</td>
+    <td>Git, Arduino development</td>
+    <td>Reviewing MRs, initial implementation of sensor warnings</td>
+  </tr>
 <table>
