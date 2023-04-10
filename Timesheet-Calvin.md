@@ -163,7 +163,7 @@
   </tr>
   <tr>
     <td>09.04.2023</td>
-    <td>6:00</td>
+    <td>3:30</td>
     <td>Git, Arduino development</td>
     <td>Reviewing MRs, refactoring, initial implementation of sensor warnings</td>
   </tr>
