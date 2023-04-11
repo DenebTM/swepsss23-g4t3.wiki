@@ -36,6 +36,9 @@
 | 08.04.23 | 05:45 | Frontend Implementation | Finished typography (!39), added gallery view (!40), and added confirmation dialog (!41) |
 | 09.04.23 | 09:15 | My Greenhouses Page | Fixed and merged !33, !34, !37, !38, !39, and !41. Then added initial My Greenhouses page (!43, !44, !45) |
 | 10.04.23 | 08:00 | Greenhouse Pages | Fixed dev (!48),reviewed !30 and !47, and added greenhouse data table (!49), dashboard status donuts (!50), and greenhouse overview skeleton (!51) |
+| 11.04.23 | 00:30 | Bugfixing | Git admin and bugfixing hanging pipeline on !49  |
+
+
 
 ## Sprint 5
 
