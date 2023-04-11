@@ -167,4 +167,16 @@
     <td>Git, Arduino development</td>
     <td>Reviewing MRs, refactoring, initial implementation of sensor warnings</td>
   </tr>
+  <tr>
+    <td>10.04.2023</td>
+    <td>2:00</td>
+    <td>Git, Arduino development</td>
+    <td>Work on MRs, refactoring<td>
+  </tr>
+  <tr>
+    <td>10.04.2023</td>
+    <td>1:00</td>
+    <td>Debugging</td>
+    <td>Diagnose CI/CD pipeline hang<td>
+  </tr>
 <table>
