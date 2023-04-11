@@ -174,7 +174,7 @@
     <td>Work on MRs, refactoring<td>
   </tr>
   <tr>
-    <td>10.04.2023</td>
+    <td>11.04.2023</td>
     <td>1:00</td>
     <td>Debugging</td>
     <td>Diagnose CI/CD pipeline hang<td>
