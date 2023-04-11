@@ -101,21 +101,33 @@
     <td>programming</td>
     <td>first GET routes #41 and a lot of bugfixing and changing connections between classes</td>
   </tr>
-<tr>
+  <tr>
     <td>01.04.2023</td>
     <td>2:00</td>
     <td>programming+reviewing</td>
     <td>bugfixing and documentation !19 and reviewing !23 </td>
   </tr>
-<tr>
+  <tr>
     <td>04.04.2023</td>
+    <td>2:30</td>
+    <td>programming</td>
+    <td>bugfixing !19 </td>
+  </tr>
+  <tr>
+    <td>05.04.2023</td>
+    <td>1:00</td>
+    <td>programming</td>
+    <td>bugfixing !19 </td>
+  </tr>
+  <tr>
+    <td>06.04.2023</td>
     <td>2:30</td>
     <td>programming</td>
     <td>bugfixing !19 </td>
   </tr>
 <table>
 
-_current sum = 39.5h_
+_current sum = 43.0h_
 
 ## Zukünftige PS Einheiten
 <table>
