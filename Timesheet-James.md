@@ -37,7 +37,7 @@
 | 09.04.23 | 09:15 | My Greenhouses Page | Fixed and merged !33, !34, !37, !38, !39, and !41. Then added initial My Greenhouses page (!43, !44, !45) |
 | 10.04.23 | 08:00 | Greenhouse Pages | Fixed dev (!48),reviewed !30 and !47, and added greenhouse data table (!49), dashboard status donuts (!50), and greenhouse overview skeleton (!51) |
 | 11.04.23 | 04:00 | Bugfixing | Git admin, fixed hanging pipeline on !49,  and fixed and merged !43 and !44 |
-| 12.04.23 | 00:45 | Code Reviews | Minor fixes for !51 and reviewed !52 |
+| 12.04.23 | 01:45 | Code Reviews and Refactoring | Minor fixes for !51,reviewed !52, and added greenhouse values to the dashboard (!54 ) |
 
 
 ## Sprint 5
