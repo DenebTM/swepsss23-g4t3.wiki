@@ -171,12 +171,18 @@
     <td>10.04.2023</td>
     <td>2:00</td>
     <td>Git, Arduino development</td>
-    <td>Work on MRs, refactoring<td>
+    <td>Work on own MRs and review others, refactoring<td>
   </tr>
   <tr>
     <td>11.04.2023</td>
     <td>1:00</td>
     <td>Debugging</td>
     <td>Diagnose CI/CD pipeline hang<td>
+  </tr>
+  <tr>
+    <td>12.04.2023</td>
+    <td>1:30</td>
+    <td>Git</td>
+    <td>Review MRs !43, !44, !49<td>
   </tr>
 <table>
