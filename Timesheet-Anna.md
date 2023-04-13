@@ -131,9 +131,23 @@
     <td>programming</td>
     <td> getting started on issue #42, resolved issue #100 </td>
   </tr>
+  <tr>
+    <td>12.04.2023</td>
+    <td>1:00</td>
+    <td>programming</td>
+    <td> bugfixing !19 </td>
+  </tr>
+  <tr>
+    <td>12.04.2023</td>
+    <td>6:00</td>
+    <td>programming</td>
+    <td> finished issue #42, getting started on issue #43 </td>
+  </tr>
+
+
 <table>
 
-_current sum = 46.0h_
+_current sum = 53.0h_
 
 ## Zukünftige PS Einheiten
 <table>
