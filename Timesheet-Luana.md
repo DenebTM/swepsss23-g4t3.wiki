@@ -143,4 +143,10 @@
     <td>Implementierung</td>
     <td>Logging</td>
   </tr>
+<tr>
+    <td>12.04.2023</td>
+    <td>1:00</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+  </tr>
 <table>
