@@ -149,4 +149,16 @@
     <td>Implementierung</td>
     <td>Logging</td>
   </tr>
+<tr>
+    <td>13.04.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Bugfixing</td>
+  </tr>
+<tr>
+    <td>13.04.2023</td>
+    <td>2:30</td>
+    <td>Implementierung</td>
+    <td>Image up- and download</td>
+  </tr>
 <table>
