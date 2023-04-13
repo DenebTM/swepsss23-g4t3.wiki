@@ -38,7 +38,7 @@
 | 10.04.23 | 08:00 | Greenhouse Pages | Fixed dev (!48),reviewed !30 and !47, and added greenhouse data table (!49), dashboard status donuts (!50), and greenhouse overview skeleton (!51) |
 | 11.04.23 | 04:00 | Bugfixing | Git admin, fixed hanging pipeline on !49,  and fixed and merged !43 and !44 |
 | 12.04.23 | 03:15 | Code Reviews and Refactoring | Minor fixes for !51, reviewed !52, added greenhouse values to the dashboard (!54), added initial access point management table (!55), and removed hardcoded roles and page titles from the frontend (!56) |
-
+| 12.04.23 | 00:45 | Greenhouse Graph | Start implementing line graph to view historical greenhouse data (!58) |
 
 ## Sprint 5
 
