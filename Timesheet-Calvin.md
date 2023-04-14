@@ -187,7 +187,7 @@
   </tr>
   <tr>
     <td>13.04.2023</td>
-    <td>1:30</td>
+    <td>3:30</td>
     <td>RasPi assistance</td>
     <td>Help with access point code and laying out REST routes</td>
   </tr>
