@@ -185,4 +185,22 @@
     <td>Git</td>
     <td>Review MRs !43, !44, !49<td>
   </tr>
+  <tr>
+    <td>13.04.2023</td>
+    <td>1:30</td>
+    <td>RasPi assistance</td>
+    <td>Help with access point code and laying out REST routes<td>
+  </tr>
+  <tr>
+    <td>13.04.2023</td>
+    <td>2:15</td>
+    <td>Arduino development</td>
+    <td>Work on refactoring branch arduino/hwtimers<td>
+  </tr>
+  <tr>
+    <td>14.04.2023</td>
+    <td>1:30</td>
+    <td>Git</td>
+    <td>Review MRs !54, !55, !56, !51<td>
+  </tr>
 <table>
