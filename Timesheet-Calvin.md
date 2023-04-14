@@ -195,7 +195,7 @@
     <td>13.04.2023</td>
     <td>2:15</td>
     <td>Arduino development</td>
-    <td>Work on refactoring branch arduino/hwtimers</td>
+    <td>Work on refactoring branch arduino/hwtimers, update class diagram</td>
   </tr>
   <tr>
     <td>14.04.2023</td>
