@@ -171,36 +171,36 @@
     <td>10.04.2023</td>
     <td>2:00</td>
     <td>Git, Arduino development</td>
-    <td>Work on own MRs and review others, refactoring<td>
+    <td>Work on own MRs and review others, refactoring</td>
   </tr>
   <tr>
     <td>11.04.2023</td>
     <td>1:00</td>
     <td>Debugging</td>
-    <td>Diagnose CI/CD pipeline hang<td>
+    <td>Diagnose CI/CD pipeline hang</td>
   </tr>
   <tr>
     <td>12.04.2023</td>
     <td>1:30</td>
     <td>Git</td>
-    <td>Review MRs !43, !44, !49<td>
+    <td>Review MRs !43, !44, !49</td>
   </tr>
   <tr>
     <td>13.04.2023</td>
     <td>1:30</td>
     <td>RasPi assistance</td>
-    <td>Help with access point code and laying out REST routes<td>
+    <td>Help with access point code and laying out REST routes</td>
   </tr>
   <tr>
     <td>13.04.2023</td>
     <td>2:15</td>
     <td>Arduino development</td>
-    <td>Work on refactoring branch arduino/hwtimers<td>
+    <td>Work on refactoring branch arduino/hwtimers</td>
   </tr>
   <tr>
     <td>14.04.2023</td>
     <td>1:30</td>
     <td>Git</td>
-    <td>Review MRs !54, !55, !56, !51<td>
+    <td>Review MRs !54, !55, !56, !51</td>
   </tr>
 <table>
