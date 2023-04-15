@@ -138,10 +138,16 @@
     <td> bugfixing !19 </td>
   </tr>
   <tr>
-    <td>12.04.2023</td>
+    <td>13.04.2023</td>
     <td>6:00</td>
     <td>programming</td>
     <td> finished issue #42, getting started on issue #43 </td>
+  </tr>
+  <tr>
+    <td>15.04.2023</td>
+    <td>2:00</td>
+    <td>programming</td>
+    <td> finished issue #43</td>
   </tr>
 
 
