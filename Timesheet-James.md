@@ -39,8 +39,8 @@
 | 11.04.23 | 04:00 | Bugfixing | Git admin, fixed hanging pipeline on !49,  and fixed and merged !43 and !44 |
 | 12.04.23 | 03:15 | Code Reviews and Refactoring | Minor fixes for !51, reviewed !52, added greenhouse values to the dashboard (!54), added initial access point management table (!55), and removed hardcoded roles and page titles from the frontend (!56) |
 | 12.04.23 | 00:45 | Greenhouse Graph | Start implementing line graph to view historical greenhouse data (!58) |
-| 14.04.23 | 08:15 | Frontend Greenhouses and UI | Implemented review suggestions in !54, !55, and !56, finished initial greenhouse graph (!58), fixed tests failing on dev (!59), added initial sensor station managment (!61), and improved sidebar (!62) |
-
+| 14.04.23 | 08:15 | Frontend Greenhouses and UI | Implemented review suggestions in !54, !55, and !56, finished initial greenhouse graph (!58), fixed tests failing on dev (!59), added initial sensor station management (!61), and improved sidebar (!62) |
+| 15.04.23 | 00:45 | Git Admin | Merged !56, !59, and !61 and 2nd review of !57 |
 
 ## Sprint 5
 
