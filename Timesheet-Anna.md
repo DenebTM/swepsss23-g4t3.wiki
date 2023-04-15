@@ -153,7 +153,7 @@
 
 <table>
 
-_current sum = 53.0h_
+_current sum = 55.0h_
 
 ## Zukünftige PS Einheiten
 <table>
