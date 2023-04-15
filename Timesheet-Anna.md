@@ -147,7 +147,7 @@
     <td>15.04.2023</td>
     <td>2:00</td>
     <td>programming</td>
-    <td> finished issue #43</td>
+    <td> finished issue #43, refactoring !57 </td>
   </tr>
 
 
