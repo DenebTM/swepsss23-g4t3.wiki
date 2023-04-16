@@ -53,6 +53,9 @@
     <td>Softwarekonzept</td>
     <td>Beschreibung Use cases von Gärtner, User und Visitor #8 grafische Darstellung Projektplan #6</td>
   </tr>
+<table>
+
+<table>
   <tr>
     <td>20.03.2023</td>
     <td>2:00</td>
@@ -71,6 +74,9 @@
     <td>planning</td>
     <td>Hinzufügen von Issues abgeleitet aus Projektplan und Issues zum Feedback vom Softwarekonzept </td>
   </tr>
+<table>
+
+<table>
   <tr>
     <td>27.03.2023</td>
     <td>1:00</td>
@@ -107,6 +113,9 @@
     <td>programming+reviewing</td>
     <td>bugfixing and documentation !19 and reviewing !23 </td>
   </tr>
+<table>
+
+<table>
   <tr>
     <td>04.04.2023</td>
     <td>2:30</td>
