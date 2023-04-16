@@ -1,4 +1,4 @@
-_current sum = 56.0h_
+_current sum = 57.0h_
 ### Sprint 1
 <table>
   <tr>
@@ -56,6 +56,7 @@ _current sum = 56.0h_
     <td>Beschreibung Use cases von Gärtner, User und Visitor #8 grafische Darstellung Projektplan #6</td>
   </tr>
 <table>
+_sum = 16.0h_
 
 ### Sprint 2
 <table>
@@ -84,6 +85,7 @@ _current sum = 56.0h_
     <td>Hinzufügen von Issues abgeleitet aus Projektplan und Issues zum Feedback vom Softwarekonzept </td>
   </tr>
 <table>
+_sum = 6.0h_
 
 ### Sprint 3
 <table>
@@ -130,6 +132,7 @@ _current sum = 56.0h_
     <td>bugfixing and documentation !19 and reviewing !23 </td>
   </tr>
 <table>
+_sum = 15.0h_
 
 ### Sprint 4
 <table>
@@ -187,9 +190,8 @@ _current sum = 56.0h_
     <td>reviewing</td>
     <td> reviewing MR !64 and !66, added backend description to MR !60, short backend meeting </td>
   </tr>
-
 <table>
-
+_sum = 20.0h_
 
 ## Zukünftige PS Einheiten
 <table>
