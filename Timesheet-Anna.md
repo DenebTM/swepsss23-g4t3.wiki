@@ -1,4 +1,4 @@
-
+_current sum = 56.0h_
 ### Sprint 1
 <table>
   <tr>
@@ -57,7 +57,7 @@
   </tr>
 <table>
 
-## Sprint 2
+### Sprint 2
 <table>
   <tr>
     <th>Datum</th>
@@ -85,7 +85,7 @@
   </tr>
 <table>
 
-## Sprint 3
+### Sprint 3
 <table>
   <tr>
     <th>Datum</th>
@@ -131,7 +131,7 @@
   </tr>
 <table>
 
-##Sprint 4
+### Sprint 4
 <table>
   <tr>
     <th>Datum</th>
@@ -190,7 +190,6 @@
 
 <table>
 
-_current sum = 56.0h_
 
 ## Zukünftige PS Einheiten
 <table>
