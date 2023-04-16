@@ -155,7 +155,7 @@ _current sum = 56.0h_
     <td>06.04.2023</td>
     <td>2:30</td>
     <td>programming</td>
-    <td>bugfixing !19 </td>
+    <td>bugfixing !19 and backend meeting </td>
   </tr>
   <tr>
     <td>11.04.2023</td>
@@ -183,9 +183,9 @@ _current sum = 56.0h_
   </tr>
   <tr>
     <td>16.04.2023</td>
-    <td>1:00</td>
+    <td>2:00</td>
     <td>reviewing</td>
-    <td> reviewing MR !64, added backend description to MR !60 </td>
+    <td> reviewing MR !64 and !66, added backend description to MR !60, short backend meeting </td>
   </tr>
 
 <table>
