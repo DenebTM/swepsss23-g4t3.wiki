@@ -149,11 +149,16 @@
     <td>programming</td>
     <td> finished issue #43, refactoring !57 </td>
   </tr>
-
+  <tr>
+    <td>16.04.2023</td>
+    <td>1:00</td>
+    <td>reviewing</td>
+    <td> reviewing MR !64, added backend description to MR !60 </td>
+  </tr>
 
 <table>
 
-_current sum = 55.0h_
+_current sum = 56.0h_
 
 ## Zukünftige PS Einheiten
 <table>
