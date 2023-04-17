@@ -197,7 +197,7 @@ _sum = 15.0h_
 
 _sum = 20.0h_
 
-## Zukünftige PS Einheiten
+### Sprint 5
 <table>
   <tr>
     <th>Datum</th>
@@ -210,6 +210,15 @@ _sum = 20.0h_
     <td>2:00</td>
     <td>3. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
+  </tr>
+
+## Zukünftige PS Einheiten
+<table>
+  <tr>
+    <th>Datum</th>
+    <th>Dauer</th>
+    <th>Primäre Tätigkeit</th>
+    <th>Anmerkung</th>
   </tr>
   <tr>
     <td>08.05.2023</td>
