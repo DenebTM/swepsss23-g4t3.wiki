@@ -211,6 +211,7 @@ _sum = 20.0h_
     <td>3. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
   </tr>
+<table>
 
 ## Zukünftige PS Einheiten
 <table>
