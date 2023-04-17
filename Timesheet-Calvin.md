@@ -203,4 +203,10 @@
     <td>Git</td>
     <td>Review MRs !54, !55, !56, !51</td>
   </tr>
+  <tr>
+    <td>15.04.2023</td>
+    <td>2:15</td>
+    <td>RasPi assistance, Git</td>
+    <td>Refactor Python code, review Spring 4 MR</td>
+  </tr>
 <table>
