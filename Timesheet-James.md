@@ -41,6 +41,7 @@
 | 12.04.23 | 00:45 | Greenhouse Graph | Start implementing line graph to view historical greenhouse data (!58) |
 | 14.04.23 | 08:15 | Frontend Greenhouses and UI | Implemented review suggestions in !54, !55, and !56, finished initial greenhouse graph (!58), fixed tests failing on dev (!59), added initial sensor station management (!61), and improved sidebar (!62) |
 | 15.04.23 | 00:45 | Git Admin | Merged !56, !59, and !61 and 2nd review of !57 |
+| 17.04.23 | 03:15 | PS and Frontend Implementation | Proseminar 3 and added access to some frontend pages without logging in (!68) |
 
 ## Sprint 5
 
