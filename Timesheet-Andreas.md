@@ -113,9 +113,21 @@
     <td>BLE First rough overwiew</td>
   </tr>
   <tr>
-    <td>7.04.2023</td>
+    <td>13.04.2023</td>
+    <td>5:15</td>
+    <td>Work at Home</td>
+    <td>Raspberry Config. Mostly Finish Ble Stuff </td>
+  </tr>
+  <tr>
+    <td>15.04.2023</td>
+    <td>1:00</td>
+    <td>Work at Home</td>
+    <td>REST Routes</td>
+  </tr>
+  <tr>
+    <td>16.04.2023</td>
     <td>2:00</td>
     <td>Work at Home</td>
-    <td>Work on script, research sqlite functionalities and asyncio</td>
+    <td>Fix File structure</td>
   </tr>
 <table>
