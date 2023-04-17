@@ -173,4 +173,10 @@
     <td>Implementierung</td>
     <td>Merge requests, Postman</td>
   </tr>
+<tr>
+    <td>17.04.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme an dritter PS Einheit</td>
+  </tr>
 <table>
