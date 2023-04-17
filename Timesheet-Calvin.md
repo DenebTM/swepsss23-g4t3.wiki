@@ -207,6 +207,6 @@
     <td>16.04.2023</td>
     <td>2:15</td>
     <td>RasPi assistance, Git</td>
-    <td>Refactor Python code, review Spring 4 MR</td>
+    <td>Refactor Python code, review Sprint 4 MR (!60)</td>
   </tr>
 <table>
