@@ -179,4 +179,10 @@
     <td>LV-Einheit</td>
     <td>Teilnahme an dritter PS Einheit</td>
   </tr>
+<tr>
+    <td>17.04.2023</td>
+    <td>2:00</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+  </tr>
 <table>
