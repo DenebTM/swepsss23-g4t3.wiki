@@ -185,4 +185,16 @@
     <td>Implementierung</td>
     <td>Logging</td>
   </tr>
+<tr>
+    <td>19.04.2023</td>
+    <td>1:00</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+  </tr>
+<tr>
+    <td>20.04.2023</td>
+    <td>3:00</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+  </tr>
 <table>
