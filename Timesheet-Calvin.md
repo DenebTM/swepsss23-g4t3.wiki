@@ -209,4 +209,16 @@
     <td>RasPi assistance, Git</td>
     <td>Refactor Python code, review Sprint 4 MR (!60)</td>
   </tr>
+  <tr>
+    <td>20.04.2023</td>
+    <td>1:00</td>
+    <td>Git</td>
+    <td>Review MRs !58, !62, !68</td>
+  </tr>
+  <tr>
+    <td>20.04.2023</td>
+    <td>4:15</td>
+    <td>Arduino development</td>
+    <td>Work on !71, !72, !73</td>
+  </tr>
 <table>
