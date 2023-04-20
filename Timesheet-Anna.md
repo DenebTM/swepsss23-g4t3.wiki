@@ -1,4 +1,4 @@
-_current sum = 57.0h_
+_current sum = 60.0h_
 ### Sprint 1
 <table>
   <tr>
