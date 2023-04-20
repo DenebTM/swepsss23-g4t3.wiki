@@ -211,7 +211,15 @@ _sum = 20.0h_
     <td>3. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
   </tr>
+  <tr>
+    <td>19.04.2023</td>
+    <td>1:00</td>
+    <td>programming + refactoring</td>
+    <td> solved issue #104, getting started on issue #114 </td>
+  </tr>
 <table>
+
+_sum = 3.0h_
 
 ## Zukünftige PS Einheiten
 <table>
