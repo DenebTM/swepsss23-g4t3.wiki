@@ -203,4 +203,10 @@
     <td>Implementierung</td>
     <td>Logging</td>
   </tr>
+<tr>
+    <td>21.04.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Photo Gallery</td>
+  </tr>
 <table>
