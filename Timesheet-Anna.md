@@ -214,19 +214,19 @@ _sum = 20.0h_
   <tr>
     <td>19.04.2023</td>
     <td>1:00</td>
-    <td>programming + refactoring</td>
+    <td>testing + refactoring</td>
     <td> solved issue #104, getting started on issue #114 </td>
   </tr>
   <tr>
     <td>20.04.2023</td>
     <td>4:00</td>
-    <td>programming </td>
+    <td>testing </td>
     <td>working on issue #114, wrote nearly all tests for UserxRestController </td>
   </tr>
 <tr>
     <td>21.04.2023</td>
     <td>3:00</td>
-    <td>programming </td>
+    <td>testing </td>
     <td>working on issue #114, finished tests for UserxRestController, wrote all tests for APRestController, started on tests for SSRestController</td>
   </tr>
 <table>
