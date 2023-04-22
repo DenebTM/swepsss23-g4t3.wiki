@@ -209,4 +209,10 @@
     <td>Implementierung</td>
     <td>Photo Gallery</td>
   </tr>
+<tr>
+    <td>22.04.2023</td>
+    <td>3:30</td>
+    <td>Implementierung</td>
+    <td>Logging</td>
+</tr>
 <table>
