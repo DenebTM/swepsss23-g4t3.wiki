@@ -1,3 +1,5 @@
+**Running total**: 160h45min
+
 [TOC]
 
 ## Sprints 1-3
@@ -27,6 +29,8 @@
  
 ## Sprint 4
 
+**Sprint Total**: 69h30min
+
 | Date     | Time (hh:mm) | Primary Activity | Comment |
 |----------|--------------|------------------|---------|
 | 03.04.23 | 06:30 | Skeleton Components| Reviewed !27, created header (!28 ) and dashboard skeleton (!29), and started high-fidelity wireframes |
@@ -44,9 +48,9 @@
 | 17.04.23 | 03:15 | PS and Frontend Implementation | Proseminar 3 and added access to some frontend pages without logging in (!68) |
 
 ## Sprint 5
-
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
+| 22.04.23 | 02:45 | Reviewed !69 and !72 and bugfixed !58, !62, and !68 |
 
 
 ## Sprint 6
