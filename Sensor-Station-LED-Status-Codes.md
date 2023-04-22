@@ -2,6 +2,8 @@ The sensor station possesses an LED that is used to show
 - the current Bluetooth connection state - and, if there are no issues there
 - warnings about sensors being out of range
 
+The LED codes are explained below.
+
 ## Bluetooth connectivity
 
 * **Solid Green**\
