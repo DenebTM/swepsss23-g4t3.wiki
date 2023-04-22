@@ -215,4 +215,10 @@
     <td>Implementierung</td>
     <td>Logging</td>
 </tr>
+<tr>
+    <td>22.04.2023</td>
+    <td>1:00</td>
+    <td>Implementierung</td>
+    <td>AP Primarschlüssel umgestellt</td>
+</tr>
 <table>
