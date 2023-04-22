@@ -225,6 +225,6 @@
     <td>22.04.2023</td>
     <td>0:30</td>
     <td>Implementierung</td>
-    <td>Bilder upload vor /api Ordner geschoben</td>
+    <td>Bilder upload für Besucher</td>
 </tr>
 <table>
