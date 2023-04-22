@@ -50,7 +50,7 @@
 ## Sprint 5
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
-| 22.04.23 | 02:45 | Reviewed !69 and !72 and bugfixed !58, !62, and !68 |
+| 22.04.23 | 02:45 | MR Admin |Reviewed !69 and !72 and bugfixed !58, !62, and !68 |
 
 
 ## Sprint 6
