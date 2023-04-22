@@ -6,6 +6,8 @@ The LED codes are explained below.
 
 ## Bluetooth connectivity
 
+These take priority over sensor warnings. If there is an active sensor warning and a connection issue, only the Bluetooth code will be shown. (**TODO** Issue #121)
+
 * **Solid Green**\
   The sensor station is currently paired with and connected to an access point.\
   It is not visible on Bluetooth and does not accept connection requests.\
