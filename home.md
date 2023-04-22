@@ -2,17 +2,17 @@
 
 > Ein kurzer Überblick über das Projekt
 
-[TOC]
+[[_TOC_]]
 
 ## Team Members and Responsibilities
 
-| Name               | Tasks           |
-| ------------------ | --------------- |
-| REDACTED-2     |  Raspberry Pi   |
-| REDACTED-3  |  Spring         |
-| deneb         |  Arduino        |
-| REDACTED-1          |  Frontend       |
-| REDACTED-4 |  Spring         |
+| Name | Tasks |
+|------|-------|
+| REDACTED-2 | Raspberry Pi |
+| REDACTED-3 | Spring |
+| deneb | Arduino |
+| REDACTED-1 | Frontend |
+| REDACTED-4 | Spring |
 
 ## Wiki Contents
 
@@ -30,24 +30,24 @@
 
 ### Other Documentation
 
-[API Documentation](API Documentation) `Status: WIP`
+[API Documentation](API%20Documentation) `Status: WIP`
 
-[BLE Communication Spec](Bluetooth LE Communication Spec) `Status: WIP`
+[BLE Communication Spec](Bluetooth%20LE%20Communication%20Spec) `Status: WIP`
 
-[Sensor Station LED Status Codes](Sensor Station LED Status Codes)
+[Sensor Station LED Status Codes ](Sensor%20Station%20LED%20Status%20Codes)`Status: WIP`
 
-[Continuous Integration](Continuous Integration) `Status: WIP`
+[Continuous Integration](Continuous%20Integration) `Status: WIP`
 
-[Frontend UI & UX](Frontend UI & UX) `Status: WIP`
+[Frontend UI & UX](Frontend%20UI%20&%20UX) `Status: WIP`
 
 ## Timesheets
 
-[Timesheet REDACTED-2](Timesheet REDACTED-2)
+[Timesheet REDACTED-2](Timesheet%20REDACTED-2)
 
-[Timesheet REDACTED-3](Timesheet REDACTED-3)
+[Timesheet REDACTED-3](Timesheet%20REDACTED-3)
 
-[Timesheet deneb](Timesheet deneb)
+[Timesheet deneb](Timesheet%20deneb)
 
-[Timesheet REDACTED-1](Timesheet REDACTED-1)
+[Timesheet REDACTED-1](Timesheet%20REDACTED-1)
 
-[Timesheet REDACTED-4](Timesheet REDACTED-4)
+[Timesheet REDACTED-4](Timesheet%20REDACTED-4)
