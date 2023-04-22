@@ -1,4 +1,5 @@
 The sensor station possesses an LED that is used to show
+
 - the current Bluetooth connection state - and, if there are no issues there
 - warnings about sensors being out of range
 
@@ -25,4 +26,21 @@ These take priority over sensor warnings. If there is both an active sensor warn
 
 ## Sensor warnings
 
-**TODO**
+**TODO** WIP
+
+**TODO** Not implemented
+
+When there are multiple active sensor warnings, the LED will cycle between them. After each status code, there is a 2-second pause where the LED is off.
+
+* **Blinking Yellow, 3x slow**\
+  Air pressure reading out of range
+* **Blinking Yellow, 3x fast + 2x slow**\
+  Temperature reading out of range
+* **Blinking Purple, 3x fast + 2x slow**\
+  Light intensity reading out of range
+* **Blinking Purple, 3x slow**\
+  Air quality reading out of range
+* **Blinking Cyan, 3x slow**\
+  Humidity reading out of range
+* **Blinking Cyan, 3x fast + 2x slow**\
+  Soil moisture reading out of range
