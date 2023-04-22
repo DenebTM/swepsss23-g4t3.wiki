@@ -23,7 +23,7 @@
 
 ##### [BLE Communication Spec](Bluetooth LE Communication Spec)
 
-##### [Sensor Station LED Blink Codes](Sensor Station LED Blink Codes)
+##### [Sensor Station LED Status Codes](Sensor Station LED Status Codes)
 
 ##### [Continuous Integration](Continuous Integration)
 
