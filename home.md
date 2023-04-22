@@ -34,7 +34,7 @@
 
 [BLE Communication Spec](Bluetooth LE Communication Spec) `Status: WIP`
 
-[Sensor Station LED Blink Codes](Sensor Station LED Blink Codes)
+[Sensor Station LED Status Codes](Sensor Station LED Status Codes)
 
 [Continuous Integration](Continuous Integration) `Status: WIP`
 
