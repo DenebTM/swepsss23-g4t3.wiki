@@ -130,4 +130,10 @@
     <td>Work at Home</td>
     <td>Fix File structure</td>
   </tr>
+  <tr>
+    <td>24.04.2023</td>
+    <td>8:00</td>
+    <td>Work at Home</td>
+    <td>Fix File structure again. Start testing. Setup Mock Rest. Make Layout for Asyncio</td>
+  </tr>
 <table>
