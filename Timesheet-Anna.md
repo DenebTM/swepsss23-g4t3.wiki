@@ -1,4 +1,4 @@
-_current sum = 67.0h_
+_current sum = 69.0h_
 ### Sprint 1
 <table>
   <tr>
@@ -223,15 +223,21 @@ _sum = 20.0h_
     <td>testing </td>
     <td>working on issue #114, wrote nearly all tests for UserxRestController </td>
   </tr>
-<tr>
+  <tr>
     <td>21.04.2023</td>
     <td>3:00</td>
     <td>testing </td>
     <td>working on issue #114, finished tests for UserxRestController, wrote all tests for APRestController, started on tests for SSRestController</td>
   </tr>
+  <tr>
+    <td>24.04.2023</td>
+    <td>2:00</td>
+    <td>Workshop</td>
+    <td>Testdrehbücher und Abnahmetests</td>
+  </tr>
 <table>
 
-_sum = 10.0h_
+_sum = 12.0h_
 
 ## Zukünftige PS Einheiten
 <table>
