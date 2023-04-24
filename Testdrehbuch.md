@@ -28,6 +28,8 @@ Initialer Testdatenbestand: (Beispiele)
 Die Integrationstests können gestartet werden, wenn (z.B.)
 1. Alle Entwicklertests erfolgreich abgeschlossen 
 2. Alle Unit-Tests vollständig und erfolgreich ausgeführt wurden.
+3. Software ist auf Arduino und Raspberry
+4. Steckplan wurde korrekt nachgebaut
 
 # 2. Testprotokoll
 > Dieser Abschnitt soll bei Testdurchführung ausgefüllt werden
