@@ -26,10 +26,6 @@ These take priority over sensor warnings. If there is both an active sensor warn
 
 ## Sensor warnings
 
-**TODO** WIP
-
-**TODO** Not implemented
-
 When there are multiple active sensor warnings, the LED will cycle between them. After each status code, there is a 2-second pause where the LED is off.
 
 * **Blinking Yellow, 4x slow**\
