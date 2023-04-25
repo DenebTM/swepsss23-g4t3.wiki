@@ -1,4 +1,5 @@
 The sensor station is in possession of an LED that is used to show a visual status for the following:
+
 - the current Bluetooth connection state - and, if there are no issues there
 - warnings about sensors being out of range
 
