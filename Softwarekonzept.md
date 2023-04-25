@@ -135,7 +135,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while updating the threshold values, please try again."
 - **Involved classes**: User, SensorStation
 
-**Clear a warning on sensor station**
+**Clear warnings on sensor station**
 
 - **Precondition**: UserRole=`GARDENER`, `Sensor station` and `access point` are running, `sensor values` are outside of the acceptable range => `sensor station` gives audio-visual alert to inform people in the vicinity
 - **Process**: \
