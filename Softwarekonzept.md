@@ -29,8 +29,7 @@ This section summarises use cases for the developed software.
 
 ## Use Case Diagram
 
-[Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf)
-![Use_Case_Diagram.vpd](uploads/27216810b8b2927ffc6a12b6288029aa/Use_Case_Diagram.vpd.png)
+[Use_Case_Diagram.pdf](uploads/afd2aeb82b824405488490a4b48e08a5/Use_Case_Diagram.pdf) ![Use_Case_Diagram.vpd](uploads/27216810b8b2927ffc6a12b6288029aa/Use_Case_Diagram.vpd.png)
 
 ## Use Cases Per Actor
 
@@ -136,12 +135,18 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while updating the threshold values, please try again."
 - **Involved classes**: User, SensorStation
 
-**Reset threshold detection on Sensor**
+**Clear a warning on sensor station**
 
-- **Precondition**: UserRole=GARDENER, `Sensor station` and `access point` are running, `sensor station` gives audio-visual alert to notify surroundings about `sensor values` being to high or to low.
-- **Process**: `Gardener` sees warning in web application, goes to `sensor station` and sees/hears audio-visual alert, presses button on `sensor station` to reset the threshold detection
-- **Success**: audio-visual alert shut down,
-- **Unsuccessful**: audio-visual alert still going on, try pressing button again
+- **Precondition**: UserRole=`GARDENER`, `Sensor station` and `access point` are running, `sensor values` are outside of the acceptable range => `sensor station` gives audio-visual alert to inform people in the vicinity
+- **Process**: \
+  (1). `Gardener` sees warning in web application, goes to `sensor station`\
+  2\. `Gardener` sees/hears audio-visual alert\
+  3\. `Gardener` ensures that everything is in order (e.g. watering soil, ventilating the room, raising the blinds)\
+  4\. `Gardener` presses button on `sensor station` to clear the active warning
+- **Success**: audio-visual alert shuts down, stays off
+- **Unsuccessful**:\
+  a) audio-visual alert does not stop => try pressing button again\
+  b) audio-visual alert stops, then restarts => check thresholds
 - **Involved classes**: Gardener, sensor station
 
 **Delete images:**
@@ -297,17 +302,15 @@ In the following, the actors in each use case are written in `code font` to dist
 1. The transmission interval is not used by the sensor station itself, but by the access point to determine when to send its data to the web server on a per-station basis. This is also the period over which sensor data will be aggregated.
 2. Internally on the sensor station, there will be an “OK” and “WARNING” status for each sensor. At each transmission interval, the access point will check its aggregate data against the configured bounds, and send a message to the station containing the status for each sensor.
 
-# 4. Software Architecture [WIP]
+# 4. Software Architecture \[WIP\]
 
-> Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem [arc42](https://arc42.org) Template dokumentieren.
-> Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
+> Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem [arc42](https://arc42.org) Template dokumentieren. Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
 
 ## Sequence Diagrams
 
-[to add: comment]
+\[to add: comment\]
 
 - [Establish connection and data transfer](uploads/39419966362d17b3d9adf1a6778d2df8/SequenceDiagram_ConnectionAndDataTransfer.pdf)
-
 - [Photo upload](uploads/2efbf00669f7183efb7c23f4cfc33418/SequenceDiagram_PictureUpload.pdf)
 
 ## Component diagram
@@ -324,7 +327,7 @@ In the following, the actors in each use case are written in `code font` to dist
 
 # 6. GUI Prototype
 
-Details on the frontend theme and how the design considers usability are documented in [Frontend UI & UX](Frontend UI & UX). The main screens of the wireframes are shown below. See the [Figma project](<https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=11-1833&t=V669lyPmbdLmvDtt-0>) for more details.
+Details on the frontend theme and how the design considers usability are documented in [Frontend UI & UX](Frontend%20UI%20&%20UX). The main screens of the wireframes are shown below. See the [Figma project](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=11-1833&t=V669lyPmbdLmvDtt-0) for more details.
 
 ![image](uploads/3eec6538c43893ad7b4aa99380dc3af2/image.png)
 
@@ -334,10 +337,11 @@ Details on the frontend theme and how the design considers usability are documen
 
 ## Responsibilities
 
-| Name               | Tasks          |
-| ------------------ | -------------- |
-| REDACTED-2     | Raspberry Pi   |
-| REDACTED-3  | Spring Backend |
-| deneb         | Arduino        |
-| REDACTED-1          | Frontend       |
+| Name | Tasks |
+|------|-------|
+| REDACTED-2 | Raspberry Pi |
+| REDACTED-3 | Spring Backend |
+| deneb | Arduino |
+| REDACTED-1 | Frontend |
 | REDACTED-4 | Spring Backend |
+
