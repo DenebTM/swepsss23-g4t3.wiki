@@ -90,8 +90,20 @@ are not part of the official spec, so those attributes have been added.
 | Illuminance       | ff04 | uint8     | W     | *     |
 | Air quality index | ff05 | uint8     | W     | *     |
 | Soil moisture     | ff06 | uint8     | W     | *     |
+| ---------------   | ---- | --------- | ----- | ----- |
+| Warning active    | ff80 | uint8     | R/N   | *     |
 
-\* Writing `0` clears the warning. Writing any other value sets the warning as active.
+\* Writing a value `!= 0` to any of the characteristics UUID=`ff01..ff06` clears the warning for the corresponding sensor. Writing any other value sets the warning as active.
+
+### Clearing a warning
+
+Relevant characteristic: UUID=`ff80`
+
+Warnings are cleared upon a press to button 1 (physically: the second button from the right).
+
+When a warning is set active, `1` is written to the characteristic. This value is kept until cleared.
+
+When the button is pressed, `0` is written to the characteristic and the internal warning state is cleared.
 
 
 ## External references
