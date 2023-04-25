@@ -48,11 +48,13 @@
 | 17.04.23 | 03:15 | PS and Frontend Implementation | Proseminar 3 and added access to some frontend pages without logging in (!68) |
 
 ## Sprint 5
+
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
 | 22.04.23 | 02:45 | MR Admin | Reviewed !69 and !72 and bugfixed !58, !62, and !68 |
 | 23.04.23 | 00:15 | MR Admin | Second review of !72 and merged !58, !62, and !68 |
-
+| 24.04.23 | 00:30 | MR Admin | Bugfixed and reviewed !79 |
+| 24.04.23 | 01:00 | Frontend Tables | Added sensor station and access point statuses to frontend tables (!81) |
 
 ## Sprint 6
 
