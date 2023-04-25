@@ -46,7 +46,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: page with the data is unreachable
 - **Involved classes**: User, AccessPoint
 
-**Manage users**
+#### Manage users
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens the page to manage users, then chooses to either edit, add, delete, or set roles.
@@ -54,7 +54,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while editing/adding/deleting/setting the roles of the user, please try again." and changes are not saved in the database
 - **Involved classes**: User
 
-**Manage greenhouses**
+#### Manage greenhouses
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage sensor stations, then chooses to either edit, add or delete a `sensor station`.
@@ -62,7 +62,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while editing/adding/deleting sensor station, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
-**Manage access points**
+#### Manage access points
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage `access points`, then chooses to either edit, add or delete.
@@ -70,7 +70,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while editing/adding/deleting greenhouse, please try again.", changes are not saved in the database
 - **Involved classes**: User, AccessPoint
 
-**Start search for sensor stations on access point**
+#### Start search for sensor stations on access point
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage `access points`, then clicks on "search for sensor stations".
@@ -78,7 +78,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while searching for sensor stations, please try again."
 - **Involved classes**: User, SensorStation, Accesspoint
 
-<a id="link-access-point">**Link access point to sensor station**</a>
+#### Link access point to sensor station
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` views page to manage `access points`, clicks on "add sensor station" and chooses from available `sensor stations`
@@ -86,7 +86,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while adding greenhouse, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
-**Assign greenhouses to gardeners**
+#### Assign greenhouses to gardeners
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens page to manage sensor stations, selects a specific `sensor station`, clicks on assign `gardener`, then chooses `gardener`
@@ -94,7 +94,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while assigning gardener to greenhouse, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
-**Print URL as QR-Code**
+#### Print URL as QR-Code
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens page to manage sensor stations, selects a specific `sensor station`, then clicks on "print QR-Code"
@@ -102,7 +102,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while printing QR-Code, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
-**Assign UUID to sensor station**
+#### Assign UUID to sensor station
 
 - **Precondition**: UserRole=ADMIN, person who approaches the sensor station is assumed to be an admin and not just a random user
 - **Process**: `admin` flips the dip switch, UUID is assigned automatically
@@ -110,7 +110,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: UUID is not saved in the database, error message "sensor station could not be initialized" is displayed on admin main page
 - **Involved classes**: SensorStation
 
-**View system logs**
+#### View system logs
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to view system logs
