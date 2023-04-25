@@ -54,7 +54,7 @@
 | 22.04.23 | 02:45 | MR Admin | Reviewed !69 and !72 and bugfixed !58, !62, and !68 |
 | 23.04.23 | 00:15 | MR Admin | Second review of !72 and merged !58, !62, and !68 |
 | 24.04.23 | 00:30 | MR Admin | Bugfixed and reviewed !79 |
-| 24.04.23 | 01:00 | Frontend Tables | Added sensor station and access point statuses to frontend tables (!81) |
+| 24.04.23 | 02:15 | Frontend Tables | Added sensor station and access point statuses to frontend tables (!81) and ability to view and remove sensor stations from access points (!83) |
 
 ## Sprint 6
 
