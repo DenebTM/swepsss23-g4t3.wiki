@@ -13,10 +13,10 @@
 | 24.03.2023 | 1:30 | Try BLE stuff, fix circuit diagram |  |
 | 26.03.2023 | 2:00 | UML work |  |
 | 27.03.2023 | 1:30 | Team meeting | Discuss REST, Git, changes to UML, set up SonarQube |
-| 28.03.2023 | 0:30 | Documentation | Create [wiki page](/Continuous Integration#sonarqube) for SonarQube |
+| 28.03.2023 | 0:30 | Documentation | Create [wiki page](/Continuous%20Integration#sonarqube) for SonarQube |
 | 29.03.2023 | 2:00 | Arduino development | Set up PlatformIO project, send station ID via BLE |
 | 29.03.2023 | 2:15 | SE Workshop 4 (BLE) |  |
-| 29.03.2023 | 4:30 | Arduino development and documentation | Create [wiki page](/Bluetooth LE Communication Spec "wiki page") for BLE communication spec |
+| 29.03.2023 | 4:30 | Arduino development and documentation | Create [wiki page](/Bluetooth%20LE%20Communication%20Spec "wiki page") for BLE communication spec |
 | 30.03.2023 | 5:15 | Arduino development | Implement pairing mode |
 | 31.03.2023 | 4:00 | Git | Review merge requests, rework code based on comments |
 | 01.04.2023 | 4:00 | Arduino development + team assistance | Read data from BME688 |
@@ -36,7 +36,9 @@
 | 16.04.2023 | 2:15 | RasPi assistance, Git | Refactor Python code, review Sprint 4 MR (!60) |
 | 20.04.2023 | 1:00 | Git | Review MRs !58, !62, !68 |
 | 20.04.2023 | 4:15 | Arduino development | Work on !71, !72, !73 |
-| 22.04.2023 | 2:00 | Arduino development, Git | Work on !72, !73, create [wiki page](/Sensor Station LED Status Codes) detailing sensor station LED status codes |
+| 22.04.2023 | 2:00 | Arduino development, Git | Work on !72, !73, create [wiki page](/Sensor%20Station%20LED%20Status%20Codes) detailing sensor station LED status codes |
+| 24.04.2023 | 1:00 | Arduino development, Git | Review MRs, fix stuff |
+| 25.04.2023 | 5:00 | Arduino development | Work on !80, !82 |
 
 <table>
 <tr></tr>
