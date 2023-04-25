@@ -78,7 +78,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while searching for sensor stations, please try again."
 - **Involved classes**: User, SensorStation, Accesspoint
 
-**Link access point to sensor station**
+<a id="link-access-point">**Link access point to sensor station**</a>
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` views page to manage `access points`, clicks on "add sensor station" and chooses from available `sensor stations`
