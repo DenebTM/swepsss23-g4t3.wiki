@@ -38,6 +38,7 @@ In the following, the actors in each use case are written in `code font` to dist
 ### Actor: Admin
 
 #### Monitor sensor data from all access points
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` views dashboard and sees the data from all the `access points`
@@ -46,6 +47,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, AccessPoint
 
 #### Manage users
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens the page to manage users, then chooses to either edit, add, delete, or set roles.
@@ -54,6 +56,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User
 
 #### Manage greenhouses
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage sensor stations, then chooses to either edit, add or delete a `sensor station`.
@@ -62,6 +65,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation
 
 #### Manage access points
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage `access points`, then chooses to either edit, add or delete.
@@ -70,6 +74,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, AccessPoint
 
 #### Start search for sensor stations on access point
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to manage `access points`, then clicks on "search for sensor stations".
@@ -78,6 +83,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation, Accesspoint
 
 #### Link access point to sensor station
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` views page to manage `access points`, clicks on "add sensor station" and chooses from available `sensor stations`
@@ -86,6 +92,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation
 
 #### Assign greenhouses to gardeners
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens page to manage sensor stations, selects a specific `sensor station`, clicks on assign `gardener`, then chooses `gardener`
@@ -94,6 +101,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation
 
 #### Print URL as QR-Code
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` opens page to manage sensor stations, selects a specific `sensor station`, then clicks on "print QR-Code"
@@ -102,6 +110,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation
 
 #### Assign UUID to sensor station
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN, person who approaches the sensor station is assumed to be an admin and not just a random user
 - **Process**: `admin` flips the dip switch, UUID is assigned automatically
@@ -110,6 +119,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: SensorStation
 
 #### View system logs
+{:.no_toc}
 
 - **Precondition**: UserRole=ADMIN
 - **Process**: `admin` calls page to view system logs
@@ -120,6 +130,7 @@ In the following, the actors in each use case are written in `code font` to dist
 ### Actor: Gardener
 
 #### Change transmission intervals
+{:.no_toc}
 
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`
 - **Process**: `gardener` selects `sensor station`, clicks edit transmission interval, types in the new transmission interval, and confirms
@@ -128,6 +139,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, AccessPoint, SensorStation
 
 #### Adjust thresholds
+{:.no_toc}
 
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`
 - **Process**: `gardener` selects `sensor station`, clicks edit, types in the new thresholds for the categories they would like to change, and confirms
@@ -136,6 +148,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation
 
 #### Clear warnings on sensor station
+{:.no_toc}
 
 - **Precondition**:\
   \- UserRole=`GARDENER`\
@@ -153,6 +166,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: Gardener, sensor station
 
 #### Delete images
+{:.no_toc}
 
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`, and there is at least one picture in the image gallery for a given sensor station
 - **Process**: `gardener` selects photo to delete, clicks on the delete button, and confirms
@@ -163,6 +177,7 @@ In the following, the actors in each use case are written in `code font` to dist
 ### Actor: User
 
 #### Login
+{:.no_toc}
 
 - **Precondition**: System is running, `user` who wants to log in already has an enabled account
 - **Process**: `user` is on login page, types in username and password, and clicks the login button
@@ -171,6 +186,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User
 
 #### Logout
+{:.no_toc}
 
 - **Precondition**: `user` is logged in, system is running
 - **Process**: `user` clicks the logout button
@@ -179,6 +195,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User
 
 #### Select plants to display
+{:.no_toc}
 
 - **Precondition**: `user` is logged in, system is running
 - **Process**: `user` clicks on filter button at top of dashboard and can select plants to view in the dashboard overview
@@ -187,6 +204,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: User, SensorStation
 
 #### View and filter xyz
+{:.no_toc}
 
 - **Precondition**: `User` is logged in
 - **Process**: navigate to one of the overview pages (for example myGreenhouses), if `user` wants to only view them all, process finished here; if `user` wants to filter them, click on filter button and select which criteria should be filtered
@@ -197,6 +215,7 @@ In the following, the actors in each use case are written in `code font` to dist
 ### Actor: Visitor
 
 #### View plant image gallery by scanning QR-code
+{:.no_toc}
 
 - **Precondition**: System is running, QR code was generated by an admin, printed out, and is visible on plant
 - **Process**: `visitor` scans QR-code with phone
@@ -205,6 +224,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: SensorStation
 
 #### Upload photographs
+{:.no_toc}
 
 - **Precondition**: `visitor` scanned a QR code which was successfully parsed and directed the user to an image gallery
 - **Process**: `visitor` clicks on button to upload photo, selects photo, and confirms
@@ -215,6 +235,7 @@ In the following, the actors in each use case are written in `code font` to dist
 ### Actor: Access point
 
 #### Pair with web server
+{:.no_toc}
 
 - **Precondition**: `web server` is running, `access point` is on and not yet connected to the `web server`
 - **Process**: `access point` starts _config_ script and connects to the `web server` via WiFi using a set IP address, `Admin` needs to approve connection
@@ -223,6 +244,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: AccessPoint, AuditLogEntry
 
 #### Pair with multiple sensor stations (Arduinos)
+{:.no_toc}
 
 - **Precondition**: System is running, BLE is active, sensor stations are running
 - **Process**: `access point` searches for `sensor station` to connect with, sends list of available `sensor stations` to backend, `admin` chooses `sensor station` to connect, backend saves the connection in the database
@@ -231,6 +253,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: AccessPoint, AuditLogEntry, SensorStation
 
 #### Detect if sensor goes down
+{:.no_toc}
 
 - **Precondition**: System is running, BLE is active, and a previously connected `sensor station` has one or more sensors defect
 - **Process**: `access point` does not get new information from the `sensor station` for one specific sensor
@@ -239,6 +262,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: AccessPoint, SensorStation
 
 #### Submit data to web server
+{:.no_toc}
 
 - **Precondition**: System is running, BLE is active, data has been received from at least one sensor station
 - **Process**: `access point` sends data to `web server` via WiFi
@@ -247,6 +271,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: AccessPoint
 
 #### Delete sensor data after successful transmission
+{:.no_toc}
 
 - **Precondition**: System is running, connection to web server is active, data was received from sensor station
 - **Process**: `access point` deletes data after receiving confirmation of successful transmission
@@ -255,6 +280,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: AccessPoint, SensorValues
 
 #### Create log file about communication with sensor stations and web server
+{:.no_toc}
 
 - **Precondition**: System is running, connection to both the `web server` and at least one sensor station is active
 - **Process**: `access point` logs all connection data
@@ -265,6 +291,7 @@ In the following, the actors in each use case are written in `code font` to dist
 ### Actor: SensorStation
 
 #### Search for an access point to pair with (via BLE) when a button is pressed
+{:.no_toc}
 
 - **Precondition**: System is running
 - **Process**: Button is pressed to enter pairing mode
@@ -273,6 +300,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: SensorStation, AccessPoint
 
 #### Transmit data to paired access point
+{:.no_toc}
 
 - **Precondition**: System is running, connection to sensor station active
 - **Process**: `sensor station` sends data to `access point` via BLE
@@ -281,6 +309,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: SensorStation, AccessPoint
 
 #### Read data from sensors
+{:.no_toc}
 
 - **Precondition**: System is running
 - **Process**: `sensor station` gathers and prepares data
@@ -289,6 +318,7 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Involved classes**: SensorStation, AccessPoint, User
 
 #### Audio-visual alerts for sensor warnings and pairing success/error
+{:.no_toc}
 
 - **Precondition**: Either `sensor values` above/below threshold over a certain period or pairing success/error
 - **Process**: `Sensor station` gets notified to send audio-visual alert.
@@ -347,4 +377,3 @@ Details on the frontend theme and how the design considers usability are documen
 | deneb | Arduino |
 | REDACTED-1 | Frontend |
 | REDACTED-4 | Spring Backend |
-
