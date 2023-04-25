@@ -32,15 +32,15 @@ These take priority over sensor warnings. If there is both an active sensor warn
 
 When there are multiple active sensor warnings, the LED will cycle between them. After each status code, there is a 2-second pause where the LED is off.
 
-* **Blinking Yellow, 3x slow**\
+* **Blinking Yellow, 4x slow**\
   Air pressure reading out of range
-* **Blinking Yellow, 3x fast + 2x slow**\
+* **Blinking Yellow, 3x fast + 3x slow**\
   Temperature reading out of range
-* **Blinking Purple, 3x fast + 2x slow**\
+* **Blinking Purple, 4x slow**\
   Light intensity reading out of range
-* **Blinking Purple, 3x slow**\
+* **Blinking Purple, 3x fast + 3x slow**\
   Air quality reading out of range
-* **Blinking Cyan, 3x slow**\
+* **Blinking Cyan, 4x slow**\
   Humidity reading out of range
-* **Blinking Cyan, 3x fast + 2x slow**\
+* **Blinking Cyan, 3x fast + 3x slow**\
   Soil moisture reading out of range
