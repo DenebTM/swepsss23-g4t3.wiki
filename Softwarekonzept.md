@@ -137,7 +137,10 @@ In the following, the actors in each use case are written in `code font` to dist
 
 **Clear warnings on sensor station**
 
-- **Precondition**: UserRole=`GARDENER`, `Sensor station` and `access point` are running, `sensor values` are outside of the acceptable range => `sensor station` gives audio-visual alert to inform people in the vicinity
+- **Precondition**:\
+  \- UserRole=`GARDENER`\
+  \- `Sensor station` and `access point` are running\
+  \- `Sensor values` are outside of the acceptable range for `sensor station` => `sensor station` gives audio-visual alert to inform people in the vicinity
 - **Process**: \
   (1). `Gardener` sees warning in web application, goes to `sensor station`\
   2\. `Gardener` sees/hears audio-visual alert\
