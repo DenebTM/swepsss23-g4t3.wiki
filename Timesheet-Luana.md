@@ -227,4 +227,16 @@
     <td>Implementierung</td>
     <td>Bilder upload für Besucher</td>
 </tr>
+<tr>
+    <td>24.04.2023</td>
+    <td>2:30</td>
+    <td>Implementierung</td>
+    <td>Photo Gallery</td>
+</tr>
+<tr>
+    <td>25.04.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Photo Gallery</td>
+</tr>
 <table>
