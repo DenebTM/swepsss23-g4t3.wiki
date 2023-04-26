@@ -239,4 +239,10 @@
     <td>Implementierung</td>
     <td>Photo Gallery</td>
 </tr>
+<tr>
+    <td>26.04.2023</td>
+    <td>1:30</td>
+    <td>Implementierung</td>
+    <td>Photo Gallery, Logging und MR</td>
+</tr>
 <table>
