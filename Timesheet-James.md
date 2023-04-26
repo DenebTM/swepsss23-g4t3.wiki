@@ -55,6 +55,10 @@
 | 23.04.23 | 00:15 | MR Admin | Second review of !72 and merged !58, !62, and !68 |
 | 24.04.23 | 00:30 | MR Admin | Bugfixed and reviewed !79 |
 | 24.04.23 | 02:15 | Frontend Tables | Added sensor station and access point statuses to frontend tables (!81) and ability to view and remove sensor stations from access points (!83) |
+| 26.04.23 | 02:00 | Photo Upload | Added initial photo upload router and component (!84) |
+
+
+
 
 ## Sprint 6
 
