@@ -39,6 +39,8 @@
 | 22.04.2023 | 2:00 | Arduino development, Git | Work on !72, !73, create [wiki page](/Sensor%20Station%20LED%20Status%20Codes) detailing sensor station LED status codes |
 | 24.04.2023 | 1:00 | Arduino development, Git | Review MRs, fix stuff |
 | 25.04.2023 | 5:00 | Arduino development | Work on !80, !82 |
+| 27.04.2023 | 2:30 | RasPi assistance | Help with Git workflow |
+| 27.04.2023 | 4:00 | Arduino development, Git | Finalize Arduino LED code, review MRs |
 
 <table>
 <tr></tr>
