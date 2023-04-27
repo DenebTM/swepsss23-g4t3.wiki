@@ -1,4 +1,4 @@
-**Running total**: 177h00min
+**Running total**: 177h15min
 
 [TOC]
 
@@ -49,7 +49,7 @@
 
 ## Sprint 5
 
-**Sprint Total**: 16h15min
+**Sprint Total**: 16h30min
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
@@ -58,7 +58,7 @@
 | 24.04.23 | 00:30 | MR Admin | Bugfixed and reviewed !79 |
 | 24.04.23 | 02:15 | Frontend Tables | Added sensor station and access point statuses to frontend tables (!81) and ability to view and remove sensor stations from access points (!83) |
 | 26.04.23 | 02:15 | Photo Upload | Added initial photo upload router and component (!84) |
-| 27.04.23 | 08:15 | Frontend Implementation | Finished photo upload skeleton (!84), snackbar improvements (!90), prepared release (!85), fixed bug when tables are empty (!94), added initial QR code generation (!93), and improved login page UI (!95) |
+| 27.04.23 | 08:30 | Frontend Implementation | Finished photo upload skeleton (!84), snackbar improvements (!90), prepared release (!85), fixed bug when tables are empty (!94), added initial QR code generation (!93), and improved login page UI (!95) |
 
 
 ## Sprint 6
