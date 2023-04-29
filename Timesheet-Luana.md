@@ -251,4 +251,10 @@
     <td>Implementierung</td>
     <td>Photo Gallery, Logging und MR</td>
 </tr>
+<tr>
+    <td>29.04.2023</td>
+    <td>2:00</td>
+    <td>Implementierung</td>
+    <td>Einrichten einer MySQL Datenbank mit Docker</td>
+</tr>
 <table>
