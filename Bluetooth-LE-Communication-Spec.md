@@ -18,8 +18,8 @@ Where `xxxx` is substituted for the UUID specified in this document.
 
 ### Abbreviations used
 
-- uint<N>: unsigned integer with a length of N bits
-- sint<N>: signed integer with a length of N bits
+- uint: unsigned integer with a length of N bits
+- sint: signed integer with a length of N bits
 - R/W/N: Interaction modes with a characteristic
   - R: Read; sent by the sensor station
   - W: Write; sent by the access point
@@ -83,9 +83,9 @@ Relevant characteristic: UUID=`ff80`
 
 Warnings are cleared upon a press to button 1 (physically: the second button from the right).
 
-When a warning is set active, `1` is written to the characteristic. This value is kept until cleared.
+When a warning is set active, `true (1)` is written to the characteristic. This value is kept until cleared.
 
-When the button is pressed, `0` is written to the characteristic and the internal warning state is cleared.
+When the button is pressed, `false (0)` is written to the characteristic and the internal warning state is cleared.
 
 ## External references
 
