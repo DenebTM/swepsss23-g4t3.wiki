@@ -271,7 +271,7 @@
 </tr>
 <tr>
     <td>01.05.2023</td>
-    <td>1:00</td>
+    <td>2:00</td>
     <td>Implementierung</td>
     <td>Sonarqube Code Smells</td>
 </tr>
