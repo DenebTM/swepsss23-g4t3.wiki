@@ -65,7 +65,7 @@
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
 | 30.04.23 | 02:00 | Frontend Implementation | Fixed and merged QR codes (!93) and fixed all easy frontend sonarqube issues (!100) |
-| 01.05.23 | 02:30 | Greenhouse Values | Added radial charts to preview greenhouse temperature, humidity, and illuminance (!103) |
+| 01.05.23 | 04:45 | Greenhouse Values | Added radial charts to preview greenhouse temperature, humidity, and illuminance (!103) and added initial photo upload functionality (!105) |
 
 ## Sprint 7
 
