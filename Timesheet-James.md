@@ -60,12 +60,12 @@
 | 26.04.23 | 02:15 | Photo Upload | Added initial photo upload router and component (!84) |
 | 27.04.23 | 08:30 | Frontend Implementation | Finished photo upload skeleton (!84), snackbar improvements (!90), prepared release (!85), fixed bug when tables are empty (!94), added initial QR code generation (!93), and improved login page UI (!95) |
 
-
 ## Sprint 6
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
-
+| 30.04.23 | 02:00 | Frontend Implementation | Fixed and merged QR codes (!93) and fixed all easy frontend sonarqube issues (!100) |
+| 01.05.23 | 02:30 | Greenhouse Values | Added radial charts to preview greenhouse temperature, humidity, and illuminance (!103) |
 
 ## Sprint 7
 
