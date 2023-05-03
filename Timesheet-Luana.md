@@ -275,4 +275,10 @@
     <td>Implementierung</td>
     <td>Sonarqube Code Smells</td>
 </tr>
+<tr>
+    <td>03.05.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>GET logs für frontend</td>
+</tr>
 <table>
