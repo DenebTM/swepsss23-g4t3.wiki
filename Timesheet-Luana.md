@@ -287,4 +287,16 @@
     <td>Implementierung</td>
     <td>Logging Tests</td>
 </tr>
+<tr>
+    <td>04.05.2023</td>
+    <td>1:30</td>
+    <td>Implementierung</td>
+    <td>MySQL Datenbank Konfiguration</td>
+</tr>
+<tr>
+    <td>04.05.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Merge requests überarbeitet</td>
+</tr>
 <table>
