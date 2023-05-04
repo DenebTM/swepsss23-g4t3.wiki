@@ -1,4 +1,5 @@
-_current sum = 75.0h_
+_current sum = 76.0h_
+
 ### Sprint 1
 <table>
   <tr>
@@ -47,13 +48,13 @@ _current sum = 75.0h_
     <td>13.03.2023</td>
     <td>2:00</td>
     <td>Teammeeting</td>
-    <td>Ausarbeitung Softwarekonzept</td>
+    <td>ausarbeien Softwarekonzept</td>
   </tr>  
   <tr>
     <td>13.03.2023</td>
     <td>3:00</td>
     <td>Softwarekonzept</td>
-    <td>Beschreibung Use cases von Gärtner, User und Visitor #8 grafische Darstellung Projektplan #6</td>
+    <td>schreiben use cases von Gärtner, User und Visitor #8 grafische Darstellung Projektplan #6</td>
   </tr>
 <table>
 
@@ -77,13 +78,13 @@ _sum = 16.0h_
     <td>20.03.2023</td>
     <td>3:00</td>
     <td>programming</td>
-    <td>Login jwt Token #17 und Postman setup</td>
+    <td>login jwt Token #17 und Postman setup</td>
   </tr>
   <tr>
     <td>20.03.2023</td>
     <td>1:00</td>
     <td>planning</td>
-    <td>Hinzufügen von Issues abgeleitet aus Projektplan und Issues zum Feedback vom Softwarekonzept </td>
+    <td>hinzufügen von Issues abgeleitet aus Projektplan und Issues zum Feedback vom Softwarekonzept </td>
   </tr>
 <table>
 
@@ -101,25 +102,25 @@ _sum = 6.0h_
     <td>27.03.2023</td>
     <td>1:00</td>
     <td>Teammeeting</td>
-    <td>Review und Besprechung der API Routen #31</td>
+    <td>reviewing und Besprechung der API Routen #31</td>
   </tr>
   <tr>
     <td>27.03.2023</td>
     <td>1:00</td>
     <td>reviewing</td>
-    <td>Bugsuche in MR !3 von REDACTED-4</td>
+    <td>bugsuche in MR !3 von REDACTED-4</td>
   </tr>
   <tr>
     <td>27.03.2023</td>
     <td>2:00</td>
     <td>refactor</td>
-    <td>Abändern der Use Cases nach erhaltenem Feedback #55 and #10 </td>
+    <td>abändern der Use Cases nach erhaltenem Feedback #55 and #10 </td>
   </tr>
   <tr>
     <td>28.03.2023</td>
     <td>3:00</td>
     <td>reviewing+planning</td>
-    <td>Review MR !3, besprochene Routen aus #31 in die bereits erstellten Git Issues einarbeiten, erstes auseinandersetzen mit API Routen</td>
+    <td>reviewing MR !3, besprochene Routen aus #31 in die bereits erstellten Git Issues einarbeiten, erstes auseinandersetzen mit API Routen</td>
   </tr>
   <tr>
     <td>31.03.2023</td>
@@ -167,31 +168,31 @@ _sum = 15.0h_
     <td>11.04.2023</td>
     <td>3:00</td>
     <td>programming</td>
-    <td> getting started on issue #42, resolved issue #100 </td>
+    <td>getting started on issue #42, resolved issue #100 </td>
   </tr>
   <tr>
     <td>12.04.2023</td>
     <td>1:00</td>
     <td>programming</td>
-    <td> bugfixing !19 </td>
+    <td>bugfixing !19 </td>
   </tr>
   <tr>
     <td>13.04.2023</td>
     <td>6:00</td>
     <td>programming</td>
-    <td> finished issue #42, getting started on issue #43 </td>
+    <td>finished issue #42, getting started on issue #43 </td>
   </tr>
   <tr>
     <td>15.04.2023</td>
     <td>2:00</td>
     <td>programming</td>
-    <td> finished issue #43, refactoring !57 </td>
+    <td>finished issue #43, refactoring !57 </td>
   </tr>
   <tr>
     <td>16.04.2023</td>
     <td>2:00</td>
     <td>reviewing</td>
-    <td> reviewing MR !64 and !66, added backend description to MR !60, short backend meeting </td>
+    <td>reviewing MR !64 and !66, added backend description to MR !60, short backend meeting </td>
   </tr>
 <table>
 
@@ -215,7 +216,7 @@ _sum = 20.0h_
     <td>19.04.2023</td>
     <td>1:00</td>
     <td>testing + refactoring</td>
-    <td> solved issue #104, getting started on issue #114 </td>
+    <td>solved issue #104, getting started on issue #114 </td>
   </tr>
   <tr>
     <td>20.04.2023</td>
@@ -250,6 +251,24 @@ _sum = 20.0h_
 <table>
 
 _sum = 18.0h_
+
+### Sprint 5
+<table>
+  <tr>
+    <th>Datum</th>
+    <th>Dauer</th>
+    <th>Primäre Tätigkeit</th>
+    <th>Anmerkung</th>
+  </tr>
+  <tr>
+    <td>04.05.2023</td>
+    <td>1:00</td>
+    <td>reviewing</td>
+    <td>reviewing MR !101, !106 and !112</td>
+  </tr>
+<table>
+
+_sum = 1.0h_
 
 ## Zukünftige PS Einheiten
 <table>
