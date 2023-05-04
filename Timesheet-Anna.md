@@ -252,7 +252,7 @@ _sum = 20.0h_
 
 _sum = 18.0h_
 
-### Sprint 5
+### Sprint 6
 <table>
   <tr>
     <th>Datum</th>
