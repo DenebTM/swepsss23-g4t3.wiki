@@ -45,3 +45,4 @@
 | 03.05 | 2:00 | RasPi assistance | Test and fix RasPi code |
 | 04.05 | 4:00 | RasPi assistance | Test and fix RasPi code |
 | 05.05 | 1:30 | API definition | Fixup issues relating to AP routes, define pairing process properly |
+| 05.05 | 1:30 | Git | Review MRs !100, !103, !105, !107, !109, !111 |
