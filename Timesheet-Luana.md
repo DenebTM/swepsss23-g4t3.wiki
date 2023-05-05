@@ -299,4 +299,16 @@
     <td>Implementierung</td>
     <td>Merge requests überarbeitet</td>
 </tr>
+<tr>
+    <td>05.05.2023</td>
+    <td>2:30</td>
+    <td>Implementierung</td>
+    <td>Sonarqube Code Smells</td>
+</tr>
+<tr>
+    <td>05.05.2023</td>
+    <td>2:30</td>
+    <td>Implementierung</td>
+    <td>MySQL Datenbank Konfiguration</td>
+</tr>
 <table>
