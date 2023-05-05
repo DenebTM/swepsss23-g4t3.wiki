@@ -68,7 +68,7 @@
 | 01.05.23 | 04:45 | Greenhouse Values | Added radial charts to preview greenhouse temperature, humidity, and illuminance (!103) and added initial photo upload functionality (!105) |
 | 02.05.23 | 03:30 | Greenhouse Functionality | Improved error page UI (!106), added component skeleton for adding new sensor stations (!107), and added ability to edit sensor station aggregation period (!108) |
 | 04.05.23 | 02:30 | Greenhouse Functionality | Added error handling for login and greenhouse pages (!100) and ability to assign and unassign gardeners from greenhouses (!111) |
-| 05.05.23 | 01:15 | Bugfixes and Git Admin | Fixed and merged !93, !95, !100, !103, !105, !106, !107, !108, and !111 |
+| 05.05.23 | 01:30 | Bugfixes and Git Admin | Fixed and merged !93, !95, !100, !103, !105, !106, !107, !108, and !111 |
 
 
 ## Sprint 7
