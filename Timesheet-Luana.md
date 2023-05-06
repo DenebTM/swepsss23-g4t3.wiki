@@ -311,4 +311,10 @@
     <td>Implementierung</td>
     <td>MySQL Datenbank Konfiguration</td>
 </tr>
+<tr>
+    <td>06.05.2023</td>
+    <td>1:30</td>
+    <td>Implementierung</td>
+    <td>LoggingController unit tests</td>
+</tr>
 <table>
