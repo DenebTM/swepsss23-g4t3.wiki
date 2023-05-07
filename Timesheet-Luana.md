@@ -335,4 +335,10 @@
     <td>Implementierung</td>
     <td>Logging Tests</td>
 </tr>
+<tr>
+    <td>07.05.2023</td>
+    <td>3:00</td>
+    <td>Implementierung</td>
+    <td>Logging get logs mit verschiedenen Parametern</td>
+</tr>
 <table>
