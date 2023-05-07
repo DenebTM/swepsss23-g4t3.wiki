@@ -317,4 +317,16 @@
     <td>Implementierung</td>
     <td>LoggingController unit tests</td>
 </tr>
+<tr>
+    <td>07.05.2023</td>
+    <td>2:00</td>
+    <td>Implementierung</td>
+    <td>GET Routen für Measurements</td>
+</tr>
+<tr>
+    <td>07.05.2023</td>
+    <td>1:30</td>
+    <td>Implementierung</td>
+    <td>Sonarqube issues und MR angepasst</td>
+</tr>
 <table>
