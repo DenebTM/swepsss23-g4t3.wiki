@@ -329,4 +329,10 @@
     <td>Implementierung</td>
     <td>Sonarqube issues und MR angepasst</td>
 </tr>
+<tr>
+    <td>07.05.2023</td>
+    <td>1:30</td>
+    <td>Implementierung</td>
+    <td>Logging Tests</td>
+</tr>
 <table>
