@@ -1,4 +1,4 @@
-_current sum = 81.0h_
+_current sum = 84.0h_
 
 ### Sprint 1
 <table>
@@ -268,13 +268,30 @@ _sum = 18.0h_
   </tr>
   <tr>
     <td>07.05.2023</td>
-    <td>5:00</td>
+    <td>6:00</td>
     <td>reviewing + programming</td>
     <td>reviewing MR !113, !114, !116, !117 and !122, description !115, resolved issue #108  </td>
   </tr>
 <table>
 
-_sum = 6.0h_
+_sum = 7.0h_
+
+### Sprint 7
+<table>
+  <tr>
+    <th>Datum</th>
+    <th>Dauer</th>
+    <th>Primäre Tätigkeit</th>
+    <th>Anmerkung</th>
+  </tr>
+<tr>
+    <td>08.05.2023</td>
+    <td>2:00</td>
+    <td>4. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
+  </tr>
+<table>
+_sum = 2.0h_
 
 ## Zukünftige PS Einheiten
 <table>
@@ -283,12 +300,6 @@ _sum = 6.0h_
     <th>Dauer</th>
     <th>Primäre Tätigkeit</th>
     <th>Anmerkung</th>
-  </tr>
-  <tr>
-    <td>08.05.2023</td>
-    <td>2:00</td>
-    <td>4. LV-Einheit</td>
-    <td>Teilnahme an PS Einheit</td>
   </tr>
   <tr>
     <td>22.05.2023</td>
