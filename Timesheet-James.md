@@ -1,4 +1,4 @@
-**Running total**: 177h15min
+**Running total**: 191h30min
 
 [TOC]
 
@@ -61,6 +61,8 @@
 | 27.04.23 | 08:30 | Frontend Implementation | Finished photo upload skeleton (!84), snackbar improvements (!90), prepared release (!85), fixed bug when tables are empty (!94), added initial QR code generation (!93), and improved login page UI (!95) |
 
 ## Sprint 6
+
+**Sprint Total**: 14h15min
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
