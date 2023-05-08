@@ -341,4 +341,16 @@
     <td>Implementierung</td>
     <td>Logging get logs mit verschiedenen Parametern</td>
 </tr>
+<tr>
+    <td>07.05.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Merge requests</td>
+</tr>
+<tr>
+    <td>08.05.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Logging Formatierung</td>
+</tr>
 <table>
