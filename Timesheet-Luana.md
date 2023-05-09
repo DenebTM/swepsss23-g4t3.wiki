@@ -353,4 +353,16 @@
     <td>Implementierung</td>
     <td>Logging Formatierung</td>
 </tr>
+<tr>
+    <td>09.05.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Merge request review</td>
+</tr>
+<tr>
+    <td>09.05.2023</td>
+    <td>1:00</td>
+    <td>Implementierung</td>
+    <td>Logging Bugfixing</td>
+</tr>
 <table>
