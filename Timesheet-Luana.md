@@ -365,4 +365,10 @@
     <td>Implementierung</td>
     <td>Logging Bugfixing</td>
 </tr>
+<tr>
+    <td>10.05.2023</td>
+    <td>1:30</td>
+    <td>Implementierung</td>
+    <td>Logging get logs</td>
+</tr>
 <table>
