@@ -77,7 +77,8 @@
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
-
+| 08.05.23 | 01:00 | Proseminar | - |
+| 10.05.23 | 00:45 | Connect Frontend and Backend| Updated frontend models for access points and sensor stations (!131)  |
 
 ## Sprint 8
 
