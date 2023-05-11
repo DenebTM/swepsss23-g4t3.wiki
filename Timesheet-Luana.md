@@ -371,4 +371,10 @@
     <td>Implementierung</td>
     <td>Logging get logs</td>
 </tr>
+<tr>
+    <td>11.05.2023</td>
+    <td>4:00</td>
+    <td>Implementierung</td>
+    <td>Logging Tests</td>
+</tr>
 <table>
