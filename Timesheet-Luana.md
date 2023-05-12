@@ -349,6 +349,12 @@
 </tr>
 <tr>
     <td>08.05.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme an vierter PS Einheit</td>
+  </tr>
+<tr>
+    <td>08.05.2023</td>
     <td>0:30</td>
     <td>Implementierung</td>
     <td>Logging Formatierung</td>
