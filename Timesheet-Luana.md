@@ -385,8 +385,14 @@
 </tr>
 <tr>
     <td>12.05.2023</td>
-    <td>1:30</td>
+    <td>2:00</td>
     <td>Implementierung</td>
     <td>Logging Tests</td>
+</tr>
+<tr>
+    <td>12.05.2023</td>
+    <td>2:00</td>
+    <td>Implementierung</td>
+    <td>Repository Mocking</td>
 </tr>
 <table>
