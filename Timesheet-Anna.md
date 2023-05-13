@@ -1,4 +1,4 @@
-_current sum = 88.0h_
+_current sum = 89.0h_
 
 ### Sprint 1
 <table>
@@ -299,11 +299,18 @@ _sum = 7.0h_
   <tr>
     <td>11.05.2023</td>
     <td>1:00</td>
-    <td>refactoring</td>
+    <td>bugfixing</td>
     <td>issues #143 and #145 mentioned in MR !131</td>
   </tr>
+  <tr>
+    <td>13.05.2023</td>
+    <td>1:00</td>
+    <td>bugfixing</td>
+    <td>issues mentioned in MR !131</td>
+  </tr>
 <table>
-_sum = 6.0h_
+
+_sum = 7.0h_
 
 ## Zukünftige PS Einheiten
 <table>
