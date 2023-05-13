@@ -395,4 +395,16 @@
     <td>Implementierung</td>
     <td>Repository Mocking</td>
 </tr>
+<tr>
+    <td>13.05.2023</td>
+    <td>0:30</td>
+    <td>Implementierung</td>
+    <td>Merge request review</td>
+</tr>
+<tr>
+    <td>13.05.2023</td>
+    <td>2:00</td>
+    <td>Implementierung</td>
+    <td>Logging user information</td>
+</tr>
 <table>
