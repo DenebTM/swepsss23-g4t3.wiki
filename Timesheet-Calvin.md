@@ -49,3 +49,4 @@
 | 05.05.2023 | 2:00 | RasPi assistance | Adjust code to comply with API definition, refactoring |
 | 06.05.2023 | 4:00 | Backend work, Readme | |
 | 06.05.2023 | 7:00 | Everything | Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |
+| 12.05.2023 | 8:00 | Backend work | Get !112 mostly in shape, create !133 and !134 |
