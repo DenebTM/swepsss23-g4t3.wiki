@@ -80,7 +80,7 @@
 | 08.05.23 | 01:00 | Proseminar | - |
 | 10.05.23 | 00:45 | Connect Frontend and Backend | Updated frontend models for access points and sensor stations (!131)  |
 | 13.05.23 | 01:00 | Connect Frontend and Backend | Further frontend model updates (!131)  |
-| 14.05.23 | 02:15 | Frontend Implementation | Reviewed !112, more work on integrating the frontend and backend (!131), and connected photo upload with the rest of the frontend (!135)  |
+| 14.05.23 | 04:30 | Frontend Implementation | Reviewed !112, more work on integrating the frontend and backend (!131), connected photo upload with the rest of the frontend (!135), and improved greenhouse metric display (!136)  |
 
 
 ## Sprint 8
