@@ -50,5 +50,5 @@
 | 06.05.2023 | 4:00 | Backend work, Readme | |
 | 06.05.2023 | 7:00 | Everything | Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa |
 | 12.05.2023 | 8:00 | Backend work | Get !112 mostly in shape, create !133 and !134 |
-| 12.05.2023 | 1:30 | Backend work | Get !112 in shape |
-| 12.05.2023 | 2:00 | Backend work | Get !112 in shape |
+| 13.05.2023 | 1:30 | Backend work | Get !112 in shape |
+| 14.05.2023 | 2:00 | Backend work | Get !112 in shape |
