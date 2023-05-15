@@ -9,12 +9,15 @@
 ## 1.1 Testdaten
 Zu Testbeginn sind folgende Nutzer eingerichtet:
 
-Nutzer/Passwort | Rolle | Anmerkung
---- | --- | ---
-<b>Nutzer1/password1</b> | User | Firma A
-<b>Nutzer2/password2</b> | User | Firma A
-<b>Gärtner1/gpassword1</b | Gärtner | Verantwortlich Firma A
-<b>Admin/apassword</b> | Administrator | 
+Username | Rolle | Passwort (verschlüsselt)
+--- | --- | ---  
+<b>admin</b> | ADMIN | $2a$12$7EtEJP.p94px6dTVNvMPeOK61pgCNyqcA8X9uetAyR6ohgCmGOcXi
+<b>susi</b> | GARDENER | $2a$12$maZ21vfYESvLGjKiyuYXBOREyo2w.y61hc1NSC6BIBGJKMYFywvla
+<b>max</b | USER | $2a$12$5111Zqs2OXpalPoUfWdbhO3nGJGBc9/tsWtGGrTYkgOn8znsemlUS
+<b>elvis</b> | ADMIN | $2a$12$qxzS0FvYminkczt76S813OvrmYMpfRh/OcmRi2Qh9AlpUbv6aRiiO
+<b>hans</b> | GARDENER | $2a$12$mUtI13l8bq9vZ0Ogme7gqO0ZaP7mfyw4OY6/./jWBkeyv6sQCW2FK
+<b>peter</b> | GARDENER | $2a$12$IQmnsgEXkQ8XxqIPQqdBqOS/T/4wi3P8iMkc56fhPVZQpqaJ5UVQC
+<b>franz</b> | GARDENER | $2a$12$fWwsyvehfVMvcvegf2qMe.pmE5I/bnpJOn063Za9j5bXnldx5g33q
 
 Initialer Testdatenbestand: (Beispiele)
 - Nutzerdaten (siehe oben), ggf. einschließlich weiterer Daten (E-Mail-Addressen, etc.)
