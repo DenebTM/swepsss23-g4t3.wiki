@@ -1,4 +1,4 @@
-| Date | Time (hh:mm) | Primary activity | Comment |
+| Date | Time (h:mm) | Primary activity | Comment |
 |------|--------------|------------------|---------|
 | 06.03.2023 | 2:00 | Proseminar | Initial proseminar |
 | 07.03.2023 | 2:00 | Workshop | SE Workshop 1 |
