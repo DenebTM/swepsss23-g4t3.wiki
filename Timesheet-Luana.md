@@ -421,7 +421,7 @@
 </tr>
 <tr>
     <td>15.05.2023</td>
-    <td>1:00</td>
+    <td>1:30</td>
     <td>Implementierung</td>
     <td>Merge request Fertigstellung</td>
 </tr>
