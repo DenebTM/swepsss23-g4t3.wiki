@@ -120,7 +120,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td>
       <ul>
         <li>Der Nutzer ist nicht angemeldet.</li>
-        <li>Die Login-Maske wird weiterhin angezeigt.</li>
+        <li>Die Login-Maske wird weiterhin mit den Login Daten angezeigt.</li>
         <li>Es erscheint eine Fehlermeldung "Login Error Unauthorized".</li>
       </ul>
     </td>
@@ -136,7 +136,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC Auth1.3: Login deaktivierter Nutzer</td>
+    <th colspan="2">TC Auth1.3: Login gelöschter Nutzer</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -144,15 +144,15 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer (Nutzer1) ist ausgeloggt. Das Profil des Nutzers wurde von einem Administrator deaktiviert.</td>
+    <td>Der Nutzer (susi) ist ausgeloggt. Das Profil des Nutzers wurde von einem Administrator deaktiviert.</td>
   </tr>
   <tr>
     <td><b>Aktion:</b></td>
     <td>
       <ol>
-        <li>Der Nutzer gibt die URL XYZ ein.</li>
+        <li>Der Nutzer gibt die URL http://localhost:8080/handle-login ein.</li>
         <li>Die Login-Maske erscheint.</li>
-        <li>Der Nutzer gibt die Logindaten eines deaktivierten Nutzers ein und klickt Login.</li>
+        <li>Der Nutzer gibt die Logindaten eines gelöschten Nutzers ein und klickt Login.</li>
       </ol>
     </td>
   </tr>
@@ -161,7 +161,8 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td>
       <ul>
         <li>Der Nutzer ist nicht angemeldet.</li>
-        <li>Der Nutzer sieht eine Meldung "Die Nutzerkennung ist abgelaufen oder deaktiviert".</li>
+        <li>Die Login-Maske wird weiterhin mit den Login-Daten angezeigt.</li>
+        <li>Es erscheint eine Fehlermeldung "Login Error Unauthorized".</li>
       </ul>
     </td>
   </tr>
@@ -184,15 +185,16 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer besitzt gültige Logindaten und hat sich zuvor noch nie in der Anwendung eingeloggt.</td>
+    <td>Der Nutzer besitzt keine gültigen Logindaten und hat sich zuvor noch nie in der Anwendung eingeloggt.</td>
   </tr>
   <tr>
     <td><b>Aktion:</b></td>
     <td>
       <ol>
-        <li>Der Nutzer loggt sich mit korrekten  Daten ein.</li>
-        <li>Es erscheint eine Rückfrage, die E-Mailadresse sowie die Telefonnummer einzugeben.</li>
-        <li>Der Nutzer gibt die E-Mailadresse "tester@example.com" ein und klickt auf "Speichern".</li>
+        <li>Der Nutzer gibt die URL http://localhost:8080/handle-login ein.</li>
+        <li>Die Login-Maske erscheint.</li>
+        <li>Der Nutzer klickt auf 'Get started'.</li>
+        <li>TODO: Rest einfügen</li>
       </ol>
     </td>
   </tr>
