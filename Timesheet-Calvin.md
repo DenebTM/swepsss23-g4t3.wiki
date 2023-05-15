@@ -34,7 +34,7 @@
 | 13.04.2023 | 2:15 | Arduino development | Work on refactoring branch arduino/hwtimers, update class diagram |
 | 14.04.2023 | 1:30 | Git | Review MRs !54, !55, !56, !51 |
 | 16.04.2023 | 2:15 | RasPi assistance, Git | Refactor Python code, review Sprint 4 MR (!60) |
-| 08.05.2023 | 2:00 | Proseminar | Review progress |
+| 17.04.2023 | 2:00 | Proseminar | Review progress |
 | 20.04.2023 | 1:00 | Git | Review MRs !58, !62, !68 |
 | 20.04.2023 | 4:15 | Arduino development | Work on !71, !72, !73 |
 | 22.04.2023 | 2:00 | Arduino development, Git | Work on !72, !73, create [wiki page](/Sensor%20Station%20LED%20Status%20Codes) detailing sensor station LED status codes |
