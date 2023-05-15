@@ -63,15 +63,15 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer (Nutzer1) ist ausgeloggt.</td>
+    <td>Der Nutzer (susi) ist ausgeloggt.</td>
   </tr>
   <tr>
     <td><b>Aktion:</b></td>
     <td>
       <ol>
-        <li>Der Nutzer gibt die URL XYZ ein.</li>
+        <li>Der Nutzer gibt die URL http://localhost:8080/handle-login ein.</li>
         <li>Die Login-Maske erscheint.</li>
-        <li>Der Nutzer gibt Nutzer1 und sein Nutzerpasswort password1 ein und klickt Login.</li>
+        <li>Der Nutzer gibt 'susi' und sein Nutzerpasswort password1 ein und klickt Login.</li>
       </ol>
     </td>
   </tr>
