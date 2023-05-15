@@ -120,7 +120,8 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td>
       <ul>
         <li>Der Nutzer ist nicht angemeldet.</li>
-        <li>Es erscheint eine Fehlermeldung "Benutzername und Passwort stimmen nicht überein".</li>
+        <li>Die Login-Maske wird weiterhin angezeigt.</li>
+        <li>Es erscheint eine Fehlermeldung "Login Error Unauthorized".</li>
       </ul>
     </td>
   </tr>
