@@ -42,7 +42,9 @@
 | 25.04.2023 | 5:00 | Arduino development | Work on !80, !82 |
 | 27.04.2023 | 2:30 | RasPi assistance | Help with Git workflow |
 | 27.04.2023 | 4:00 | Arduino development, Git | Finalize Arduino LED code, review MRs |
-| missing |  |  |  |
+| 28.04.2023 | 2:30 | Arduino development | |
+| 29.04.2023 | 1:00 | Git | |
+| 30.04.2023 | 1:00 | Git | |
 | 03.05.2023 | 2:00 | RasPi assistance | Test and fix RasPi code |
 | 04.05.2023 | 4:00 | RasPi assistance | Test and fix RasPi code |
 | 05.05.2023 | 1:30 | API definition | Fixup issues relating to AP routes, define pairing process properly |
