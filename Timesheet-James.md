@@ -1,4 +1,4 @@
-**Running total**: 191h30min
+**Running total**: 191h30min (Sprints 1-6)
 
 [TOC]
 
