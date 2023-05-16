@@ -319,6 +319,101 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 ## 3.4 Testfälle other Admin functionalities
 
+<table>
+  <tr>
+    <th colspan="2">TC admin functionalities 4.4: Assign gardeners</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Assign greenhouses to gardeners</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has admin role</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>navigate to greenhouse in sidebar</li>
+        <li>clicking on assign gardener</li>
+        <li>chooses gardener to assign</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>message "assigned gardener successfully" is displayed</li>
+        <li>list with gardeners now contains also newly assigned gardener</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+<table>
+  <tr>
+    <th colspan="2">TC admin functionalities 4.5: View logs</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>view system logs</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has admin role</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>navigate to logs in sidebar</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>page to display system logs appears</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+<table>
+  <tr>
+    <th colspan="2">TC admin functionalities 4.6: Generate QR-Code</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Print URL as QR-Code:</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has admin role</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>admin opens page to manage sensor stations</li>
+        <li>selects a specific sensor station</li>
+        <li>clicks on "print QR-Code”</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>an image containing the QR-Code is downloaded</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
 ## 3.5 Testfälle Gardener functionallities
 
 ## 3.6 Testfälle Visitor actions
