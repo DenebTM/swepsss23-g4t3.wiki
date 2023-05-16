@@ -220,6 +220,103 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 ## 3.3 Testfälle Management Admin
 
+<table>
+  <tr>
+    <th colspan="2">TC Admin Management 3.1: Manage Users</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Manage users</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has admin role and is logged in.</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>Admin opens the page to manage users</li>
+        <li>Admin selects a user to edit, add, delete, or set roles</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>Success message is displayed.</li>
+        <li>Changes to the user are stored persistently in the database.</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+<table>
+  <tr>
+    <th colspan="2">TC Admin Management 3.2: Manage Greenhouses</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Manage Greenhouses</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has admin role</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>Admin calls the page to manage sensor station</li>
+        <li>Admin chooses to edit, add, or delete a sensor station</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>Success message is displayed</li>
+        <li>Changes to the sensor station are stored persistently in the database</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+<table>
+  <tr>
+    <th colspan="2">TC Admin Management 3.3: Manage Access Points</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Manage access points</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td> User has admin role</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>Admin calls the page to manage access points</li>
+        <li>Admin chooses to edit, add, or delete an access point</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>Success message is displayed.</li>
+        <li>Changes to the access point are stored persistently in the database.</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+
 ## 3.4 Testfälle other Admin functionalities
 
 ## 3.5 Testfälle Gardener functionallities
