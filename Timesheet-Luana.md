@@ -431,4 +431,10 @@
     <td>Dokumentation</td>
     <td>Testdrehbuch</td>
 </tr>
+<tr>
+    <td>16.05.2023</td>
+    <td>2:00</td>
+    <td>Implementation</td>
+    <td>Bugfixing</td>
+</tr>
 <table>
