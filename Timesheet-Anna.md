@@ -1,4 +1,4 @@
-_current sum = 91.0h_
+_current sum = 94.0h_
 
 ### Sprint 1
 <table>
@@ -314,9 +314,21 @@ _sum = 7.0h_
     <td>bugfixing + reviewing</td>
     <td>issues mentioned in MR !131, !136</td>
   </tr>
+  <tr>
+    <td>16.05.2023</td>
+    <td>1:00</td>
+    <td>teammeeting</td>
+    <td>discussing a lot of bugs that need to be fixed until thursday</td>
+  </tr>
+  <tr>
+    <td>15.05.2023</td>
+    <td>2:00</td>
+    <td>reviewing+documentation</td>
+    <td>reviewing !136, setting up mySql, writing testcases in wiki</td>
+  </tr>
 <table>
 
-_sum = 9.0h_
+_sum = 11.0h_
 
 ## Zukünftige PS Einheiten
 <table>
