@@ -37,14 +37,6 @@ In the following, the actors in each use case are written in `code font` to dist
 
 ### Actor: Admin
 
-**Monitor sensor data from all access points:**
-
-- **Precondition**: UserRole=ADMIN
-- **Process**: `admin` views dashboard and sees the data from all the `access points`
-- **Success**: data is loaded from the `web server` and shown in the frontend
-- **Unsuccessful**: page with the data is unreachable
-- **Involved classes**: User, AccessPoint
-
 **Manage users:**
 
 - **Precondition**: UserRole=ADMIN
@@ -177,6 +169,14 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Success**: `user` is logged out and sees login page
 - **Unsuccessful**: -
 - **Involved classes**: User
+
+**Monitor sensor data from all access points:**
+
+- **Precondition**: UserRole=ADMIN
+- **Process**: `admin` views dashboard and sees the status of all the `access points`
+- **Success**: data is loaded from the `web server` and shown in the frontend
+- **Unsuccessful**: error message is shown that the `access points` could not be loaded
+- **Involved classes**: User, AccessPoint
 
 **Select plants to display:**
 
