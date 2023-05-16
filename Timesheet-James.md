@@ -82,7 +82,7 @@
 | 13.05.23 | 01:00 | Connect Frontend and Backend | Further frontend model updates (!131)  |
 | 14.05.23 | 06:15 | Frontend Implementation | Reviewed !112, more work on integrating the frontend and backend (!131), connected photo upload with the rest of the frontend (!135), and improved greenhouse metric display (!136)  |
 | 15.05.23 | 05:45 | Add greenhouses and sensor stations | Bugfixed and merged (!131), added dialog contents for pairing with a sensor station (!140), and added functionality for confirming pairing with an access point (!140)  |
-| 16.05.23 | 02:45 | Frontend Implementation | Team meeting (1h), began integrating live photo upload (!143), and began work on frontend loading states (!144) |
+| 16.05.23 | 02:45 | Frontend Implementation | Team meeting (1h), began integrating live photo upload (!143), and improved frontend loading states (!144) and table styles (!145) |
 
 
 ## Sprint 8
