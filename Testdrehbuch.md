@@ -216,8 +216,21 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
 </table>
 
-## 3.2 Testfälle weitere Use Cases
-## 3.3 Weiter nichtfunktionale Testfälle
+## 3.2 Testfälle Viewing data
+
+## 3.3 Testfälle Management Admin
+
+## 3.4 Testfälle other Admin functionalities
+
+## 3.5 Testfälle Gardener functionallities
+
+## 3.6 Testfälle Visitor actions
+
+## 3.7 Testfälle Access point
+
+## 3.8 Testfälle SensorStation
+
+## 3.9 Weiter nichtfunktionale Testfälle
 > Führen Sie in diesem Abschnitt weitere Testfälle zur nachvollziehbaren und reproduzierbaren Überprüfung relevanter nichtfunktionaler ANforderungen an. Diese sind z.B.:
 > - Tests zu Antwortzeiten
 > - Konsistenz der Nutzeroberfläche
