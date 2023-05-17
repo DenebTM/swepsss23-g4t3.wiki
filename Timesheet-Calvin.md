@@ -57,3 +57,4 @@
 | 13.05.2023 | 1:30 | Backend work | Get !112 in shape |
 | 14.05.2023 | 2:00 | Backend work | Get !112 in shape |
 | 15.05.2023 | 0:45 | Git / Backend work | Create !138 fixing some stuff that was merged with !112, remove dead branches |
+| 16.05.2023 | 8:00 | Backend work | Fix !134, create !147  |
