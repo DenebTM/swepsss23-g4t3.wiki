@@ -437,4 +437,10 @@
     <td>Implementation</td>
     <td>Bugfixing</td>
 </tr>
+<tr>
+    <td>17.05.2023</td>
+    <td>4:00</td>
+    <td>Implementation</td>
+    <td>Bilder Download</td>
+</tr>
 <table>
