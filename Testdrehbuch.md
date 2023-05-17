@@ -604,7 +604,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Expected result:</b></td>
     <td>
       <ul>
-        <li> message "Upload successful" is displayed</li>
+        <li> message "Upload complete" is displayed</li>
         <li>the uploaded photo is visible in the image gallery</li>
       </ul>
     </td>
