@@ -218,6 +218,134 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 ## 3.2 Testfälle Viewing data
 
+<table>
+  <tr>
+    <th colspan="2">TC Viewing data 2.1: Monitor AP status</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Monitor sensor data from all access points</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>user is logged in</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>views dashboard and on the upper right side the status of all access points is visible</li> 
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>data is loaded correctly</li>
+        <li>two green/yellow/red colored donuts are shown</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+<table>
+  <tr>
+    <th colspan="2">TC Viewing data 2.2: Selecting Plants</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Selecting plants to display</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>user is logged in</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>choosing greenhouse to display from the sidebar</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>the user gets directed to a another page</li>
+        <li>seeing summary statistics (graph of historic and donuts of current measurements) for the selected plant</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+<table>
+  <tr>
+    <th colspan="2">TC Viewing data 2.3: Sorting data</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>View and filter xyz</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>user is logged in</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>navigate to table you want to view (f.e. access points, greenhouses, users or data table for greenhouse)</li>
+        <li>search column name you want the table to be sorted </li>
+        <li>click arrow up or down whether you want the sorting to be ascending or descending </li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>whole list sorted according to the criteria is shown</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+
+<table>
+  <tr>
+    <th colspan="2">TC Viewing data 2.4: Filtering data</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>View and filter xyz</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>user is logged in</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+       <li>navigate to table you want to view (f.e. access points, greenhouses, users or data table for greenhouse)</li>
+        <li>search column name you want the table to filter by</li>
+        <li>click on the three little dots beside the name</li>
+        <li>choose filter</li>
+        <li>type in / select filter criteria</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>Either whole list or filtered list of items according to criteria is being shown</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
 ## 3.3 Testfälle Management Admin
 
 <table>
