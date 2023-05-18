@@ -615,7 +615,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
     <tr>
-      <th colspan="2">TC AP1.1: Pair with web server</td>
+      <th colspan="2">TC AP7.1: Pair with web server</td>
     </tr>
     <tr>
       <td><b>Use Case:</b></td>
