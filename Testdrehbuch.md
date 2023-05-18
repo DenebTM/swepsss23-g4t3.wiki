@@ -613,6 +613,52 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 ## 3.7 Testfälle Access point
 
+<table>
+    <tr>
+      <th colspan="2">TC AP1.1: Pair with web server</td>
+    </tr>
+    <tr>
+      <td><b>Use Case:</b></td>
+      <td>Pair with web server</td>
+    </tr>
+    <tr>
+      <td><b>Precondition:</b></td>
+      <td>The web server is running, and the access point is powered on but not yet connected to the web server.</td>
+    </tr>
+    <tr>
+      <td><b>Action:</b></td>
+      <td>
+        <ol>
+            <li>Start the configuration script on the access-point.</li>
+            <li>Enter the values needed and a valid IP address of the web server</li>
+            <li>The access point establishes a connection to the web server via Wi-Fi using the defined IP address</li>
+            <li>The access point sends a connection request to the web server.</li>
+            <li>The web server receives the connection request. → The access-point is displayed on the web page</li>
+            <li>The web server administrator approves the connection request.</li>
+            <li>The web server sends a confirmation message to the access point.</li>
+            <li>The access point receives the confirmation message and acknowledges the successful connection.</li>
+            <li>The access point is now online and polls for instructions from the web server</li>           
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Expected outcome:</b></td>
+      <td>
+        <ul>
+          <li>Access point is connected and displayed on the web page</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Beobachtete Abweichungen:</b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+    </tr>
+  </table>
+
+
 ## 3.8 Testfälle SensorStation
 
 ## 3.9 Weiter nichtfunktionale Testfälle
