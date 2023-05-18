@@ -703,6 +703,43 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     </tr>
   </table>
 
+<table>
+    <tr>
+      <th colspan="2">TC AP7.3: Detect if sensor goes down</td>
+    </tr>
+    <tr>
+      <td><b>Use Case:</b></td>
+      <td>Detect if sensor goes down</td>
+    </tr>
+    <tr>
+      <td><b>Precondition:</b></td>
+      <td>The system is running, Bluetooth Low Energy (BLE) is active, and the sensor station (Arduinos) is powered on and the access-point is connected to the web server.</td>
+    </tr>
+    <tr>
+      <td><b>Action:</b></td>
+      <td>
+        <ol>
+            <li>One sensor doesn't send values or the values go out of bounds.</li>
+            <li>The access-point sends the error to the backend, and it will be displayed as an error.</li>
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Expected outcome:</b></td>
+      <td>
+        <ul>
+          <li>The error is captured and displayed on the frontend.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Observed Deviations:</b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="2">[ ] OK  [ ] Minor deviations [ ] Moderate deviations  [ ] Major deviations  [ ] System unusable</td>
+    </tr>
+  </table>
 
 ## 3.8 Testfälle SensorStation
 
