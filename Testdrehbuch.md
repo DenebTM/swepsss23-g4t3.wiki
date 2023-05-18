@@ -55,37 +55,37 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 ## 3.1 Testfälle Login
 <table>
   <tr>
-    <th colspan="2">TC Auth 1.1: Login Nutzer</td>
+    <th colspan="2">TC Auth 1.1: Login User</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
     <td>Auth1</td>
   </tr>
   <tr>
-    <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer (susi) ist ausgeloggt.</td>
+    <td><b>Precondition:</b></td>
+    <td>User (susi) is not logged in.</td>
   </tr>
   <tr>
-    <td><b>Aktion:</b></td>
+    <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>Der Nutzer gibt die URL http://localhost:8080/handle-login ein.</li>
-        <li>Die Login-Maske erscheint.</li>
-        <li>Der Nutzer gibt 'susi' und sein Nutzerpasswort 'passwd' ein und klickt Login.</li>
+        <li>The user types in the URL http://localhost:8080/handle-login.</li>
+        <li>The login-mask appears.</li>
+        <li>The user enters 'susi' and their password 'passwd' and clicks Login.</li>
       </ol>
     </td>
   </tr>
   <tr>
-    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td><b>Expected result:</b></td>
     <td>
       <ul>
-        <li>Der Nutzer ist angemeldet.</li>
-        <li>Der Nutzer sieht die Dashboardseite.</li>
+        <li>The user is logged in.</li>
+        <li>The user sees the dashboard.</li>
       </ul>
     </td>
   </tr>
   <tr>
-    <td><b>Beobachtete Abweichungen:</b></td>
+    <td><b>Observed Deviations:</b></td>
     <td></td>
   </tr>
   <tr>
@@ -95,33 +95,33 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC Auth 1.2: Login Nutzer (Falsches Passwort)</td>
+    <th colspan="2">TC Auth 1.2: Login User (wrong password)</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
     <td>Auth1</td>
   </tr>
   <tr>
-    <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer (susi) ist ausgeloggt.</td>
+    <td><b>Precondition:</b></td>
+    <td>The user (susi) is not logged in.</td>
   </tr>
   <tr>
-    <td><b>Aktion:</b></td>
+    <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>Der Nutzer gibt die URL http://localhost:8080/handle-login ein.</li>
-        <li>Die Login-Maske erscheint.</li>
-        <li>Der Nutzer gibt susi und ein falsches Nutzerpasswort ein und klickt Login.</li>
+        <li>The user types in the URL http://localhost:8080/handle-login.</li>
+        <li>The login-mask appears.</li>
+        <li>The user enters 'susi' and a wrong password and clicks Login.</li>
       </ol>
     </td>
   </tr>
   <tr>
-    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td><b>Expected Result:</b></td>
     <td>
       <ul>
-        <li>Der Nutzer ist nicht angemeldet.</li>
-        <li>Die Login-Maske wird weiterhin mit den Login Daten angezeigt.</li>
-        <li>Es erscheint eine Fehlermeldung "Login Error Unauthorized".</li>
+        <li>The user is not logged in.</li>
+        <li>The login-mask continues to be displayed.</li>
+        <li>An Error saying "Login Error Unauthorized" appears.</li>
       </ul>
     </td>
   </tr>
@@ -136,33 +136,33 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC Auth 1.3: Login gelöschter Nutzer</td>
+    <th colspan="2">TC Auth 1.3: Login deleted user</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
     <td>Auth1</td>
   </tr>
   <tr>
-    <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer (susi) ist ausgeloggt. Das Profil des Nutzers wurde von einem Administrator deaktiviert.</td>
+    <td><b>Precondition:</b></td>
+    <td>The User (susi) is logged out. The account of the user has been deactivated by an administrator.</td>
   </tr>
   <tr>
-    <td><b>Aktion:</b></td>
+    <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>Der Nutzer gibt die URL http://localhost:8080/handle-login ein.</li>
-        <li>Die Login-Maske erscheint.</li>
-        <li>Der Nutzer gibt die Logindaten eines gelöschten Nutzers ein und klickt Login.</li>
+        <li>The user types in the URL http://localhost:8080/handle-login.</li>
+        <li>The login-mask appears.</li>
+        <li>The user enters the login data of a deleted user and clicks Login.</li>
       </ol>
     </td>
   </tr>
   <tr>
-    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td><b>Expected Result:</b></td>
     <td>
       <ul>
-        <li>Der Nutzer ist nicht angemeldet.</li>
-        <li>Die Login-Maske wird weiterhin mit den Login-Daten angezeigt.</li>
-        <li>Es erscheint eine Fehlermeldung "Login Error Unauthorized".</li>
+        <li>The user is not logged in.</li>
+        <li>The login-mask continues to be displayed.</li>
+        <li>An Error saying "Login Error Unauthorized" appears.</li>
       </ul>
     </td>
   </tr>
@@ -177,33 +177,33 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC Auth 1.4: Erstmaliger Login</td>
+    <th colspan="2">TC Auth 1.4: First Login</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
     <td>Auth2</td>
   </tr>
   <tr>
-    <td><b>Ausgangszustand:</b></td>
-    <td>Der Nutzer besitzt keine gültigen Logindaten und hat sich zuvor noch nie in der Anwendung eingeloggt.</td>
+    <td><b>Precondition:</b></td>
+    <td>The user does not have valid login data and has never logged in to the application before.</td>
   </tr>
   <tr>
-    <td><b>Aktion:</b></td>
+    <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>Der Nutzer gibt die URL http://localhost:8080/handle-login ein.</li>
-        <li>Die Login-Maske erscheint.</li>
-        <li>Der Nutzer klickt auf 'Get started'.</li>
-        <li>TODO: Rest einfügen</li>
+        <li>The user types in http://localhost:8080.</li>
+        <li>The login-mask appears.</li>
+        <li>The user clicks on 'Get started'.</li>
+        <li>TODO: insert rest</li>
       </ol>
     </td>
   </tr>
   <tr>
-    <td><b>Erwarteter Ergebniszustand:</b></td>
+    <td><b>Expected result:</b></td>
     <td>
       <ul>
-        <li>Der Nutzer ist angemeldet.</li>
-        <li>Das Dashboard wird angezeigt.</li>
+        <li>The user is registered and logged in.</li>
+        <li>The Dashboard is displayed.</li>
       </ul>
     </td>
   </tr>
