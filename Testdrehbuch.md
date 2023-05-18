@@ -579,10 +579,9 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
  </table>
 
 ## 3.5 Testfälle Gardener functionallities
-
 <table>
   <tr>
-    <th colspan="2">TC admin functionalities 5.1: Change aggregation period</td>
+    <th colspan="2">TC Gardener functionalities 5.1: Change aggregation period</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -616,7 +615,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC admin functionalities 5.2: Adjust thresholds</td>
+    <th colspan="2">TC Gardener functionalities 5.2: Adjust thresholds</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -647,6 +646,74 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
  </table>
 
+<table>
+  <tr>
+    <th colspan="2">TC Gardener functionalities 5.3: Clear warnings</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Clear warnings on sensor station</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>Sensor values are outside the acceptable range for sensor station, sensor station gives audiovisual alert to inform people in the vicinity
+</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>Gardener sees warning in web application, goes to sensor station</li>
+        <li>Gardener sees/hears audio-visual alert</li>
+        <li>Gardener ensures that everything is in order (e.g. watering soil, ventilating the room, raising the blinds)</li>
+        <li>Gardener presses middle button on sensor station to clear the active warning</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>audiovisual alert shuts down, stays off</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+<table>
+  <tr>
+    <th colspan="2">TC Gardener functionalities 5.4: Delete images</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Delete images</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has gardener role, greenhouse is assigned to him</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>navigate to greenhouse in sidebar</li>
+        <li>click on greenhouse you want to edit</li>
+        <li>click on gallery</li>
+        <li>hover over photo you would like to delete</li>
+        <li>click on the delete icon</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>message "Success, photo deleted" is displayed</li>
+        <li>deleted photo is no longer visible in image gallery</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
 
 ## 3.6 Testfälle Visitor actions
 
