@@ -733,8 +733,8 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>visitor scans QR-code with phone</li>
-        <li>clicks to open link/website if necessary</li>
+        <li>visitor scans QR-code with phone (in our case just click greenhouse and then gallery)</li>
+        <li>click to open link </li>
       </ol>
     </td>
   </tr>
@@ -743,7 +743,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td>
       <ul>
         <li>visitor sees image gallery corresponding to plant</li>
-        <li>visitor can scroll throw pictures if wanted</li>
+        <li>visitor can scroll through pictures if wanted</li>
       </ul>
     </td>
   </tr>
@@ -759,13 +759,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
   <tr>
     <td><b>Precondition:</b></td>
-    <td>visitor scanned a QR code which was successfully parsed and directed the user to an image gallery</td>
+    <td>visitor scanned a QR code which was successfully parsed and directed the user to an image gallery (in our case use the link under admin home, generate QR code)</td>
   </tr>
   <tr>
     <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>clicks on button to upload photo</li>
+        <li>click on browse files</li>
         <li>visitor selects photo to upload</li>
         <li>visitor confirms</li>
       </ol>
