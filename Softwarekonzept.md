@@ -93,13 +93,6 @@ In the following, the actors in each use case are written in `code font` to dist
 - **Unsuccessful**: error message "Something went wrong while printing QR-Code, please try again.", changes are not saved in the database
 - **Involved classes**: User, SensorStation
 
-**Assign UUID to sensor station:**
-
-- **Precondition**: UserRole=ADMIN, person who approaches the sensor station is assumed to be an admin and not just a random user
-- **Process**: `admin` flips the dip switch, UUID is assigned automatically
-- **Success**: UUID is updated persistently in database
-- **Unsuccessful**: UUID is not saved in the database, error message "sensor station could not be initialized" is displayed on admin main page
-- **Involved classes**: SensorStation
 
 **View system logs:**
 
