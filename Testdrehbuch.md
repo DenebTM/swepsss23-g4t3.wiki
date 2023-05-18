@@ -12,12 +12,12 @@ Zu Testbeginn sind folgende Nutzer eingerichtet:
 Username | Rolle | Passwort
 --- | --- | ---  
 <b>admin</b> | ADMIN | passwd
-<b>susi</b> | GARDENER | passwd
-<b>max</b> | USER | passwd
 <b>elvis</b> | ADMIN | passwd
+<b>susi</b> | GARDENER | passwd
 <b>hans</b> | GARDENER | passwd
 <b>peter</b> | GARDENER | passwd
 <b>franz</b> | GARDENER | passwd
+<b>max</b> | USER | passwd
 
 Initialer Testdatenbestand: (Beispiele)
 - Nutzerdaten (siehe oben), einschließlich weiterer Daten (Vor- und Nachname, Erstellungsdatum, E-Mail-Addresse)
