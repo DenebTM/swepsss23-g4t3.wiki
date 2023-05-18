@@ -1,4 +1,4 @@
-<sub><b>Hinweis:</b> Diese Page versteht sich als Guidelione und dient der Strukturierung des Testdrehbuchs und zugehörigen Testprotokolls. Diese Page definiert die TEstdurchführung für die Integrationstests (und ist ein Vorschlag für die Abnahmetests). Zielgruppe sind die Verantwortlichen für die Durchführung der Integrationstests. Dieses Dokument kann durch Ergänzung der Abschnitte 3 und 4 auch als Testprotokoll verwendet werden.</sub>
+<sub><b>Hinweis:</b> Diese Page versteht sich als Guideline und dient der Strukturierung des Testdrehbuchs und zugehörigen Testprotokolls. Diese Page definiert die Testdurchführung für die Integrationstests (und ist ein Vorschlag für die Abnahmetests). Zielgruppe sind die Verantwortlichen für die Durchführung der Integrationstests. Dieses Dokument kann durch Ergänzung der Abschnitte 3 und 4 auch als Testprotokoll verwendet werden.</sub>
 
 [[_TOC_]]
 
