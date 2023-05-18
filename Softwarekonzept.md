@@ -104,12 +104,12 @@ In the following, the actors in each use case are written in `code font` to dist
 
 ### Actor: Gardener
 
-**Change transmission intervals:**
+**Change aggregation period:**
 
 - **Precondition**: UserRole=GARDENER, `sensor station` is assigned to `gardener`
-- **Process**: `gardener` selects `sensor station`, clicks edit transmission interval, types in the new transmission interval, and confirms
+- **Process**: `gardener` selects `sensor station`, clicks edit aggregation period, types in the new time, and confirms
 - **Success**: message "Updated successfully" is displayed. From the moment of update, the AP start sending data at the new interval
-- **Unsuccessful**: error message "Something went wrong while editing the transmission interval, please try again."
+- **Unsuccessful**: error message "Something went wrong while editing the aggregation period, please try again."
 - **Involved classes**: User, AccessPoint, SensorStation
 
 **Adjust thresholds:**
