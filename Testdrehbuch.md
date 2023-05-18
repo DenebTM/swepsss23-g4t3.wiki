@@ -55,7 +55,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 ## 3.1 Testfälle Login
 <table>
   <tr>
-    <th colspan="2">TC Auth1.1: Login Nutzer</td>
+    <th colspan="2">TC Auth 1.1: Login Nutzer</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -95,7 +95,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC Auth1.2: Login Nutzer (Falsches Passwort)</td>
+    <th colspan="2">TC Auth 1.2: Login Nutzer (Falsches Passwort)</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -136,7 +136,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC Auth1.3: Login gelöschter Nutzer</td>
+    <th colspan="2">TC Auth 1.3: Login gelöschter Nutzer</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -177,7 +177,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC Auth1.4: Erstmaliger Login</td>
+    <th colspan="2">TC Auth 1.4: Erstmaliger Login</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -616,7 +616,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TCVisitor 6.2: Upload photos</td>
+    <th colspan="2">TC Visitor 6.2: Upload photos</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -651,7 +651,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
     <tr>
-      <th colspan="2">TC AP7.1: Pair with web server</td>
+      <th colspan="2">TC AP 7.1: Pair with web server</td>
     </tr>
     <tr>
       <td><b>Use Case:</b></td>
@@ -696,7 +696,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
     <tr>
-      <th colspan="2">TC AP7.2: Pair with multiple sensor stations (Arduinos)</td>
+      <th colspan="2">TC AP 7.2: Pair with multiple sensor stations (Arduinos)</td>
     </tr>
     <tr>
       <td><b>Use Case:</b></td>
@@ -741,7 +741,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
     <tr>
-      <th colspan="2">TC AP7.3: Detect if sensor goes down</td>
+      <th colspan="2">TC AP 7.3: Detect if sensor goes down</td>
     </tr>
     <tr>
       <td><b>Use Case:</b></td>
@@ -779,7 +779,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
     <tr>
-      <th colspan="2">TC AP7.4: Send sensor data to backend</td>
+      <th colspan="2">TC AP 7.4: Send sensor data to backend</td>
     </tr>    
     <tr>
       <td><b>Use Case:</b></td>
@@ -812,7 +812,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
     <tr>
-      <th colspan="2">TC AP7.4: Create log file</td>
+      <th colspan="2">TC AP 7.4: Create log file</td>
     </tr>
     <tr>
       <td><b>Use Case:</b></td>
