@@ -1,4 +1,4 @@
-_current sum = 98.0h_
+_current sum = 102.0h_
 
 ### Sprint 1
 <table>
@@ -340,7 +340,7 @@ _sum = 7.0h_
   </tr>
 <table>
 
-_sum = 15.0h_
+_sum = 19.0h_
 
 ## Zukünftige PS Einheiten
 <table>
