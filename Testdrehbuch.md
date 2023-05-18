@@ -741,6 +741,70 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     </tr>
   </table>
 
+<table>
+    <tr>
+      <th colspan="2">TC AP7.4: Send sensor data to backend</td>
+    </tr>    
+    <tr>
+      <td><b>Use Case:</b></td>
+      <td>Send sensor data to backend</td>
+    </tr>
+    <tr>
+      <td><b>Precondition:</b></td>
+      <td>The system is running, Bluetooth Low Energy (BLE) is active, and the sensor station (Arduinos) is powered on. The access-point is connected to the web server and the sensor station.</td>
+    </tr>
+    <tr>
+      <td><b>Action:</b></td>
+      <td>
+        <ol>
+            <li>The access-point is connected to a sensor station, and it has received values.</li>
+            <li>After the aggregation period, the values are collected and sent to the web server.</li>
+            <li>The web page retrieves the values and displays them.</li>
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Expected outcome:</b></td>
+      <td>
+        <ul>
+          <li>The sensor data is successfully sent to the backend.</li>
+          <li>The web page displays the received sensor values.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+<table>
+    <tr>
+      <th colspan="2">TC AP7.4: Create log file</td>
+    </tr>
+    <tr>
+      <td><b>Use Case:</b></td>
+      <td>Create log file</td>
+    </tr>
+    <tr>
+      <td><b>Precondition:</b></td>
+      <td>The access-point is running.</td>
+    </tr>
+    <tr>
+      <td><b>Action:</b></td>
+      <td>
+        <ol>
+            <li>On startup of the access-point, the Python script will execute.</li>
+            <li>If the 'audit.log' file does not already exist, it will be created.</li>
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Expected outcome:</b></td>
+      <td>
+        <ul>
+          <li>An 'audit.log' file is created for logging purposes.</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
 ## 3.8 Testfälle SensorStation
 
 ## 3.9 Weiter nichtfunktionale Testfälle
