@@ -3,7 +3,7 @@
 # 1. Ergebnis
 > Fassen Sie das Ergebnis Ihres Systemtests zusammen - wann wurde der Test mit wie vielen Testfällen durchgeführt, wie viele Fehler wurden in welcher Kritikalität gefunden?
 
-# 2. Funtkionalität
+# 2. Funktionalität
 > - Welche Überdeckung weisen Ihre Testfälle auf? Setzen Sie dazu Ihre Testfälle mit den Use Cases in Beziehung.
 > - Sind Schnittstellen zu anderen Systemen mit Testfällen abgedeckt? Ergebnis?
 
