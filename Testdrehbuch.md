@@ -843,6 +843,85 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 ## 3.8 Testfälle SensorStation
 
+Apologies for the confusion. Here are the use cases formatted in HTML:
+
+<table>
+    <tr>
+        <th colspan="2">TC SS 8.1: Search for an access point to pair with</th>
+    </tr>
+    <tr>
+        <td><b>Use case:</b></td>
+        <td>Search for an access point to pair with (via BLE) when a button is pressed</td>
+    </tr>
+    <tr>
+        <td><b>Precondition:</b></td>
+        <td>Sensor station is running. Access point is connected and status is 'SEARCHING' and its to sensor station and web server</td>
+    </tr>
+    <tr>
+        <td><b>Process:</b></td>
+        <td>
+            <ol>
+            <li>Outer right button is pressed to enter pairing mode</li>
+            <li>The light of the sensor station will start blinking blue</li>
+            <li>The sensor station will be sent to the web server and will be displayed</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td><b>Success:</b></td>
+        <td>Sensor station is displayed on the web page</td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <th colspan="2">TC SS 8.2: Transmit data to paired access point</th>
+    </tr>
+    <tr>
+        <td><b>Precondition:</b></td>
+        <td>Sensor station is running and connected to access-point and the access point is connected to the web server</td>
+    </tr>
+    <tr>
+        <td><b>Process:</b></td>
+        <td>
+            <ol>
+            <li>Sensor station is connected to the access point</li>
+            <li>Sensor station sends data to access point via BLE</li>
+            <li>Access point gathers data accumulates it and sends it to the web server</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td><b>Success:</b></td>
+        <td>Data is transferred and saved in the access point and displayed on the web page</td>
+    </tr>
+</table>
+
+
+<table>
+    <tr>
+        <th colspan="2">TC SS 8.3: Audio-visual alerts for sensor warnings and pairing success/error</th>
+    </tr>
+    <tr>
+        <td><b>Precondition:</b></td>
+        <td>Either sensor values above/below threshold over a certain period or pairing success/error</td>
+    </tr>
+    <tr>
+        <td><b>Process:</b></td>
+        <td>
+            <ol>
+                    <li>Sensor station gets notified to send audio-visual alert</li>
+                    <li>Sensor station starts blinking specified in wiki which color code is which sensor</li>
+            </ol>
+        </td>
+    </tr>
+    <tr>
+        <td><b>Success:</b></td>
+        <td>Visual (LED) or auditory (speaker) signals are emitted by sensor station to signal an alert</td>
+    </tr>
+
+</table>
+
 ## 3.9 Weiter nichtfunktionale Testfälle
 > Führen Sie in diesem Abschnitt weitere Testfälle zur nachvollziehbaren und reproduzierbaren Überprüfung relevanter nichtfunktionaler ANforderungen an. Diese sind z.B.:
 > - Tests zu Antwortzeiten
