@@ -580,6 +580,74 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 ## 3.5 Testfälle Gardener functionallities
 
+<table>
+  <tr>
+    <th colspan="2">TC admin functionalities 5.1: Change aggregation period</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Change aggregation period</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has gardener role, greenhouse is assigned to him</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>navigate to my greenhouse in sidebar</li>
+        <li>click on greenhouse you want to edit</li>
+        <li>click on edit button on the right, and scroll to the end of the table</li>
+        <li>either use the little arrows or type in the aggregation period in seconds</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>aggregation period is adjusted</li>
+        <li>from the moment of update, the AP starts sending data at the new interval</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+<table>
+  <tr>
+    <th colspan="2">TC admin functionalities 5.2: Adjust thresholds</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Adjust thresholds</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has gardener role, greenhouse is assigned to him</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>navigate to my greenhouse in sidebar</li>
+        <li>click on greenhouse you want to edit</li>
+        <li>click on edit button on the right, in the line of sensor values you want to edit</li>
+        <li>either use the slider or the little arrows or type in the new min/maxs</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>thresholds are adjusted</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+
 ## 3.6 Testfälle Visitor actions
 
 <table>
