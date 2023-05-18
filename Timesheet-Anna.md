@@ -330,13 +330,13 @@ _sum = 7.0h_
     <td>17.05.2023</td>
     <td>4:00</td>
     <td>reviewing+documentation</td>
-    <td>reviewing !134, !143, !146, !150, writing testcases in wiki</td>
+    <td>reviewing !134, !146, !150, writing testcases in wiki</td>
   </tr>
   <tr>
     <td>18.05.2023</td>
     <td>4:00</td>
     <td>teammeeting</td>
-    <td>discussing a lot of bugs that need to be fixed, some reviewing of MR !153, !155 and finishing #138</td>
+    <td>discussing a lot of bugs that need to be fixed, some reviewing of MR !143, !153, !155 and finishing #138</td>
   </tr>
 <table>
 
