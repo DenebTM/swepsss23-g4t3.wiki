@@ -69,7 +69,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>The user types in the URL http://localhost:8080/handle-login.</li>
+        <li>The user types in the URL localhost:8080.</li>
         <li>The login-mask appears.</li>
         <li>The user enters 'susi' and their password 'passwd' and clicks Login.</li>
       </ol>
@@ -109,7 +109,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>The user types in the URL http://localhost:8080/handle-login.</li>
+        <li>The user types in the URL localhost:8080.</li>
         <li>The login-mask appears.</li>
         <li>The user enters 'susi' and a wrong password and clicks Login.</li>
       </ol>
@@ -150,7 +150,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>The user types in the URL http://localhost:8080/handle-login.</li>
+        <li>The user types in the URL localhost:8080.</li>
         <li>The login-mask appears.</li>
         <li>The user enters the login data of a deleted user and clicks Login.</li>
       </ol>
@@ -191,7 +191,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td><b>Action:</b></td>
     <td>
       <ol>
-        <li>The user types in http://localhost:8080.</li>
+        <li>The user types in localhost:8080.</li>
         <li>The login-mask appears.</li>
         <li>The user clicks on 'Get started'.</li>
         <li>TODO: insert rest</li>
