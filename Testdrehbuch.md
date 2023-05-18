@@ -449,7 +449,43 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC admin functionalities 4.4: Assign gardeners</td>
+    <th colspan="2">TC admin functionalities 4.1: Adding new greenhouse to access point</td>
+  </tr>
+  <tr>
+    <td><b>Use Case:</b></td>
+    <td>Start search for sensor stations on access point and Link access point to sensor station</td>
+  </tr>
+  <tr>
+    <td><b>Precondition:</b></td>
+    <td>User has admin role</td>
+  </tr>
+  <tr>
+    <td><b>Action:</b></td>
+    <td>
+      <ol>
+        <li>navigate to access points in sidebar</li>
+        <li>click on symbol with the flower and the + sign</li>
+        <li>pop up appears, access point is already chosen</li>
+        <li>(maybe wait 5 sec) choose sensor station you want to add</li>
+        <li>click confirm button</li>
+      </ol>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Expected result:</b></td>
+    <td>
+      <ul>
+        <li>message "successfully added sensor station" is displayed</li>
+        <li>the added greenhouse is now visible on all views</li>
+      </ul>
+    </td>
+  </tr>
+ </table>
+
+
+<table>
+  <tr>
+    <th colspan="2">TC admin functionalities 4.2: Assign gardeners</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -482,7 +518,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC admin functionalities 4.5: View logs</td>
+    <th colspan="2">TC admin functionalities 4.3: View logs</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
@@ -512,7 +548,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
 
 <table>
   <tr>
-    <th colspan="2">TC admin functionalities 4.6: Generate QR-Code</td>
+    <th colspan="2">TC admin functionalities 4.4: Generate QR-Code</td>
   </tr>
   <tr>
     <td><b>Use Case:</b></td>
