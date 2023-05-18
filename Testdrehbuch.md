@@ -658,6 +658,51 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     </tr>
   </table>
 
+<table>
+    <tr>
+      <th colspan="2">TC AP7.2: Pair with multiple sensor stations (Arduinos)</td>
+    </tr>
+    <tr>
+      <td><b>Use Case:</b></td>
+      <td>Pair with multiple sensor stations (Arduinos)</td>
+    </tr>
+    <tr>
+      <td><b>Precondition:</b></td>
+      <td>The system is running, Bluetooth Low Energy (BLE) is active, and the sensor stations (Arduinos) are powered on and ready and the access-point is connected to the web server.</td>
+    </tr>
+    <tr>
+      <td><b>Action:</b></td>
+      <td>
+        <ol>
+            <li>The admin sets the status of an access-point into ‘SEARCHING’.</li>
+            <li>The access point discovers multiple sensor stations within range.</li>
+            <li>The access point retrieves information about each available sensor station.</li>
+            <li>The access point sends the list of available sensor stations to the backend server.</li>
+            <li>After that the access-point has available sensorstations which can be assigned to him on the web-page.</li>
+            <li>The access point establishes a connection with the chosen sensor station.</li>
+            <li>The access point stores information about the connected sensor station in its database.</li>
+            <li>The access point sends back the connection success back to the web server.</li>
+            <li>Any existing connections to other sensor stations remain unaffected.</li>        </ol>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Expected outcome:</b></td>
+      <td>
+        <ul>
+          <li>Sensor stations are found and displayed on frontend.</li>
+          <li>Sensor stations are connected to the access point and start collecting data</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><b>Beobachtete Abweichungen:</b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+    </tr>
+  </table>
+
 
 ## 3.8 Testfälle SensorStation
 
