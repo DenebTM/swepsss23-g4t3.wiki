@@ -9,15 +9,15 @@
 ## 1.1 Testdaten
 Zu Testbeginn sind folgende Nutzer eingerichtet:
 
-Username | Rolle | Passwort (verschlüsselt)
+Username | Rolle | Passwort
 --- | --- | ---  
-<b>admin</b> | ADMIN | $2a$12$7EtEJP.p94px6dTVNvMPeOK61pgCNyqcA8X9uetAyR6ohgCmGOcXi
-<b>susi</b> | GARDENER | $2a$12$maZ21vfYESvLGjKiyuYXBOREyo2w.y61hc1NSC6BIBGJKMYFywvla
-<b>max</b> | USER | $2a$12$5111Zqs2OXpalPoUfWdbhO3nGJGBc9/tsWtGGrTYkgOn8znsemlUS
-<b>elvis</b> | ADMIN | $2a$12$qxzS0FvYminkczt76S813OvrmYMpfRh/OcmRi2Qh9AlpUbv6aRiiO
-<b>hans</b> | GARDENER | $2a$12$mUtI13l8bq9vZ0Ogme7gqO0ZaP7mfyw4OY6/./jWBkeyv6sQCW2FK
-<b>peter</b> | GARDENER | $2a$12$IQmnsgEXkQ8XxqIPQqdBqOS/T/4wi3P8iMkc56fhPVZQpqaJ5UVQC
-<b>franz</b> | GARDENER | $2a$12$fWwsyvehfVMvcvegf2qMe.pmE5I/bnpJOn063Za9j5bXnldx5g33q
+<b>admin</b> | ADMIN | passwd
+<b>susi</b> | GARDENER | passwd
+<b>max</b> | USER | passwd
+<b>elvis</b> | ADMIN | passwd
+<b>hans</b> | GARDENER | passwd
+<b>peter</b> | GARDENER | passwd
+<b>franz</b> | GARDENER | passwd
 
 Initialer Testdatenbestand: (Beispiele)
 - Nutzerdaten (siehe oben), einschließlich weiterer Daten (Vor- und Nachname, Erstellungsdatum, E-Mail-Addresse)
