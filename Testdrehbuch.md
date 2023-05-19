@@ -175,47 +175,6 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
   </tr>
 </table>
 
-<table>
-  <tr>
-    <th colspan="2">TC Auth 1.4: First Login</td>
-  </tr>
-  <tr>
-    <td><b>Use Case:</b></td>
-    <td>Auth2</td>
-  </tr>
-  <tr>
-    <td><b>Precondition:</b></td>
-    <td>The user does not have valid login data and has never logged in to the application before.</td>
-  </tr>
-  <tr>
-    <td><b>Action:</b></td>
-    <td>
-      <ol>
-        <li>The user types in localhost:8080.</li>
-        <li>The login-mask appears.</li>
-        <li>The user clicks on 'Get started'.</li>
-        <li>TODO: insert rest</li>
-      </ol>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Expected result:</b></td>
-    <td>
-      <ul>
-        <li>The user is registered and logged in.</li>
-        <li>The Dashboard is displayed.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Beobachtete Abweichungen:</b></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
-  </tr>
-</table>
-
 ## 3.2 Testfälle Viewing data
 
 <table>
