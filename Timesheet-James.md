@@ -85,7 +85,7 @@
 | 16.05.23 | 04:45 | Frontend Implementation | Team meeting (1h), began integrating live photo upload (!143), and improved frontend loading states (!144), table styles (!145), and error handling (!146) |
 | 17.05.23 | 03:30 | Frontend Implementation | Reviewed !147 and !148, added logs page to frontend (!149), and more work on photo upload (!143) |
 | 18.05.23 | 11:30| Frontend Implementation | Team meeting (5.5h) and work at home (6h) - finished !143, !154, !156, !158, !160, !162, !163, !165 and reviewed !157, !164, !168, and !167  |
-| 19.05.23 | ??:00 | Frontend Implementation | Frontend UI improvements (!166, !170, !171, !172), improved table filtering (!173), and reviewed !169 |
+| 19.05.23 | 04:15 | Frontend Implementation | Frontend UI improvements (!166, !170, !171, !172), improved table filtering (!173), and reviewed !169 |
 
 ## Sprint 8
 
