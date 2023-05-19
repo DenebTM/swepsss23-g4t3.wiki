@@ -1,4 +1,4 @@
-**Running total**: 191h30min (Sprints 1-6)
+**Running total**: 231h45min (Sprints 1-7)
 
 [TOC]
 
@@ -74,6 +74,8 @@
 
 
 ## Sprint 7
+
+**Sprint Total**: 40h15min
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
