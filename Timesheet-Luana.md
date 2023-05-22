@@ -443,4 +443,10 @@
     <td>Implementation</td>
     <td>Bilder Download</td>
 </tr>
+<tr>
+    <td>18.05.2023</td>
+    <td>8:00</td>
+    <td>Implementation</td>
+    <td>Bilder Download bugfixing, bilder upload bugfixing und letzte kleinere Probleme behoben</td>
+</tr>
 <table>
