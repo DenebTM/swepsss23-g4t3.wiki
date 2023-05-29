@@ -96,7 +96,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -143,7 +143,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -191,7 +191,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -238,7 +238,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -283,7 +283,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -329,7 +329,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -376,7 +376,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -418,14 +418,14 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>It was not possible for me to change the password. I dont know if that was intended.</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
 - [ ] cosmetic discrepancies
-- [ ] medium discrepancies
+- [x] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
 
@@ -469,7 +469,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -510,7 +510,7 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td>
+    <td>Couldn't filter for locations
  </td>
   </tr>
   <tr><td></td>
@@ -518,7 +518,7 @@ The test cases described here fully cover the use cases listed in the concept de
 
 - [ ] OK
 - [ ] cosmetic discrepancies
-- [ ] medium discrepancies
+- [x] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
 
@@ -563,7 +563,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -608,7 +608,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -654,7 +654,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -688,7 +688,7 @@ The test cases described here fully cover the use cases listed in the concept de
     <td><b>Expected result state: </b></td>
     <td>
       <ul>
-        <li>The plant is no more visible in "plan catalogue" for the logged-in user and is added to "followed plants" in dashboard</li>
+        <li>The plant is no more visible in "plant catalogue" for the logged-in user and is added to "followed plants" in dashboard</li>
       </ul>
     </td>
   </tr>
@@ -699,7 +699,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -744,7 +744,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -791,7 +791,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -837,7 +837,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1112,13 +1112,13 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>It kind of froze when i approved the picture</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
-- [ ] cosmetic discrepancies
+- [x] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
@@ -1158,13 +1158,13 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>Again freezing the page.  But a reload fixes it</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
-- [ ] cosmetic discrepancies
+- [x] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
@@ -1209,7 +1209,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1256,7 +1256,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1303,7 +1303,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1349,7 +1349,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1395,7 +1395,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1488,7 +1488,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1535,7 +1535,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1577,14 +1577,14 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>The changes didnt stay saved. at least the plant name didnt</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
 - [ ] cosmetic discrepancies
-- [ ] medium discrepancies
+- [x] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
 
@@ -1631,7 +1631,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1677,7 +1677,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1719,13 +1719,13 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>Somehow  the field to delete spawns behind the settings</td>
   </tr>
   <tr><td></td>
     <td>
 
-- [ ] OK
-- [ ] cosmetic discrepancies
+- [] OK
+- [x] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
@@ -1770,7 +1770,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1816,7 +1816,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1862,14 +1862,14 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>As you stated it wont work on the webserver now as you dont have a config yaml downloader for now</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
 - [ ] cosmetic discrepancies
-- [ ] medium discrepancies
+- [x] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
 
@@ -1915,7 +1915,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -1963,7 +1963,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [x] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2006,13 +2006,13 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>It doesnt exit the loading loop so i had to refresh the page</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
-- [ ] cosmetic discrepancies
+- [x] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
