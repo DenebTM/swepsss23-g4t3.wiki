@@ -2058,7 +2058,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2099,12 +2099,12 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>this test case is twice, same as 4.13</td>
   </tr>
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2149,7 +2149,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2191,13 +2191,13 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>It should not be possible to create an user with an already existing username. And also check if password is only a white space.</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
-- [ ] cosmetic discrepancies
+- [X] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
@@ -2244,7 +2244,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2291,7 +2291,7 @@ The test cases described here fully cover the use cases listed in the concept de
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2334,7 +2334,7 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>When clicking and confirming the deletion of an existing user, he is still in the list of users, so not deleted.</td>
   </tr>
   <tr><td></td>
     <td>
@@ -2342,7 +2342,7 @@ The test cases described here fully cover the use cases listed in the concept de
 - [ ] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
-- [ ] major discrepancies
+- [X] major discrepancies
 - [ ] System unusable
 
 </td>
@@ -2382,13 +2382,13 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
   <tr>
     <td><b>Observed discrepancies: </b></td>
-    <td></td>
+    <td>Viewing logs works, but there is a log `success` displayed for deleting an user wich was not successful.</td>
   </tr>
   <tr><td></td>
     <td>
 
 - [ ] OK
-- [ ] cosmetic discrepancies
+- [X] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
 - [ ] System unusable
