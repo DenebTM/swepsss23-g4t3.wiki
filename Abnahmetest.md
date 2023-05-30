@@ -4,6 +4,18 @@
 > Describe your approach to the acceptance test (e.g., in terms of adoption of the system and test script from the development team, number of test cases, test data).
 > Summarize the result of your system test, addressing strengths and weaknesses of the system.
 
+Our approach to the acceptance test was by working with the development team to clear all low level misunderstandings and get a better overview of the system. This allowed us to test the important stuff of the system as we didn't have to waste a lot of time with set-up etc.
+
+The test script consisted of a good number of test cases, addressing the most important scenarios. The team gave us plenty of test data and even a server version of their system for an even easier approach to test the whole thing. 
+
+During the system test, we observed several notable strengths of the system. The user interface for example was incredibly good. It had a high level of usability and aesthetic appeal. The team clearly put in a lot of effort with the creation of a frontend that provided users with a seamless and enjoyable experience. The UI also had a few quality-of-life features, like for example dark-mode, enhancing the overall usability and convenience for users.
+
+However, in the software department of the Raspberry Pi, we encountered some minor issues. While these issues did not break the system, they did highlight areas where improvements could be made. It is worth noting that these weaknesses did not overshadow the system's overall performance or functionality. With minor refinements and bug fixes, the system's software components can be further strengthened and optimized.
+
+However, one of the few issues we had was with the software of the access-point, which had some minor bugs. While these don't break the system, they did highlight an area for improvement. But it's important to notice that this did not overshadow the overall performance. I also think those are minor bugs that should be easy to fix.
+
+In summary, the system demonstrated exceptional UI design and a focus on user experience, with numerous quality-of-life features. The software department of the Raspberry Pi presented some minor issues that can be addressed with further improvements. Overall, the team's dedication to creating a strong frontend experience was evident, ensuring a system that is both visually appealing and user-friendly.
+
 # 2. Functionality
 > Check at least the following aspects:
 > - Are all promised functionalities (vlg. software concept) implemented?
@@ -16,11 +28,23 @@
 > - Does your system react stably to erroneous and attacking inputs?
 > - Is it ensured that deleted/inactive user accounts, access points and sensor stations have no effect on past reporting periods?
 
+The system seems pretty stable. It didnt crash when I restarted the connected access-point and faulty values. It was a bit hard to test as I [REDACTED-2] couldnt establish a connection between sensorstation and backend. But that was probably because I made a mistake as the other group showed me that it works on their end. So it was probably a mistake with how i set up the sensorstation or something. And because of this it was also not possible for me to test if a sensor station automatically re-establishes a connection after an access-point was down.
+
+Also another problem that was kinda weird behaviour was that if an access-point got disabled, it continued to send at least log files. As I couldnt establish a connection to a sensorstation, it was not possible for me to test if it also sends sensor data but that is something that you would have to check.
+
+But yeah overall it seems like a fine and mostly stable system.
+
 # 4. Usability
 > Check to what extent the overall concept of the system meets the needs of the addressed target group.
 
+The needs of the addressed target group are effectively met by the system due to its small and lightweight design, stable performance, excellent user interface (UI), and ease of use. It gives the people exactly what they want and need i think. Especially with the few small features like giving the plant a name etc seems very good and exactly what the "gardeners" would need i think. Also the administrative site isnt to complicated and in my opinion very easy to handle.
+
 # 5. Test script
 > Evaluate the test script (=list of test cases) provided by the development team with regard to test coverage and reusability.
+
+The test script was well-constructed and had a pretty solid amount of test cases. It covered almost every aspect, at least of those that make sense to test.
+The script was well structured and clear as one always knew with, for example, which account you need to be logged in for the test.
+Also the instructions were very clear even though sometimes there were wrong words in the instruction which were called differently in the frontend itself which confused me a little bit.
 
 classified according to the following classifications:
 - <b>OK</b>: No discrepancies found.
