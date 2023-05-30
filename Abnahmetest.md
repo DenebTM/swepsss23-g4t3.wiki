@@ -1,53 +1,28 @@
-<sub><b>Note:</b>This page is intended as a guideline and is used to structure the test script and associated test protocol. This page defines the test execution for the integration tests (and is a suggestion for the acceptance tests). The target group are the persons responsible for the execution of the integration tests. </sub>
+<sub><b>Note:</b> This document is intended as a guideline and serves to structure the acceptance report. Please record the observations, criticisms, and suggestions for improvement summarized in this report in an understandable and constructive manner. The development team must comment on your report in writing and make changes to the system as necessary. If necessary, support your report with screenshots.</sub>
 
-[[_TOC_]]
+# 1. Result
+> Describe your approach to the acceptance test (e.g., in terms of adoption of the system and test script from the development team, number of test cases, test data).
+> Summarize the result of your system test, addressing strengths and weaknesses of the system.
 
-# 1. Test preparation
-> Two versions are given: one is the sever version and the other is the local version. 
-> The server version can be found at [http://srh-softwaresolutions.com](http://srh-softwaresolutions.com) and can be used to test the functionality of the webapp without any further setup to be done.
-> The local version will have to be set-up before being used.
+# 2. Functionality
+> Check at least the following aspects:
+> - Are all promised functionalities (vlg. software concept) implemented?
+> - Does the data exchange with other systems work?
 
-## 1.1 Test data
-At the beginning of the test the following users are set up:
+# 3. Performance, fault tolerance and stability
+> Check at least the following aspects:
+> - Is the response behavior of the system within the agreed limits?
+> - Does the system react appropriately to error conditions (e.g. restart of the access point, short-term failure of communication between mini-computer and central backend (etc.)?
+> - Does your system react stably to erroneous and attacking inputs?
+> - Is it ensured that deleted/inactive user accounts, access points and sensor stations have no effect on past reporting periods?
 
-### Test data for [server version](http://srh-softwaresolutions.com)
+# 4. Usability
+> Check to what extent the overall concept of the system meets the needs of the addressed target group.
 
-User/Password | Role
---- |-------
-<b>UserTesterAccount1/test</b> | User  
-<b>UserTesterAccount2/test</b> | User  
-<b>UserTesterAccount3/test</b> | User   
-<b>GardenerTesterAccount1/test</b> | Gardener 
-<b>GardenerTesterAccount2/test</b> | Gardener 
-<b>GardenerTesterAccount3/test</b> | Gardener 
-<b>AdminTesterAccount/test</b> | Admin
+# 5. Test script
+> Evaluate the test script (=list of test cases) provided by the development team with regard to test coverage and reusability.
 
-### Test data for local version
-
-User/Password | Role
---- |-------
-<b>Max/passwd</b> | User  
-<b>Susi/passwd</b> | Gardener  
-<b>admin/passwd</b> | Admin
-
-> <sub><ins>Note:</ins>By loggin with an admin account, is possible to create more users, in case they are needed for testing</sub>
-
-- Create mysql database with the properties given in /main/resources/application.properties
-- This includes the database URL and also the username and password that needs to be used
-- After successfully creating the database, insert data.sql (which ca be found in the same directory as application.properties) into the database
-- The local version is now ready and available at [localhost:8080](http://localhost:8080)
-
-# 2. Test protocol
-
-- Test date: <sub>(when was tested? period if applicable)</sub>
-- Tester: <sub>(who tested)</sub>
-- Tested version: <sub>(e.g. GIT Tag)</sub>
-- Test entry criteria met: yes/no according to <sub>(reference to developer email, maven test protocol, ...)</sub>
-- Test environment: <sub>(e.g. application locally on own computer, database on server)</sub>
-
-# 3. Test cases
-
-The test cases described here fully cover the use cases listed in the concept description. Additional test cases were added to check general functional requirements. Deviations from the expected result states were documented as part of the test performed (cf. Section 2, Test protocol) and classified according to the following classifications.
+classified according to the following classifications:
 - <b>OK</b>: No discrepancies found.
 - <b>Cosmetic discrepancies</b>: Minor layout issues: e.g., line breaks in TExt awkward, texts for buttons too long, etc.
 - <b>Medium discrepancies</b>: Functionality is basically present, but can only be used in a limited way, e.g. some expected entries in a dropdown list are missing, data changes are only visible after closing and reopening a dialog, etc.
@@ -2766,15 +2741,8 @@ The test cases described here fully cover the use cases listed in the concept de
   </tr>
 </table>
 
+# 6. Further anomalies
+> List further anomalies or make concrete suggestions for improvement.
 
-## 3.3 Further non-functional test cases
-> In this section, list further test cases for traceable and reproducible verification of relevant non-functional AN requirements. These are e.g:
-> - Tests on response times
-> - Consistency of the user interface
-> - Stability tests
-# 4. Appendix
-## 4.1 Glossary
-## 4.2 Referenced documents
-<ul>
-  <li>Software concept (version, date)</li>
-</ul>
+# 7. Tabular list of detected defects
+> Add a short tabular list of all detected defects (incl. classification).
