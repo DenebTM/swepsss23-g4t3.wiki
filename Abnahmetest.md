@@ -2746,7 +2746,7 @@ classified according to the following classifications:
 
 # 7. Tabular list of detected defects
 > Add a short tabular list of all detected defects (incl. classification).
-| Test Case                                            | Classification         | Description                                                                                          |
+| Test Case                                            | Classification         | Description |                                                                         
 |------------------------------------------------------|------------------------|------------------------------------------------------------------------------------------------------|
 | Edit own details                                     | Medium discrepancies   | It was not possible for me to change the password. I don't know if that was intended.               |
 | Filter objects in a list                             | Medium discrepancies   | Couldn't filter for locations                                                                       |
@@ -2754,7 +2754,6 @@ classified according to the following classifications:
 | Edit sensor station                                  | Medium discrepancies   | The changes didn't stay saved. At least the plant name didn't                                       |
 | Create access point                                  | Medium discrepancies   | As you stated it won't work on the webserver now as you don't have a config YAML downloader for now |
 | Pair sensor station to access point (from sensor station management page) | Cosmetic discrepancies | It doesn't exit the loading loop, so I had to refresh the page                                      |
-| Create user                                          | Cosmetic discrepancies | It should not be possible to create a user with an already existing username.                        |
-|                                                      |                        | Also, check if the password is only whitespace.                                                      |
+| Create user                                          | Cosmetic discrepancies | It should not be possible to create a user with an already existing username. Also, check if the password is only whitespace.|                                               
 | Delete user                                          | Major discrepancies    | When clicking and confirming the deletion of an existing user, they still appear in the user list.   |
 | View all log entries                                 | Cosmetic discrepancies | Viewing logs works, but there is a log `success` displayed for deleting a user which was not successful. |
