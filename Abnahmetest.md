@@ -21,6 +21,10 @@ In summary, the system demonstrated exceptional UI design and a focus on user ex
 > - Are all promised functionalities (vlg. software concept) implemented?
 > - Does the data exchange with other systems work?
 
+The system offers different levels of functionality based on user roles. Administrators have comprehensive control over the application, including managing entities (users, sensor stations, access points, etc.) and assigning them to each other. Users have limited access and can browse the plant catalogue, view approved plant images in the gallery, and see the latest measurements. They can also follow plants, which will be displayed on their dashboard. Guests, who don't need an account, can scan QR codes displayed on greenhouses to upload plant pictures or view the plant gallery on a dedicated webpage.
+
+Overall, the system successfully meets all the needs of administrators, users, and guests, providing a range of functionalities for each role. There were some minor bugs and cosmetic disrepancies listed in section 6. Further anomalies but there isn't any big functionality which is not implemented/working.
+
 # 3. Performance, fault tolerance and stability
 > Check at least the following aspects:
 > - Is the response behavior of the system within the agreed limits?
