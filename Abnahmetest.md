@@ -2407,7 +2407,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2454,7 +2454,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2501,7 +2501,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2547,7 +2547,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2593,7 +2593,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2639,7 +2639,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2685,7 +2685,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
@@ -2731,7 +2731,7 @@ classified according to the following classifications:
   <tr><td></td>
     <td>
 
-- [ ] OK
+- [X] OK
 - [ ] cosmetic discrepancies
 - [ ] medium discrepancies
 - [ ] major discrepancies
