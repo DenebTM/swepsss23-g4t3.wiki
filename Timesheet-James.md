@@ -93,7 +93,7 @@
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
-
+| 31.05.23 | 00:30| Project Planning| Created and assigned issues for all non-ok acceptance tests |
 
 ## Sprint 9
 
