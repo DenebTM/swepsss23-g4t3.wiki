@@ -1,5 +1,3 @@
-:warning:️:warning:️:warning:️ **WIP**, subject to change (mostly done though)
-
 This document details, among other things, the Bluetooth LE services and characteristics used to transmit information between sensor stations and access points.
 
 External documents are referenced, please find them in the [External references](#external-references) section at the end of this document.
