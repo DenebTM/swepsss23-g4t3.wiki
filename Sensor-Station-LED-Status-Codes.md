@@ -7,7 +7,7 @@ The LED codes are explained below.
 
 ## Initialization errors
 
-These are shown immediately after the sensor station has finished booting. Execution is effectively halted when either of these are shown.
+These are only shown if an error is encountered during start-up. Execution is effectively halted when either of these are shown.
 
 * **Blinking Red/Off, 0.4-second period**: Bluetooth LE Initialization failed
 
