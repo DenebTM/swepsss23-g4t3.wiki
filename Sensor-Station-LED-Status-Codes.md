@@ -11,7 +11,7 @@ These are shown immediately after the sensor station has finished booting. Execu
 
 * **Blinking Red/Off, 0.4-second period**: Bluetooth LE Initialization failed
 
-* **Blinking Red/Cyan/Off, 0.6-second period**: Gas sensor initialization failed
+* **Blinking Red/Cyan/Off, 0.6-second period**: Gas sensor (BME688) initialization failed
 
 ## Bluetooth connectivity
 
