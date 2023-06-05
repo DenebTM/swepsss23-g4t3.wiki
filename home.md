@@ -32,9 +32,9 @@
 
 [API Documentation](API%20Documentation) `Status: WIP`
 
-[BLE Communication Spec](Bluetooth%20LE%20Communication%20Spec) `Status: WIP`
+[BLE Communication Spec](Bluetooth%20LE%20Communication%20Spec)
 
-[Sensor Station LED Status Codes ](Sensor%20Station%20LED%20Status%20Codes)`Status: WIP`
+[Sensor Station LED Status Codes](Sensor%20Station%20LED%20Status%20Codes)
 
 [Continuous Integration](Continuous%20Integration) `Status: WIP`
 
