@@ -1,4 +1,4 @@
-_current sum = 104.0h_
+_current sum = 115.0h_
 
 ### Sprint 1
 <table>
@@ -348,7 +348,7 @@ _sum = 7.0h_
 
 _sum = 21.0h_
 
-## Zukünftige PS Einheiten
+### Sprint 8
 <table>
   <tr>
     <th>Datum</th>
@@ -362,6 +362,31 @@ _sum = 21.0h_
     <td>5. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
   </tr>
+  <tr>
+    <td>28.05.2023</td>
+    <td>3:00</td>
+    <td>Abnahmetests</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>29.05.2023</td>
+    <td>5:00</td>
+    <td>Abnahmetests</td>
+    <td></td>
+  </tr>
+<table>
+
+_sum = 10.0h_
+
+## Zukünftige PS Einheiten
+<table>
+  <tr>
+    <th>Datum</th>
+    <th>Dauer</th>
+    <th>Primäre Tätigkeit</th>
+    <th>Anmerkung</th>
+  </tr>
+  
   <tr>
     <td>05.06.2023</td>
     <td>2:00</td>
