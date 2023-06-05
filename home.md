@@ -10,7 +10,7 @@
 |------|-------|
 | REDACTED-2 | Raspberry Pi |
 | REDACTED-3 | Spring |
-| deneb | Arduino |
+| deneb | Arduino, Spring |
 | REDACTED-1 | Frontend |
 | REDACTED-4 | Spring |
 
