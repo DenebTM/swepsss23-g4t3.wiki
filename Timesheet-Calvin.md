@@ -60,3 +60,5 @@
 | 16.05.2023 | 8:00 | Backend work | Fix !134, create !147 |
 | 18.05.2023 |15:00 | All the codeeee | Create !153, !157, !164, !167, !168, !169, review !142, !154, !156, !162, !163, !165, !166, !170, !171, !172, !173 |
 | 19.05.2023 | 0:45 | Release day | Final hotfixes: !175, approve Sprint 7 Release: !174 |
+| 27.05.2023 | 2:00 | Bugfixes | Create !177 and !178 |
+| 06.06.2023 | 2:00 | Proseminar | Talk about test results |
