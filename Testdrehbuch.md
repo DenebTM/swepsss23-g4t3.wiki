@@ -388,7 +388,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td>
       <ol>
         <li>Admin calls the page to manage access points</li>
-        <li>Admin chooses to edit, add, or delete an access point</li>
+        <li>Admin chooses to add, or delete an access point</li>
       </ol>
     </td>
   </tr>
