@@ -1,4 +1,4 @@
-_current sum = 115.0h_
+_current sum = 118.0h_
 
 ### Sprint 1
 <table>
@@ -365,18 +365,30 @@ _sum = 21.0h_
   <tr>
     <td>28.05.2023</td>
     <td>3:00</td>
+    <td>review</td>
     <td>Abnahmetests</td>
-    <td></td>
   </tr>
   <tr>
     <td>29.05.2023</td>
     <td>5:00</td>
+    <td>review</td>
     <td>Abnahmetests</td>
-    <td></td>
+  </tr>
+  <tr>
+    <td>03.06.2023</td>
+    <td>1:00</td>
+    <td>refactoring</td>
+    <td>begin with #182 </td>
+  </tr>
+  <tr>
+    <td>05.06.2023</td>
+    <td>2:00</td>
+    <td>6. LV-Einheit</td>
+    <td>Teilnahme an PS Einheit</td>
   </tr>
 <table>
 
-_sum = 10.0h_
+_sum = 13.0h_
 
 ## Zukünftige PS Einheiten
 <table>
@@ -386,29 +398,16 @@ _sum = 10.0h_
     <th>Primäre Tätigkeit</th>
     <th>Anmerkung</th>
   </tr>
-  
   <tr>
-    <td>05.06.2023</td>
-    <td>2:00</td>
-    <td>6. LV-Einheit</td>
-    <td>Teilnahme an PS Einheit</td>
-  </tr>
-  <tr>
-    <td>12.06.2023</td>
+    <td>19.06.2023</td>
     <td>2:00</td>
     <td>7. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
   </tr>
   <tr>
-    <td>19.06.2023</td>
-    <td>2:00</td>
-    <td>8. LV-Einheit</td>
-    <td>Teilnahme an PS Einheit</td>
-  </tr>
-  <tr>
     <td>26.06.2023</td>
     <td>2:00</td>
-    <td>9. LV-Einheit</td>
+    <td>8. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
   </tr>
 <table>
