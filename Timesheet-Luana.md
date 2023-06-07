@@ -455,4 +455,10 @@
     <td>Implementation</td>
     <td>Test für Login</td>
 </tr>
+<tr>
+    <td>07.06.2023</td>
+    <td>1:00</td>
+    <td>Implementation</td>
+    <td>Test für Logging</td>
+</tr>
 <table>
