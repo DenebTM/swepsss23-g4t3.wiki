@@ -398,6 +398,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       <ul>
         <li>Success message is displayed.</li>
         <li>Changes to the access point are stored persistently in the database.</li>
+        <li>When deleting an AP, all connected greenhouses are deleted as well and after a page reload not visible anymore.</li>
       </ul>
     </td>
   </tr>
