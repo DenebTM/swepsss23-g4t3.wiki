@@ -1,4 +1,4 @@
-_current sum = 118.0h_
+_current sum = 119.0h_
 
 ### Sprint 1
 <table>
@@ -386,9 +386,15 @@ _sum = 21.0h_
     <td>6. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
   </tr>
+   <tr>
+    <td>09.06.2023</td>
+    <td>1:00</td>
+    <td>reviewing</td>
+    <td>reviewing MR !180 !183 !184 !185 </td>
+  </tr>
 <table>
 
-_sum = 13.0h_
+_sum = 14.0h_
 
 ## Zukünftige PS Einheiten
 <table>
