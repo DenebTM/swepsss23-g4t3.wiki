@@ -473,4 +473,16 @@
     <td>Implementation</td>
     <td>Test für Fotos</td>
 </tr>
+<tr>
+    <td>09.06.2023</td>
+    <td>1:00</td>
+    <td>Implementation</td>
+    <td>Test für Measurements</td>
+</tr>
+<tr>
+    <td>09.06.2023</td>
+    <td>1:00</td>
+    <td>Implementation</td>
+    <td>Test für SensorStation</td>
+</tr>
 <table>
