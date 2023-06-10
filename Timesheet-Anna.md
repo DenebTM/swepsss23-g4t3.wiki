@@ -394,9 +394,9 @@ _sum = 21.0h_
   </tr>
    <tr>
     <td>10.06.2023</td>
-    <td>1:00</td>
-    <td>testing</td>
-    <td>improving backend testcoverage #171 </td>
+    <td>2:00</td>
+    <td>reviewing+testing</td>
+    <td>improving backend testcoverage #171, reviewing !191, !190, !187 </td>
   </tr>
 <table>
 
