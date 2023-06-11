@@ -485,4 +485,10 @@
     <td>Implementation</td>
     <td>Test für SensorStation</td>
 </tr>
+<tr>
+    <td>10.06.2023</td>
+    <td>2:00</td>
+    <td>Implementation</td>
+    <td>Tests und MR review und Überarbeitung</td>
+</tr>
 <table>
