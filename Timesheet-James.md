@@ -89,13 +89,12 @@
 | 18.05.23 | 11:30| Frontend Implementation | Team meeting (5.5h) and work at home (6h) - finished !143, !154, !156, !158, !160, !162, !163, !165 and reviewed !157, !164, !168, and !167  |
 | 19.05.23 | 05:45 | Frontend Implementation | UI improvements (!166, !170, !171, !172, !176), improved table filtering (!173), and reviewed !169 and !175 |
 
-## Sprint 8
+## Sprints 8 - 9
 
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
-| 31.05.23 | 00:30| Project Planning| Created and assigned issues for all non-ok acceptance tests |
-
-## Sprint 9
-
-| Date | Time (hh:mm) | Primary Activity | Comment |
-|------|-------------|------------------|---------|
+| 31.05.23 | 00:30 | Project Planning| Created and assigned issues for all non-ok acceptance tests |
+| 08.06.23 | 00:30 | Git Admin | Reviewed !179 x 2 |
+| 10.06.23 | 00:15 | Git Admin | Prepared sprint 8 release |
+| 15.06.23 | 07:15 | Acceptance Test Bugfixes | Started fixing acceptance test bugs (!192, !193, !194) and added more frontend tests (!196) |
+ 
