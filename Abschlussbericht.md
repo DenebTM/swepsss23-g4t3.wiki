@@ -1,6 +1,6 @@
 # 1. Analyse des Projektablaufs
 ## Backend
-Dass Issues zur geplanten Zeit fertig wurden, war eher die Ausnahme. Das extremste Beispiel dafür ist wahrscheinlich das Issue "Basic implementation for logging", welches für den zweiten Sprint angesetzt war, allerdings erst
+Dass Issues zur geplanten Zeit fertig wurden, war eher die Ausnahme. Das extremste Beispiel dafür ist wahrscheinlich das Issue "Basic implementation for logging", welches für den zweiten Sprint angesetzt war, also am 23.03. hätte fertig sein sollen, allerdings erst mit 15.05. abgeschlossen war. In den zwei letzten Sprints wurde zwar auch getestet, allerdings nahmen viele "mitgeschleppte" Issues auch dort noch viel Platz ein. Häufig wurden Issues um eine Deadline verschoben, selten um zwei. Zur ersten größeren Deadline am 19.05. waren jedoch alle zentralen Funktionen implementiert, somit gab es zwar während des Prozesses einige Verspätung, das Projektziel konnte aber dennoch zum festgelegten Zeitpunkt erreicht werden.
 > - Vergleich der geplanten Meilensteine mit dem tatsächlichen Verlauf des Projektes.
 > - Analyse der geleisteten Stunden (Anteil der jeweiligen Entwurfsaktivitäten an der Gesamtzahl der Stunden)
 
