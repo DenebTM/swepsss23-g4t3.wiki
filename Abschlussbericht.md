@@ -7,6 +7,8 @@ Dass Issues zur geplanten Zeit fertig wurden, war eher die Ausnahme. Das extrems
 # 2. Analyse des implementierten Systems
 Die zu Beginn entwickelten Use-Cases waren tatsächlich stabil, anders das Klassendiagramm. Gerade auch wieder mit dem Logging war zu Beginn nicht klar, welches Framework verwendet werden würde und wie viele bzw. welche Klassen benötigt werden würden. Zusätzlich wurden die identifizierenden Felder einiger Entitäten immer wieder entweder im Datentyp oder in der Bezeichnung abgeändert. Bei Enumerationen, zum Beispiel `AccessPointStatus`, wurden die Kategorien verändert. Das Foto als eigene Klasse wurde erst später mit der Implementation des Up- und Downloads eingeführt.
 
+Die Komponentenstruktur hat sich ebenfalls während des Projekts verändert: 
+
 > - War das initiale Konzept (incl. Use Cases, fachliches Klassendiagramm) während der gesamten Entwicklung stabil? Wenn nein, welche Teile haben sich geändert?
 > - War die in der SW-Architektur geplante Komponentenstruktur während der Implementierung stabil? Wenn nein, welche Teile haben sich geändert?
 > - Konnte die gesamte geplante Funktionalität des Systems realisiert werden?
