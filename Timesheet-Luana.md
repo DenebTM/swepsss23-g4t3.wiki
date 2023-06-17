@@ -491,4 +491,10 @@
     <td>Implementation</td>
     <td>Tests und MR review und Überarbeitung</td>
 </tr>
+<tr>
+    <td>17.06.2023</td>
+    <td>1:30</td>
+    <td>Dokumentation</td>
+    <td>Abschlussbericht</td>
+</tr>
 <table>
