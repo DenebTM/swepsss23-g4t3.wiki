@@ -63,3 +63,4 @@
 | 27.05.2023 | 2:00 | Bugfixes | Create !177 and !178 |
 | 06.06.2023 | 2:00 | Proseminar | Talk about test results |
 | 06.06.2023 | 2:00 | Frontend/Arduino development | Create !179, !180, !181, !182 |
+| 18.06.2023 | 5:00 | Backend/frontend/Raspberry development | Create !197, !198, !199, !200, !203 |
