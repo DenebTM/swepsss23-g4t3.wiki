@@ -17,7 +17,18 @@ Im Frontendpart wurden die Issues meistens innerhalb der geplanten Sprints ferti
 
 Der größte Teil der Frontendstruktur wurde in den Sprints 1-4 implementiert, dafür wurden etwa 160 Stunden aufgewendet. In den Sprints 5-7 wurden sämtliche Tabellenfunktionen implementiert sowie die Migration zum Live API fand statt. Außerdem wurden während diesem Prozess noch viele Bugs gefunden (einige auch im Zuge des Abnahmetests) und gefixt. 
 
-### Arduino und Raspi
+### RaspberryPi
+
+Das größte Problem beim Raspberry Pi war es sich in die ganze Documentation einzulesen von Bleak und aiohttp und asyncio. Ich habe zum ersten mal mit dem Konzept von asynchronous programming gearbeitet und musste deshalb noch einiges lernen. Auch die Verwendung von Git war etwas das ich lernen musste.
+
+Von der Zeiteinteilung wurde zuerst der Bluetooth-Teil zuerst erarbeitet in enger Zusammenarbeit mit dem Arduino. Hierfür wurde auch die Datenbank implementiert was ohne große Hindernisse funktioniert hat. Hierfür wurde auch ein Mock-Rest Server erstellt um die Rest-Calls auch gleich auszuprobieren welcher aber im Laufe der Entwicklungen nicht mehr erweitert und Vervollständigt wurde da dass Backend und Frontend lauffähig waren.
+
+Anschließend wurde die Async-Structure aufgebaut und die einzelnen Teile zusammengefügt. Hierbei schlichen sich noch ein zwei Fehler ein welche aber nicht all zu schwer waren und diese konnten auch noch entfernt wurden. 
+Zum Schluss wurde das logging Implementiert welches in einer eigenen Logfile gespeichert wird und alle paar Minuten an das Backend geschickt wird und zusätzlich persistent gespeichert.
+
+Der größte Knackpunkt war wahrscheinlich die Bluetooth Version des Raspberry welcher zu einigen komischen Side-Effekten geführt hat wie Verbindungsfehlschlägen etc. Dies wurde durch ein Upgrade aber behoben.
+
+### Arduino
 
 
 # 2. Analyse des implementierten Systems
