@@ -3,11 +3,10 @@
 # 1. Ergebnis
 **Fassen Sie das Ergebnis Ihres Systemtests zusammen - wann wurde der Test mit wie vielen Testfällen durchgeführt, wie viele Fehler wurden in welcher Kritikalität gefunden?**
 
-Datum: 
+Datum: 19.06.2023
+Anzahl Testfälle: 28 Testcases (einige umfassen aber mehrere Aktionen)
 
-Anzahl Testfälle:
-
-Anzahl Fehler:
+Anzahl Fehler: 0
 
 # 2. Funktionalität
 **Welche Überdeckung weisen Ihre Testfälle auf? Setzen Sie dazu Ihre Testfälle mit den Use Cases in Beziehung.**
