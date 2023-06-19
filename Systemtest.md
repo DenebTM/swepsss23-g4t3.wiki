@@ -4,6 +4,7 @@
 **Fassen Sie das Ergebnis Ihres Systemtests zusammen - wann wurde der Test mit wie vielen Testfällen durchgeführt, wie viele Fehler wurden in welcher Kritikalität gefunden?**
 
 Datum: 19.06.2023
+
 Anzahl Testfälle: 28 Testcases (einige umfassen aber mehrere Aktionen)
 
 Anzahl Fehler: 0
