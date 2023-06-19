@@ -136,4 +136,149 @@
     <td>Work at Home</td>
     <td>Fix File structure again. Start testing. Setup Mock Rest. Make Layout for Asyncio</td>
   </tr>
+  <tr>
+    <td>25.04.2023</td>
+    <td>3h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>26.04.2023</td>
+    <td>2h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>27.04.2023</td>
+    <td>5h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>29.04.2023</td>
+    <td>4h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>30.04.2023</td>
+    <td>1h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>01.05.2023</td>
+    <td>2h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>02.05.2023</td>
+    <td>4h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>03.05.2023</td>
+    <td>4h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>04.05.2023</td>
+    <td>5h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>05.05.2023</td>
+    <td>5h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>06.05.2023</td>
+    <td>1h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>07.05.2023</td>
+    <td>3h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>08.05.2023</td>
+    <td>1h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>09.05.2023</td>
+    <td>3h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>10.05.2023</td>
+    <td>1h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>11.05.2023</td>
+    <td>4h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>13.05.2023</td>
+    <td>1h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>15.05.2023</td>
+    <td>5h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>16.05.2023</td>
+    <td>3h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>17.05.2023</td>
+    <td>6h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>18.05.2023</td>
+    <td>6h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>28.05.2023</td>
+    <td>2h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>14.06.2023</td>
+    <td>2h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+  <tr>
+    <td>15.06.2023</td>
+    <td>4h</td>
+    <td>Work at Home</td>
+    <td>Raspberry</td>
+  </tr>
+</table>
 <table>
