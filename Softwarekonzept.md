@@ -309,6 +309,10 @@ In the following, the actors in each use case are written in `code font` to dist
 - [Establish connection and data transfer](uploads/39419966362d17b3d9adf1a6778d2df8/SequenceDiagram_ConnectionAndDataTransfer.pdf)
 - [Photo upload](uploads/2efbf00669f7183efb7c23f4cfc33418/SequenceDiagram_PictureUpload.pdf)
 
+## Deployment diagram
+
+![deployment](uploads/875e8c8ebf07154b4a80666c4384dda0/deployment.png)
+
 ## Component diagram
 
 ![image](uploads/12739002eb351f2588bc64899f0636cf/image.png)
