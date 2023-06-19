@@ -315,7 +315,7 @@ In the following, the actors in each use case are written in `code font` to dist
 
 ## Component diagram
 
-![image](uploads/12739002eb351f2588bc64899f0636cf/image.png)
+![komponentendiagramm.drawio](uploads/4de9c49da3953f55c7db770983859ada/komponentendiagramm.drawio.png)
 
 # 5. Resiliency
 
