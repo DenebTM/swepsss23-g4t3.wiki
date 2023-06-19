@@ -37,7 +37,7 @@ Der größte Knackpunkt war wahrscheinlich die Bluetooth Version des Raspberry w
 
 Die zu Beginn entwickelten Use-Cases waren sehr gut ausgearbeitet, sind bis zum Ende hin großteils unverändert geblieben und waren eine große Hilfe bei der Implementation selbst. Beim Klassendiagramm war das anders. Gerade auch wieder mit dem Logging war zu Beginn nicht klar, welches Framework verwendet werden würde und wie viele bzw. welche Klassen benötigt werden würden. Zusätzlich wurden die identifizierenden Felder einiger Entitäten immer wieder entweder im Datentyp oder in der Bezeichnung abgeändert. Bei Enumerationen, zum Beispiel `AccessPointStatus`, wurden die Kategorien verändert. Das Foto als eigene Klasse wurde erst später mit der Implementation des Up- und Downloads eingeführt.
 
-_War die in der SW-Architektur geplante Komponentenstruktur während der Implementierung stabil? Wenn nein, welche Teile haben sich geändert?_
+**War die in der SW-Architektur geplante Komponentenstruktur während der Implementierung stabil? Wenn nein, welche Teile haben sich geändert?**
 
 Die Komponentenstruktur hat sich ebenfalls während des Projekts verändert: `AuditLogEntry` wurde zu `LoggingEventJson`, `LogEntity` zu `LoggingEvent`. Hinzu kamen `LoggingEventException`, `LoggingEventProperty` (wegen dem Logging Framework logback), `PhotoData` und `PostAccessPointResponse`. Bei der Ebene der Controller kamen `FrontendController` und `VisitorController` hinzu. Auf der View-Ebene...
 
