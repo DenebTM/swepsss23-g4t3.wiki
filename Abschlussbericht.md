@@ -35,14 +35,21 @@ Bezüglich des Qualitätmanagements wurden einige Funktionalitäten bereits frü
 Viele Probleme konnten bereits früh durch unser Merge-Verhalten mit Git erkannt werden. Jede Änderung musste einen Merge Request durchlaufen, welcher oft einiges an Diskussion und Änderungsvorschlägen nach sich zog. Erst nach Bestätigung mindestens eines anderen Teammitglieds wurde auch gemerged.
 
 # 3. Ursachenanalyse
-> - Falls unter den ersten beiden Punkten eklatante Diskrepanzen und Probleme festgestellt wurden, worin können die Ursachen gelegen haben?
-> - Was könnte Ihr Team beim nächsten Mal besser machen?
+
+_Falls unter den ersten beiden Punkten eklatante Diskrepanzen und Probleme festgestellt wurden, worin können die Ursachen gelegen haben?
+Was könnte Ihr Team beim nächsten Mal besser machen?_
+
+Beim Klassendiagramm hätten wir etwas sorgfältiger in der Planung sein können, um uns einige Änderungen mit Bezeichnungen sowie Datentypen zu ersparen. In einigen Fällen haben wir erst spät im Laufe der Implementation gemerkt, dass durch ein anderer Datentyp besser geeignet ist, was teilweise Änderungen in mehreren Codeteilen mit sich zog. Außerdem hätten wir früher mit ausführlichen Unit-Tests beginnen können, diese haben wir zum Zeitpunkt der Erstimplementation größtenteils vernachlässigt.
 
 # 4. Erfahrungen mit den eingesetzten Werkzeugen
-> - Beschreiben Sie zumindest folgende Aspekte:
-> - Boten die verwendeten Werkzeuge adäquate Unterstützung bei der Entwicklung?
-> - Mit welchen Werkzeugen hatten Sie Probleme? Welche haben gut funktioniert?
+
+_Boten die verwendeten Werkzeuge adäquate Unterstützung bei der Entwicklung? Mit welchen Werkzeugen hatten Sie Probleme? Welche haben gut funktioniert?_
+
 
 # 5. Feedback zur Proseminar-Organisation
-> - Fanden Sie die Art der Druchführung des Projekts sinnvoll?
-> - Haben Sie Verbesserungsvorschläge?
+
+_Fanden Sie die Art der Durchführung des Projekts sinnvoll? Haben Sie Verbesserungsvorschläge?_
+
+Die Durchführung eines solchen Projektes fand ich sehr sinnvoll, besonders da wir erstmals Erfahrungen im längeren Arbeiten als Team und das Zusammenspiel mehrerer Codeteile sammeln konnten.
+
+Die Aufforderung, dass jedes Teammitglied eine Zeitaufzeichnung führen sollte, fand ich auch sehr gut, so bekam man ein Gefühl dafür, wie lang man den ungefähr wofür schlussendlich tatsächlich gebraucht hat. Außerdem sieht die PS-Leitung so sehr gut, wie viel Aufwand das Projekt letztendlich war, da in vielen anderen Proseminaren der tatsächliche Zeitaufwand seitens der Student*innen definitiv unterschätzt wird.
