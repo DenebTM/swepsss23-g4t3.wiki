@@ -356,7 +356,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td>
       <ol>
         <li>Admin calls the page to manage sensor station</li>
-        <li>Admin chooses to edit, add, or delete a sensor station</li>
+        <li>Admin chooses to add or delete a sensor station</li>
       </ol>
     </td>
   </tr>
