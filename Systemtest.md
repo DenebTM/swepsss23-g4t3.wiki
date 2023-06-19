@@ -29,4 +29,6 @@ Für Gärtner bietet die Weboberfläche die Möglichkeit an, diese Fotogalerie n
 Admins können nun eben genannte Benutzer verwalten sowie neue Sensorstationen und Gewächshäuser hinzufügen und ihre QR-Codes generieren. Zusätzlich sind sie dafür zuständig, den Gärtner ihre Gewächshäuser zuzuordnen. Sie haben zudem auch sämtliche Funktionen von Gärtnern und einfachen Benutzern.
 
 # 5. Weiter Auffälligkeiten
-> Führen Sie hier weiter Auffälligkeiten und noch zu leistende Arbeiten an.
+_Führen Sie hier weiter Auffälligkeiten und noch zu leistende Arbeiten an._
+
+Uns sind keine Auffälligkeiten bekannt, das System erfüllt die Vorgaben aus dem Softwarekonzept. Natürlich wäre es bei bedarf noch um weitere Funktionen erweiterbar.
