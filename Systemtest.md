@@ -20,7 +20,13 @@ Natürlich wurden auch die Schnittstellen zum Arduino und zum Raspberry entsprec
 > - Ist sichergestellt, dass gelöschte/inaktive Benutzeraccounts, Access Points und Sensorstationen keine Auswirkungen auf vergangene Berichtszeiträume haben?
 
 # 4. Usability
-> Wird das Gesamtkonzept des Systems den Bedürfnissen der adressierten Zielgruppe gerecht?
+_Wird das Gesamtkonzept des Systems den Bedürfnissen der adressierten Zielgruppe gerecht?_
+
+Das System bietet für alle Benutzergruppen verschiedene Funktionalitäten. Dem Softwarekonzept wurde entsprechend umgesetzt, dass einfache Benutzer die Möglichkeit haben sich zu allen Pflanzen im System Übersichten anzusehen, sowie auch die Fotogalerie. Die Fotogalerie ist auch zugänglich für Besucher ohne Zugangsdaten, dafür können sie einfach einen QR-Code an den Mini-Gewächshäusern abscannen und werden zur entsprechenden Fotogalerie weitergeleitet, dort können sie auch neue Fotos der Pflanze hochladen.
+
+Für Gärtner bietet die Weboberfläche die Möglichkeit an, diese Fotogalerie nicht nur einzusehen, sondern auch Fotos wieder zu löschen, außerdem können sie das Datenabfrageintervall festlegen sowie die Sensor-Schwellenwerte anpassen. Bei Überschreitung der Grenzwerte ihrer Pflanzen sehen die Gärtner dies in der Weboberfläche sehr deutlich und können diese von Hand an der Sensorstation direkt wieder zurücksetzen.
+
+Admins können nun eben genannte Benutzer verwalten sowie neue Sensorstationen und Gewächshäuser hinzufügen und ihre QR-Codes generieren. Zusätzlich sind sie dafür zuständig, den Gärtner ihre Gewächshäuser zuzuordnen. Sie haben zudem auch sämtliche Funktionen von Gärtnern und einfachen Benutzern.
 
 # 5. Weiter Auffälligkeiten
 > Führen Sie hier weiter Auffälligkeiten und noch zu leistende Arbeiten an.
