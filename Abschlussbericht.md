@@ -3,7 +3,13 @@ _Vergleich der geplanten Meilensteine mit dem tatsächlichen Verlauf des Projekt
 Analyse der geleisteten Stunden (Anteil der jeweiligen Entwurfsaktivitäten an der Gesamtzahl der Stunden)_
 
 ## Backend
-Dass Issues zur geplanten Zeit fertig wurden, war eher die Ausnahme. Das extremste Beispiel dafür ist wahrscheinlich das Issue "Basic implementation for logging", welches für den zweiten Sprint angesetzt war, also am 23.03. hätte fertig sein sollen, allerdings erst mit 15.05. abgeschlossen war. In den zwei letzten Sprints wurde zwar auch getestet, allerdings nahmen viele "mitgeschleppte" Issues auch dort noch viel Platz ein. Häufig wurden Issues um eine Deadline verschoben, selten um zwei. Zur ersten größeren Deadline am 19.05. waren jedoch alle zentralen Funktionen implementiert, somit gab es zwar während des Prozesses einige Verspätung, das Projektziel konnte aber dennoch zum festgelegten Zeitpunkt erreicht werden. Wie bereits erwähnt nahm das Logging einen Großteil der Zeit ein, die Person, die hauptsächlich damit beschäftigt war, verbrachte ein ganzes Drittel der geleisteten Stunden damit.
+Mit den Issues im Backend waren wir dem Zeitplan ziemlich von Anfang an immer etwas hinterher, da wir es zu Beginn nicht schafften parallel zu arbeiten. Sobald das Grundgerüst aufgesetzt war, konnten wir aber stetigen Fortschritt vorweisen. 
+
+Das extremste Beispiel dafür, dass unsere Issues nicht immer zur geplanten Zeit fertig wurden, ist wahrscheinlich das Issue "Basic implementation for logging", welches für den zweiten Sprint angesetzt war, also am 23.03. hätte fertig sein sollen. Dieses war allerdings erst mit 15.05. abgeschlossen. Das Logging nahm einen Großteil der Zeit ein, die Person, die hauptsächlich damit beschäftigt war, verbrachte ein ganzes Drittel der geleisteten Stunden damit.
+
+Des Weiteren im Vergleich zur ersten Timeline wurde in den zwei letzten Sprints nicht ausschließlich getestet, sondern auch einige "mitgeschleppte" Issues und Bugs nahmen auch dort noch viel Platz ein. Häufig wurden Issues um eine Deadline verschoben, selten um zwei. 
+
+Zur ersten größeren Deadline am 19.05. waren jedoch alle zentralen Funktionen implementiert, somit gab es zwar während des Prozesses einige Verspätungen, das Projektziel konnte aber dennoch zum festgelegten Zeitpunkt erreicht werden.
 
 ## Frontend
 
