@@ -61,6 +61,26 @@ Beim Klassendiagramm hätten wir etwas sorgfältiger in der Planung sein können
 
 **Boten die verwendeten Werkzeuge adäquate Unterstützung bei der Entwicklung? Mit welchen Werkzeugen hatten Sie Probleme? Welche haben gut funktioniert?**
 
+### Raspberry Pi
+
+Bei der Implementierung des Raspberries wurde großteils mit 4 Werkzeugen gearbeitet.
+
+## sqlite3
+
+Bei sqlite war die Dokumentation eigentlich ganz gut und es tauchten nicht wirklich große Fragen auf welche nicht durch eine kurze Google-Suche beantwortet wurden.
+
+## asyncio
+
+Die asyncio Dokumentation war ein wenig schwieriger. Es war manchmal nicht ganz so einfach Lösungen für gesuchte Probleme zu finden und darum wurde hier eigentlich auch viel Zeit investiert.
+
+##  bleak
+
+Hier gilt eigentlich das gleiche wie für die asyncio Dokumentation. Zusätzlich war hier halt noch das Problem mit der Bluetooth-Version welche für einige Probleme sorgte welche schon vor dem Upgrade probiert wurden auszubessern aber dann mit dem Upgrade verschwunden sind.
+
+## aiohttp
+
+Die aiohttp Dokumentation war, meines erachtens nach, ein wenig besser als jene von asyncio. Hierbei gab es nicht wirklich Probleme da es quasi asyncio in REST war und somit das einlesen um einiges einfacher wurde.
+
 
 # 5. Feedback zur Proseminar-Organisation
 
