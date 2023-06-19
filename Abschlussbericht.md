@@ -1,8 +1,8 @@
 # 1. Analyse des Projektablaufs
-_Vergleich der geplanten Meilensteine mit dem tatsächlichen Verlauf des Projektes.
-Analyse der geleisteten Stunden (Anteil der jeweiligen Entwurfsaktivitäten an der Gesamtzahl der Stunden)_
+**Vergleich der geplanten Meilensteine mit dem tatsächlichen Verlauf des Projektes.
+Analyse der geleisteten Stunden (Anteil der jeweiligen Entwurfsaktivitäten an der Gesamtzahl der Stunden)**
 
-## Backend
+### Backend
 Mit den Issues im Backend waren wir dem Zeitplan ziemlich von Anfang an immer etwas hinterher, da wir es zu Beginn nicht schafften parallel zu arbeiten. Sobald das Grundgerüst aufgesetzt war, konnten wir aber stetigen Fortschritt vorweisen. 
 
 Das extremste Beispiel dafür, dass unsere Issues nicht immer zur geplanten Zeit fertig wurden, ist wahrscheinlich das Issue "Basic implementation for logging", welches für den zweiten Sprint angesetzt war, also am 23.03. hätte fertig sein sollen. Dieses war allerdings erst mit 15.05. abgeschlossen. Das Logging nahm einen Großteil der Zeit ein, die Person, die hauptsächlich damit beschäftigt war, verbrachte ein ganzes Drittel der geleisteten Stunden damit.
@@ -11,18 +11,18 @@ Des Weiteren im Vergleich zur ersten Timeline wurde in den zwei letzten Sprints 
 
 Zur ersten größeren Deadline am 19.05. waren jedoch alle zentralen Funktionen implementiert, somit gab es zwar während des Prozesses einige Verspätungen, das Projektziel konnte aber dennoch zum festgelegten Zeitpunkt erreicht werden.
 
-## Frontend
+### Frontend
 
 Im Frontendpart wurden die Issues meistens innerhalb der geplanten Sprints fertiggestellt, allerdings haben sie sehr oft mehr Zeit eingenommen als zu Beginn geschätzt wurde. Besonders das Erstellen der Wireframes in den ersten 3 Sprints hat viel länger gedauert als beabsichtigt. 
 
 Der größte Teil der Frontendstruktur wurde in den Sprints 1-4 implementiert, dafür wurden etwa 160 Stunden aufgewendet. In den Sprints 5-7 wurden sämtliche Tabellenfunktionen implementiert sowie die Migration zum Live API fand statt. Außerdem wurden während diesem Prozess noch viele Bugs gefunden (einige auch im Zuge des Abnahmetests) und gefixt. 
 
-## Arduino und Raspi
+### Arduino und Raspi
 
 
 # 2. Analyse des implementierten Systems
 
-_War das initiale Konzept (incl. Use Cases, fachliches Klassendiagramm) während der gesamten Entwicklung stabil? Wenn nein, welche Teile haben sich geändert?_
+**War das initiale Konzept (incl. Use Cases, fachliches Klassendiagramm) während der gesamten Entwicklung stabil? Wenn nein, welche Teile haben sich geändert?**
 
 Die zu Beginn entwickelten Use-Cases waren sehr gut ausgearbeitet, sind bis zum Ende hin großteils unverändert geblieben und waren eine große Hilfe bei der Implementation selbst. Beim Klassendiagramm war das anders. Gerade auch wieder mit dem Logging war zu Beginn nicht klar, welches Framework verwendet werden würde und wie viele bzw. welche Klassen benötigt werden würden. Zusätzlich wurden die identifizierenden Felder einiger Entitäten immer wieder entweder im Datentyp oder in der Bezeichnung abgeändert. Bei Enumerationen, zum Beispiel `AccessPointStatus`, wurden die Kategorien verändert. Das Foto als eigene Klasse wurde erst später mit der Implementation des Up- und Downloads eingeführt.
 
@@ -30,11 +30,11 @@ _War die in der SW-Architektur geplante Komponentenstruktur während der Impleme
 
 Die Komponentenstruktur hat sich ebenfalls während des Projekts verändert: `AuditLogEntry` wurde zu `LoggingEventJson`, `LogEntity` zu `LoggingEvent`. Hinzu kamen `LoggingEventException`, `LoggingEventProperty` (wegen dem Logging Framework logback), `PhotoData` und `PostAccessPointResponse`. Bei der Ebene der Controller kamen `FrontendController` und `VisitorController` hinzu. Auf der View-Ebene...
 
-_Konnte die gesamte geplante Funktionalität des Systems realisiert werden?_
+**Konnte die gesamte geplante Funktionalität des Systems realisiert werden?**
 
 Die gesamte geplante Funktionalität des Systems konnte implementiert werden.
 
-_Welche Erfahrungen konnten Sie mit dem Qualitätsmanagement Ihres Systems sammeln?_
+**Welche Erfahrungen konnten Sie mit dem Qualitätsmanagement Ihres Systems sammeln?**
 
 Bezüglich des Qualitätmanagements wurden einige Funktionalitäten bereits früh mittels Unit-Tests kontrolliert werden, allerdings wäre es sicher sinnvoll gewesen, früher und rigoroser in dieser Hinsicht zu testen. Besonders das Tool SonarQube hätten wir noch etwas mehr während der laufenden Implementation in Anspruch nehmen können, aber es hat auch so gut funktioniert. 
 
@@ -42,19 +42,18 @@ Viele Probleme konnten bereits früh durch unser Merge-Verhalten mit Git erkannt
 
 # 3. Ursachenanalyse
 
-_Falls unter den ersten beiden Punkten eklatante Diskrepanzen und Probleme festgestellt wurden, worin können die Ursachen gelegen haben?
-Was könnte Ihr Team beim nächsten Mal besser machen?_
+**Falls unter den ersten beiden Punkten eklatante Diskrepanzen und Probleme festgestellt wurden, worin können die Ursachen gelegen haben? Was könnte Ihr Team beim nächsten Mal besser machen?**
 
 Beim Klassendiagramm hätten wir etwas sorgfältiger in der Planung sein können, um uns einige Änderungen mit Bezeichnungen sowie Datentypen zu ersparen. In einigen Fällen haben wir erst spät im Laufe der Implementation gemerkt, dass durch ein anderer Datentyp besser geeignet ist, was teilweise Änderungen in mehreren Codeteilen mit sich zog. Außerdem hätten wir früher mit ausführlichen Unit-Tests beginnen können, diese haben wir zum Zeitpunkt der Erstimplementation größtenteils vernachlässigt.
 
 # 4. Erfahrungen mit den eingesetzten Werkzeugen
 
-_Boten die verwendeten Werkzeuge adäquate Unterstützung bei der Entwicklung? Mit welchen Werkzeugen hatten Sie Probleme? Welche haben gut funktioniert?_
+**Boten die verwendeten Werkzeuge adäquate Unterstützung bei der Entwicklung? Mit welchen Werkzeugen hatten Sie Probleme? Welche haben gut funktioniert?**
 
 
 # 5. Feedback zur Proseminar-Organisation
 
-_Fanden Sie die Art der Durchführung des Projekts sinnvoll? Haben Sie Verbesserungsvorschläge?_
+**Fanden Sie die Art der Durchführung des Projekts sinnvoll? Haben Sie Verbesserungsvorschläge?**
 
 Die Durchführung eines solchen Projektes fand ich sehr sinnvoll, besonders da wir erstmals Erfahrungen im längeren Arbeiten als Team und das Zusammenspiel mehrerer Codeteile sammeln konnten.
 
