@@ -97,4 +97,5 @@
 | 08.06.23 | 00:30 | Git Admin | Reviewed !179 x 2 |
 | 10.06.23 | 00:15 | Git Admin | Prepared sprint 8 release |
 | 15.06.23 | 07:15 | Acceptance Test Bugfixes | Started fixing acceptance test bugs (!192, !193, !194) and added more frontend tests (!196) |
-| 18.06.23 | 00:30 | Git Admin | Bugfixes for !194 and !196 |
+| 18.06.23 | 03:00 | Git Admin | Bugfixes for !194 and !196, reviewed !198 and !199, and fixed table filtering (!201) and remaining sonarqube issues (!202) |
+| 19.06.23 | 0?:00 | Proseminar | ? |
