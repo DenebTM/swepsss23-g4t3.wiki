@@ -503,4 +503,10 @@
     <td>LV-Einheit</td>
     <td>Teilnahme an sechster PS Einheit</td>
   </tr>
+<tr>
+    <td>20.06.2023</td>
+    <td>0:30</td>
+    <td>Dokumentation/Implementation</td>
+    <td>Abschlussbericht und MR Review</td>
+  </tr>
 <table>
