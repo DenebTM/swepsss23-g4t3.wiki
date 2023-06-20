@@ -61,6 +61,10 @@ Beim Klassendiagramm hätten wir etwas sorgfältiger in der Planung sein können
 
 **Boten die verwendeten Werkzeuge adäquate Unterstützung bei der Entwicklung? Mit welchen Werkzeugen hatten Sie Probleme? Welche haben gut funktioniert?**
 
+## Frontend
+
+Der Frontend wurde mit React und TypeScript implementiert mit UI Komponenten von Material UI. Wir haben vite benutzt um den Frontend zu builden und vitest für Testing. Wir hatten schon vor dem Project Erfahrung mit diesen Tools und sie haben gut funktioniert.
+
 ## Raspberry Pi
 
 Bei der Implementierung des Raspberrys wurde großteils mit 4 Werkzeugen gearbeitet.
