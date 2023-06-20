@@ -78,6 +78,6 @@ Bei der Implementierung des Raspberrys wurde großteils mit 4 Werkzeugen gearbei
 
 **Fanden Sie die Art der Durchführung des Projekts sinnvoll? Haben Sie Verbesserungsvorschläge?**
 
-Die Durchführung eines solchen Projektes fand ich sehr sinnvoll, besonders da wir erstmals Erfahrungen im längeren Arbeiten als Team und das Zusammenspiel mehrerer Codeteile sammeln konnten.
+Die Durchführung eines solchen Projektes fanden wir definitiv sinnvoll, besonders da wir erstmals Erfahrungen im längeren Arbeiten als Team und das Zusammenspiel mehrerer Codeteile sammeln konnten. Ein Verbesserungsvorschlag wäre, dass es zu Beginn des Projekts etwas mehr Material bzgl. üblicherweise verwendeten Frameworks u.ä. geben könnte, sodass man weniger Zeit mit der Recherche verbringen muss und sich mehr um das eigentlich implementieren kümmern kann.
 
 Die Aufforderung, dass jedes Teammitglied eine Zeitaufzeichnung führen sollte, fanden wir auch sehr gut, so bekam man ein Gefühl dafür, wie lang man den ungefähr wofür schlussendlich tatsächlich gebraucht hat. Außerdem sieht die PS-Leitung so sehr gut, wie viel Aufwand das Projekt letztendlich war, da in vielen anderen Proseminaren der tatsächliche Zeitaufwand seitens der Student*innen definitiv unterschätzt wird.
