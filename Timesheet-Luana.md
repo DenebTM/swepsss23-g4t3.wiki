@@ -497,4 +497,10 @@
     <td>Dokumentation</td>
     <td>Abschlussbericht</td>
 </tr>
+<tr>
+    <td>19.06.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme an sechster PS Einheit</td>
+  </tr>
 <table>
