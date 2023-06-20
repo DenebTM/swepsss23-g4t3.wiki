@@ -80,4 +80,4 @@ Bei der Implementierung des Raspberrys wurde großteils mit 4 Werkzeugen gearbei
 
 Die Durchführung eines solchen Projektes fand ich sehr sinnvoll, besonders da wir erstmals Erfahrungen im längeren Arbeiten als Team und das Zusammenspiel mehrerer Codeteile sammeln konnten.
 
-Die Aufforderung, dass jedes Teammitglied eine Zeitaufzeichnung führen sollte, fand ich auch sehr gut, so bekam man ein Gefühl dafür, wie lang man den ungefähr wofür schlussendlich tatsächlich gebraucht hat. Außerdem sieht die PS-Leitung so sehr gut, wie viel Aufwand das Projekt letztendlich war, da in vielen anderen Proseminaren der tatsächliche Zeitaufwand seitens der Student*innen definitiv unterschätzt wird.
+Die Aufforderung, dass jedes Teammitglied eine Zeitaufzeichnung führen sollte, fanden wir auch sehr gut, so bekam man ein Gefühl dafür, wie lang man den ungefähr wofür schlussendlich tatsächlich gebraucht hat. Außerdem sieht die PS-Leitung so sehr gut, wie viel Aufwand das Projekt letztendlich war, da in vielen anderen Proseminaren der tatsächliche Zeitaufwand seitens der Student*innen definitiv unterschätzt wird.
