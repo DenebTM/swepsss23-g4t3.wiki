@@ -509,4 +509,10 @@
     <td>Dokumentation/Implementation</td>
     <td>Abschlussbericht und MR Review</td>
   </tr>
+<tr>
+    <td>21.06.2023</td>
+    <td>1:00</td>
+    <td>Dokumentation</td>
+    <td>Update Komponentendiagramm</td>
+  </tr>
 <table>
