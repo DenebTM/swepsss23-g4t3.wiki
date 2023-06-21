@@ -1,7 +1,3 @@
-This page contains information about continuous integration and testing in the project.
-
-### SonarQube
-
 SonarQube website: https://qe-sonarqube.uibk.ac.at
 
 **Note**: To access the SonarQube website from outside the university network, you must be connected to the university's Cisco AnyConnect VPN (in short, this allows your computer to access internal university resources as if it were local). Instructions on how to set up the VPN connection can be found [here](https://www.uibk.ac.at/zid/netz-komm/vpn/anyconnect/)
