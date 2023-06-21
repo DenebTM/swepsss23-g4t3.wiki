@@ -35,7 +35,7 @@ Key points: we do not validate if someone tries to connect a "fake" sensor stati
 
 **Ist sichergestellt, dass gelöschte/inaktive Benutzeraccounts, Access Points und Sensorstationen keine Auswirkungen auf vergangene Berichtszeiträume haben?**
 
-Ab dem Zeitpunkt der Löschung sind keine weiteren Aktionen möglich - vergangene Aktivitäten sind allerdings weiterhin über die Logs einsehbar.
+Ab dem Zeitpunkt der Löschung sind keine weiteren Aktionen möglich, da Entitäten gänzlich mit einem hard delete aus der Datenbank gelöscht werden - vergangene Aktivitäten sind allerdings weiterhin über die Logs einsehbar.
 
 @csav1658 @csaz3812 you know how the sensor station/access point controllers work and whether we always check the status before doing updates. e.g. if an access point is not yet confirmed then do we stop it from doing stuff? How?
 
