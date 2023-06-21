@@ -1,6 +1,6 @@
-# PlantHealth Project 🌱 - Team G4T3
+# PlantHealth Project - Team G4T3
 
-Our app enables remote Plant Monitoring via distributed greenhouse sensors and a central web app. See the documentation below to get started.
+Our app enables remote Plant Monitoring via distributed greenhouse sensors and a central web app. See the documentation below to get started! 🌱
 
 [[_TOC_]]
 
