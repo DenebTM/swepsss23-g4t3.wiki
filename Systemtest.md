@@ -25,11 +25,11 @@ Das Antwortverhalten geht über wenige Sekunden nicht hinaus und ist daher im ve
 
 **Reagiert das System in angemessener Weise auf Fehlerzustände (z.B. Neustart des Accesspoints, kurzfristiger Ausfall der Kommunikation zwischen Minirechner und zentralem Backend (etc.)?**
 
-- T1: Same as T5. Additionally, the sensor station blinks its LED in red to inform people in the vicinity of the issue.
-- T2: The Raspberry Pi's SQLite database remains intact even after multiple hard shutdowns.
-- T3: After 60 seconds, the access point's status is changed to "offline" in the web interface.
-- T4: The web app has a global error context so can display error messages. The REST API also returns appropriate error codes and messages.
-- T5: When the Raspberry Pi cannot reach the sensor station, it communicates this to the backend and the sensor station status is shown in the web app as "offline". 
+- **T1**: Same as T5. Additionally, the sensor station blinks its LED in red to inform people in the vicinity of the issue.
+- **T2**: The Raspberry Pi's SQLite database remains intact even after multiple hard shutdowns.
+- **T3**: After 60 seconds, the access point's status is changed to "offline" in the web interface.
+- **T4**: The web app has a global error context so can display error messages. The REST API also returns appropriate error codes and messages.
+- **T5**: When the Raspberry Pi cannot reach the sensor station, it communicates this to the backend and the sensor station status is shown in the web app as "offline". 
 
 **Reagiert Ihr System stabil auf fehlerhafte und attackierende Eingaben?**
 
