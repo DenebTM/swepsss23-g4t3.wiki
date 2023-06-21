@@ -311,11 +311,11 @@ In the following, the actors in each use case are written in `code font` to dist
 
 ## Deployment diagram
 
-![deployment](uploads/875e8c8ebf07154b4a80666c4384dda0/deployment.png)
+![deployment.drawio](uploads/968a8f9ac32abfd731432d5c1776eea8/deployment.drawio.png)
 
 ## Component diagram
 
-![komponentendiagramm.drawio](uploads/affba83305e0bb5951b6a36cff9ad3eb/komponentendiagramm.drawio.png)
+![komponentendiagramm.drawio](uploads/72811ad42ac650509d532a0fbea48502/komponentendiagramm.drawio.png)
 
 # 5. Resiliency
 
