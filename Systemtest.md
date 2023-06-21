@@ -25,12 +25,19 @@ Das Antwortverhalten geht über wenige Sekunden nicht hinaus und ist daher im ve
 
 **Reagiert das System in angemessener Weise auf Fehlerzustände (z.B. Neustart des Accesspoints, kurzfristiger Ausfall der Kommunikation zwischen Minirechner und zentralem Backend (etc.)?**
 
+Key points: the web app has a global error context so can display error messages. The REST API also returns appropriate error codes and messages. @csaz3812 
+
+The rest is T1-T5 @csaz9385 @csaw5791 
 
 **Reagiert Ihr System stabil auf fehlerhafte und attackierende Eingaben?**
 
+Key points: we do not validate if someone tries to connect a "fake" sensor station. But that wasn't part of the task anyway.
 
 **Ist sichergestellt, dass gelöschte/inaktive Benutzeraccounts, Access Points und Sensorstationen keine Auswirkungen auf vergangene Berichtszeiträume haben?**
 
+@csav1658 @csaz3812 you know how the sensor station/access point controllers work and whether we always check the status before doing updates. e.g. if an access point is not yet confirmed then do we stop it from doing stuff? How?
+
+I assume that once a user account is deleted, it no longer is registered by the user controller so can't do anything.
 
 # 4. Usability
 **Wird das Gesamtkonzept des Systems den Bedürfnissen der adressierten Zielgruppe gerecht?**
