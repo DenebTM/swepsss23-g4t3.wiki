@@ -17,7 +17,7 @@ Im Frontendpart wurden die Issues meistens innerhalb der geplanten Sprints ferti
 
 Der größte Teil der Frontendstruktur wurde in den Sprints 1-4 implementiert, dafür wurden etwa 160 Stunden aufgewendet. In den Sprints 5-7 wurden sämtliche Tabellenfunktionen implementiert sowie die Migration zum Live API fand statt. Außerdem wurden während diesem Prozess noch viele Bugs gefunden (einige auch im Zuge des Abnahmetests) und gefixt. 
 
-### RaspberryPi
+### Raspberry Pi
 
 Das größte Problem beim Raspberry Pi war es sich in die ganze Documentation einzulesen von Bleak und aiohttp und asyncio. Ich habe zum ersten mal mit dem Konzept von asynchronous programming gearbeitet und musste deshalb noch einiges lernen. Auch die Verwendung von Git war etwas das ich lernen musste.
 
