@@ -126,11 +126,11 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     </td>
   </tr>
   <tr>
-    <td><b>Beobachtete Abweichungen:</b></td>
+    <td><b>Observed deviation:</b></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2">[ ] OK  [X] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+    <td colspan="2">[ ] OK  [X] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
 </table>
 
@@ -167,11 +167,11 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     </td>
   </tr>
   <tr>
-    <td><b>Beobachtete Abweichungen:</b></td>
+    <td><b>Observed deviation:</b></td>
     <td></td>
   </tr>
   <tr>
-    <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
 </table>
 
@@ -206,6 +206,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 <table>
   <tr>
@@ -235,6 +242,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>seeing summary statistics (graph of historic and donuts of current measurements) for the selected plant</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -267,6 +281,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>whole list sorted according to the criteria is shown</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -303,6 +324,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 
 ## 3.3 Testfälle Management Admin
@@ -337,6 +365,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 
 <table>
@@ -368,6 +403,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>Changes to the sensor station are stored persistently in the database</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -401,6 +443,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>When deleting an AP, all connected greenhouses are deleted as well and after a page reload not visible anymore.</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -440,6 +489,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 
 
@@ -474,6 +530,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 
 <table>
@@ -503,6 +566,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>page to display system logs appears</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -535,6 +605,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>an image containing the QR-Code is downloaded</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -571,6 +648,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 
 <table>
@@ -603,6 +687,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>thresholds are adjusted</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -637,6 +728,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>audiovisual alert shuts down, stays off</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -673,6 +771,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 
 ## 3.6 Testfälle Visitor actions
@@ -707,6 +812,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </ul>
     </td>
   </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
  </table>
 
 <table>
@@ -739,6 +851,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         <li>the uploaded photo is visible in the image gallery</li>
       </ul>
     </td>
+  </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -781,12 +900,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </td>
     </tr>
     <tr>
-      <td><b>Beobachtete Abweichungen:</b></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
-    </tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
   </table>
 
 <table>
@@ -826,12 +945,12 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
       </td>
     </tr>
     <tr>
-      <td><b>Beobachtete Abweichungen:</b></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
-    </tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
   </table>
 
 <table>
@@ -903,6 +1022,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         </ul>
       </td>
     </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
   </table>
 
 <table>
@@ -934,6 +1060,13 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
         </ul>
       </td>
     </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
   </table>
 
 ## 3.8 Testfälle SensorStation
