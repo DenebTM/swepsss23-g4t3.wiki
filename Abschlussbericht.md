@@ -30,6 +30,28 @@ Der größte Knackpunkt war wahrscheinlich die Bluetooth Version des Raspberry w
 
 ### Arduino
 
+Der Großteil der Arduino-Entwicklung geschah in den Sprints 3-5, mit ein paar
+Bugfixes in Sprint 6. Funktionstechnisch funktionierte bis dahin fast alles, nur
+Signaltöne am Lautsprecher wurden erst in Sprint 7 implementiert.
+
+Softwareseitig verlief die Entwicklung größtenteils problemlos, bis auf ein paar
+Tücken mit der ArduinoBLE-Library, und einem Update für PlatformIO nach dem nur
+mehr nicht funktionstüchtiger Code generiert wurde. Zum Testen der
+BLE-Schnittstelle kam nRF-Connect am Smartphone zum Einsatz, welches in der
+Bedienung etwas unhandlich war, ansonsten aber gut funktionierte.
+
+Hardwareseitig funktionierten der Arduino, LED, Dipswitch, Lautsprecher sowie
+die meisten Sensoren anstandslos. Der Lichtsensor jedoch bereitete lange Zeit
+Kopfschmerzen - uns wurde nicht einmal die gesamte Hardware zur korrekten
+Beschaltung dessen zur Verfügung gestellt, geschweige denn eine Möglichkeit zur
+Kalibrierung. Ein Lichtwiderstand wäre hier eine weitaus bessere Wahl als
+ein Fototransistor. Außerdem war das Kabel für den Luftsensor 1. falsch
+verdrahtet (Drahtfarben) und 2. nicht für den Gebrauch mit einem Breadboard
+ausgelegt.
+
+Neu war für mich in diesem Projekt vor allem die Arbeit mit PlatformIO und einem
+mehrere Dateien umfassenden Arduino/C++-Projekt, sowie die Verwendung von
+Bluetooth LE und jeglichen der von uns benützten Sensoren.
 
 # 2. Analyse des implementierten Systems
 
