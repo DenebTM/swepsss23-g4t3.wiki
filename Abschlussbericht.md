@@ -35,10 +35,10 @@ Bugfixes in Sprint 6. Funktionstechnisch funktionierte bis dahin fast alles, nur
 Signaltöne am Lautsprecher wurden erst in Sprint 7 implementiert.
 
 Softwareseitig verlief die Entwicklung größtenteils problemlos, bis auf ein paar
-Tücken mit der ArduinoBLE-Library, und einem Update für PlatformIO nach dem nur
+Tücken mit der ArduinoBLE-Library und einem Update für PlatformIO nach dem nur
 mehr nicht funktionstüchtiger Code generiert wurde. Zum Testen der
 BLE-Schnittstelle kam nRF-Connect am Smartphone zum Einsatz, welches in der
-Bedienung etwas unhandlich war, ansonsten aber gut funktionierte.
+Bedienung zwar etwas unhandlich, ansonsten aber sehr hilfreich.war.
 
 Hardwareseitig funktionierten der Arduino, LED, Dipswitch, Lautsprecher sowie
 die meisten Sensoren anstandslos. Der Lichtsensor jedoch bereitete lange Zeit
