@@ -25,7 +25,7 @@
 
 ##### [Sensor Station LED Status Codes](Sensor Station LED Status Codes)
 
-##### [Continuous Integration](Continuous Integration)
+##### [SonarQube](SonarQube)
 
 #####  [Frontend UI & UX](Frontend UI & UX)
 
