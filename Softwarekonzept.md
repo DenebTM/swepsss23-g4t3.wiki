@@ -298,7 +298,7 @@ In the following, the actors in each use case are written in `code font` to dist
 1. The `aggregationPeriod` is not used by the sensor station itself, but by the access point to determine at what intervals to send its data to the web server. This is also the period over which sensor data will be aggregated.
 2. Internally on the sensor station, there will be an “OK” and “WARNING” status for each sensor. At each transmission interval, the access point will check its aggregate data against the configured bounds, and send a message to the station containing the status for each sensor.
 
-# 4. Software Architecture \[WIP\]
+# 4. Software Architecture
 
 > Dieser Abschnitt soll die Bausteinsicht (Komponenten des Systems), Laufzeitsicht (Abläufe und Beziehungen zwischen den Komponenten) und Verteilungssicht (vlg. Beschreibung der technischen Infrastruktur des Systems und deren Beziehung zu den Komponenten) basierend auf dem [arc42](https://arc42.org) Template dokumentieren. Fertigen Sie zu Beginn des Projektes ein entsprechendes Komponentendiagramm des Systems, sowie Sequenzdiagramme (Laufzeitsicht) für die Kommunikation zwischen den unterschiedlichen Systemteilen an. Ergänzen Sie in der Endversion am Ende des Projektes Diagramme für die Verteilungssicht des Systems.
 
