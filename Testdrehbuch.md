@@ -409,7 +409,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td></td>
   </tr>
   <tr>
-    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+    <td colspan="2">[X] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -449,7 +449,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td></td>
   </tr>
   <tr>
-    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+    <td colspan="2">[X] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
