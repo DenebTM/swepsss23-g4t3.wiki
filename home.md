@@ -1,6 +1,6 @@
 # PlantHealth Project - Team G4T3
 
-> Ein kurzer Überblick über das Projekt
+Our app enables remote Plant Monitoring via distributed greenhouse sensors and a central web app. 🌱
 
 [[_TOC_]]
 
@@ -18,27 +18,27 @@
 
 ### Project Documentation
 
-[Softwarekonzept](Softwarekonzept) `Status: WIP`
+[Softwarekonzept](Softwarekonzept)
 
-[Testdrehbuch](Testdrehbuch) `Status: WIP`
+[Testdrehbuch](Testdrehbuch)
 
-[Systemtest](Systemtest) `Status: WIP`
+[Systemtest](Systemtest)
 
-[Abnahmetest](Abnahmetest) `Status: WIP`
+[Abnahmetest](Abnahmetest)
 
-[Abschlussbericht](Abschlussbericht) `Status: WIP`
+[Abschlussbericht](Abschlussbericht)
 
 ### Other Documentation
 
-[API Documentation](API%20Documentation) `Status: WIP`
+[API Documentation](API%20Documentation)
 
 [BLE Communication Spec](Bluetooth%20LE%20Communication%20Spec)
 
 [Sensor Station LED Status Codes](Sensor%20Station%20LED%20Status%20Codes)
 
-[Continuous Integration](Continuous%20Integration) `Status: WIP`
+[Continuous Integration](Continuous%20Integration)
 
-[Frontend UI & UX](Frontend%20UI%20&%20UX) `Status: WIP`
+[Frontend UI & UX](Frontend%20UI%20&%20UX) 
 
 ## Timesheets
 
