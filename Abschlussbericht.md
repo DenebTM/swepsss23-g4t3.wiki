@@ -63,7 +63,7 @@ Beim Klassendiagramm hätten wir etwas sorgfältiger in der Planung sein können
 
 ## Frontend
 
-Der Frontend wurde mit React und TypeScript implementiert mit UI Komponenten von Material UI. Wir haben vite benutzt um den Frontend zu builden und vitest für Testing. Wir hatten schon vor dem Project Erfahrung mit diesen Tools und sie haben gut funktioniert.
+Das Frontend wurde mit **React** und **TypeScript** implementiert und mit UI Komponenten von Material UI. Wir haben **vite** benutzt um das Frontend zu builden und **vitest** für Testing. Wir hatten schon vor dem Projekt Erfahrung mit diesen Tools und sie haben gut funktioniert.
 
 ## Raspberry Pi
 
