@@ -1099,6 +1099,13 @@ Apologies for the confusion. Here are the use cases formatted in HTML:
         <td><b>Success:</b></td>
         <td>Sensor station is displayed on the web page</td>
     </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
 </table>
 
 <table>
@@ -1123,6 +1130,13 @@ Apologies for the confusion. Here are the use cases formatted in HTML:
         <td><b>Success:</b></td>
         <td>Data is transferred and saved in the access point and displayed on the web page</td>
     </tr>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
 </table>
 
 
@@ -1146,6 +1160,13 @@ Apologies for the confusion. Here are the use cases formatted in HTML:
     <tr>
         <td><b>Success:</b></td>
         <td>Visual (LED) or auditory (speaker) signals are emitted by sensor station to signal an alert</td>
+<tr>
+    <td><b>Observed deviation:</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+  </tr>
     </tr>
 
 </table>
