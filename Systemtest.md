@@ -21,6 +21,7 @@ Natürlich wurden auch die Schnittstellen zum Arduino und zum Raspberry entsprec
 # 3. Performanz, Fehlertoleranz und Stabilität
 **Ist das Antwortverhalten des Systems im vereinbarten Rahmen?**
 
+Das Antwortverhalten geht über wenige Sekunden nicht hinaus und ist daher im vereinbarten Rahmen.
 
 **Reagiert das System in angemessener Weise auf Fehlerzustände (z.B. Neustart des Accesspoints, kurzfristiger Ausfall der Kommunikation zwischen Minirechner und zentralem Backend (etc.)?**
 
