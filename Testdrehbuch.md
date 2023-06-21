@@ -130,7 +130,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td></td>
   </tr>
   <tr>
-    <td colspan="2">[ ] OK  [ ] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
+    <td colspan="2">[ ] OK  [X] kosmetische Abweichungen [ ] mittlere Abweichungen  [ ] große Abweichungen  [ ] System unbenutzbar</td>
   </tr>
 </table>
 
