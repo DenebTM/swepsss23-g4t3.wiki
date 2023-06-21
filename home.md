@@ -36,7 +36,7 @@ Our app enables remote Plant Monitoring via distributed greenhouse sensors and a
 
 [Sensor Station LED Status Codes](Sensor%20Station%20LED%20Status%20Codes)
 
-[Continuous Integration](Continuous%20Integration)
+[SonarQube](SonarQube)
 
 [Frontend UI & UX](Frontend%20UI%20&%20UX) 
 
