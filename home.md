@@ -28,6 +28,8 @@ Our app enables remote Plant Monitoring via distributed greenhouse sensors and a
 
 [Abschlussbericht](Abschlussbericht)
 
+[Abschlusspräsentation (PDF)](uploads/311405b14e21a11b47dbd720b8638590/Abschlusspraesentation.pdf)
+
 ### Other Documentation
 
 [API Documentation](API%20Documentation)
