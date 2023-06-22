@@ -100,3 +100,4 @@
 | 18.06.23 | 03:00 | Git Admin | Bugfixes for !194 and !196, reviewed !198 and !199, and fixed table filtering (!201) and remaining sonarqube issues (!202) |
 | 19.06.23 | 01:00 | Proseminar | Status updates and investigated #183 |
 | 20.06.23 | 01:00 | Documentation | Reviewed !204, created release (!206), and reviewed component and deployment diagram  |
+| 21.06.23 | 02:30 | Documentation | Reviewed !210 and !211 and updated final project documentation  |
