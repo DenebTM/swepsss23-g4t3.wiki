@@ -1,4 +1,4 @@
-_current sum = 126.0h_
+_current sum = 133.0h_
 
 ### Sprint 1
 <table>
@@ -422,6 +422,18 @@ _sum = 17.0h_
     <td>7. LV-Einheit</td>
     <td>Teilnahme an PS Einheit</td>
   </tr>
+<tr>
+    <td>21.06.2023</td>
+    <td>1:00</td>
+    <td>documentation</td>
+    <td>writing parts of system test and abschlussbericht and presentation slides</td>
+  </tr>
+<tr>
+    <td>22.06.2023</td>
+    <td>2:00</td>
+    <td>documentation</td>
+    <td>writing parts of system test and abschlussbericht</td>
+  </tr>
 <table>
 
-_sum = 4.0h_
+_sum = 7.0h_
