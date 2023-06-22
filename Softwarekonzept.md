@@ -327,9 +327,9 @@ The following sequence diagrams illustrate the processes of establishing a conne
 
 # 6. GUI Prototype
 
-Details on the frontend theme and how the design considers usability are documented in [Frontend UI & UX](Frontend%20UI%20&%20UX). The main screens of the wireframes are shown below. See the [Figma project](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=11-1833&t=V669lyPmbdLmvDtt-0) for more details.
+Details on the frontend theme are documented in [Frontend UI & UX](Frontend%20UI%20&%20UX). Screenshots of the main screens of the app are shown below. See the [Figma project](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=11-1833&t=V669lyPmbdLmvDtt-0) for more details.
 
-![image](uploads/3eec6538c43893ad7b4aa99380dc3af2/image.png)
+![wiki-screenshots.svg](uploads/772564a3adcc7d23de50f2773596397a/wiki-screenshots.svg)
 
 # 7. Project plan (Timeline)
 
