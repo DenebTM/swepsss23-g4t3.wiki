@@ -734,7 +734,7 @@ Die hier beschriebenen Testfälle decken die in der Konzeptbeschreibung angefüh
     <td></td>
   </tr>
   <tr>
-    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+    <td colspan="2">[X] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
  </table>
 
@@ -1104,7 +1104,7 @@ Apologies for the confusion. Here are the use cases formatted in HTML:
     <td></td>
   </tr>
   <tr>
-    <td colspan="2">[ ] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
+    <td colspan="2">[X] OK  [ ] cosmetic deviations  [ ] moderate deviations [ ] severe deviation  [ ] System unusable</td>
   </tr>
 </table>
 
