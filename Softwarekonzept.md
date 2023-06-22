@@ -329,7 +329,7 @@ The following sequence diagrams illustrate the processes of establishing a conne
 
 Details on the frontend theme are documented in [Frontend UI & UX](Frontend%20UI%20&%20UX). Screenshots of the main screens of the app are shown below. See the [Figma project](https://www.figma.com/file/pzbVhgw0eB0SpStXJJobGF/High(er)-Fidelity-Wireframes?node-id=11-1833&t=V669lyPmbdLmvDtt-0) for more details.
 
-![wiki-screenshots.svg](uploads/772564a3adcc7d23de50f2773596397a/wiki-screenshots.svg)
+![wiki-screenshots.svg](uploads/f9211c7b4ddb3437fc341304e8ee9529/wiki-screenshots.svg)
 
 # 7. Project plan (Timeline)
 
