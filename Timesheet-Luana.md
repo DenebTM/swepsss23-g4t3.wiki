@@ -515,4 +515,22 @@
     <td>Dokumentation</td>
     <td>Update Komponentendiagramm</td>
   </tr>
+<tr>
+    <td>21.06.2023</td>
+    <td>2:00</td>
+    <td>Implementation/Dokumentation</td>
+    <td>MR Review, Testdrehbuch und Abschlussbericht</td>
+  </tr>
+<tr>
+    <td>22.06.2023</td>
+    <td>1:00</td>
+    <td>Dokumentation</td>
+    <td>Abschlusspräsentation</td>
+  </tr>
+<tr>
+    <td>23.06.2023</td>
+    <td>2:00</td>
+    <td>LV-Einheit</td>
+    <td>Teilnahme an Abschlusspräsentation</td>
+  </tr>
 <table>
