@@ -1,4 +1,4 @@
-**Running total**: 231h45min (Sprints 1-7)
+**Total time**: 252h15min (Sprints 1-9)
 
 [TOC]
 
@@ -91,6 +91,8 @@
 
 ## Sprints 8 - 9
 
+**Sprint Total**: 20h30min
+
 | Date | Time (hh:mm) | Primary Activity | Comment |
 |------|-------------|------------------|---------|
 | 31.05.23 | 00:30 | Project Planning| Created and assigned issues for all non-ok acceptance tests |
@@ -101,3 +103,5 @@
 | 19.06.23 | 01:00 | Proseminar | Status updates and investigated #183 |
 | 20.06.23 | 01:00 | Documentation | Reviewed !204, created release (!206), and reviewed component and deployment diagram  |
 | 21.06.23 | 02:30 | Documentation | Reviewed !210 and !211 and updated final project documentation  |
+| 22.06.23 | 02:00 | Git Admin | Wiki updates, worked on final presentation, reviewed !212, updated readme (!213), and merged release (!206) |
+| 23.06.23 | 02:30 | Final Presentation | Final presentation setup & ceremony |
